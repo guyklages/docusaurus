@@ -39,7 +39,7 @@ For each of the in-person trainings below that I delivered to Trainers, Teaching
 
 <DefinitionProvider>
 
-| Company               | Audience | Topic | Learners | <div style={{ width: '90px' }}>City</div> | <div style={{ width: '100px' }}>Year</div> |
+| Company               | Audience | Topic | Learners | <div style={{ width: '70px' }}>City</div> | <div style={{ width: '100px' }}>Year</div> |
 |-----------------------|----------|-------|:--------:|-----------------------|:-----------------------:|
 | <DefTerm def="Edutainme is my own (part-time) startup company that has been teaching/training college students and adults throughout the Bay Area on weekends.">Edutainme</DefTerm>  | Technical Writers | [Swagger](#swagger), DITA, MS Office macros  | 50+ | Bay Area   | 2014 - now |
 | <DefTerm def="Atelio was the fintech startup within FIS Global.">Atelio</DefTerm> | Technical Writers | Markdown, headers, anchors, links  | 2 | Bay Area | 2024 - 2025 |

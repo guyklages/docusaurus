@@ -39,14 +39,14 @@ For each of the in-person trainings below that I delivered to Trainers, Teaching
 
 <DefinitionProvider>
 
-| Company               | Topic | Learners | <div style={{ width: '90px' }}>City</div> | <div style={{ width: '100px' }}>Year</div> |
-|-----------------------|-------|:--------:|-----------------------|:-----------------------:|
-| <DefTerm def="Edutainme is my own (part-time) startup company that has been teaching/training college students and adults throughout the Bay Area on weekends.">Edutainme</DefTerm>             | [Swagger](#swagger), DITA, MS Office macros  | 50+ | Bay Area   | 2014 - now |
-| <DefTerm def="Atelio was the fintech startup within FIS Global.">Atelio</DefTerm> | Markdown, headers, anchors, links  | 2 | Bay Area | 2024 - 2025 |
-| <DefTerm def="Nium is a fintech company driving the future of payments.">Nium</DefTerm>  | Style guide, markdown, technical concepts | 2 | Bay Area | 2022 - 2023 |
-| <DefTerm def="English Home is an experiential language center that teaches through 2-hour activities called Mini Adventures at various topic-related venues throughout the city instead of a traditional (single) classroom.">English Home</DefTerm>   | [ESL, Excel](#esl-excel), resumes | 2 | Saigon    | 2006 - 2007 |
-| <DefTerm def="Talk Group is an experiential language center that teaches through 2-hour activities called Mini Adventures at various topic-related venues throughout the city instead of a traditional (single) classroom.">Talk Group</DefTerm>   | [ESL, Excel](#esl-excel), resumes | 50+ | Shanghai    | 2002 - 2006 |
-| <DefTerm def="Learning Technologies and Testing Center is an experiential language center that teaches through 2-hour activities called Mini Adventures at various topic-related venues throughout the city instead of a traditional (single) classroom.">LTTC</DefTerm>   | [ESL, Excel](#esl-excel), resumes | 40+ | Taipei    | 1998 - 2001 |
+| Company               | Audience | Topic | Learners | <div style={{ width: '90px' }}>City</div> | <div style={{ width: '100px' }}>Year</div> |
+|-----------------------|----------|-------|:--------:|-----------------------|:-----------------------:|
+| <DefTerm def="Edutainme is my own (part-time) startup company that has been teaching/training college students and adults throughout the Bay Area on weekends.">Edutainme</DefTerm>  | Technical Writers | [Swagger](#swagger), DITA, MS Office macros  | 50+ | Bay Area   | 2014 - now |
+| <DefTerm def="Atelio was the fintech startup within FIS Global.">Atelio</DefTerm> | Technical Writers | Markdown, headers, anchors, links  | 2 | Bay Area | 2024 - 2025 |
+| <DefTerm def="Nium is a fintech company driving the future of payments.">Nium</DefTerm> | Technical Writers | Style guide, markdown, technical concepts | 2 | Bay Area | 2022 - 2023 |
+| <DefTerm def="English Home is an experiential language center that teaches through 2-hour activities called Mini Adventures at various topic-related venues throughout the city instead of a traditional (single) classroom.">English Home</DefTerm> | Trainers, TAs  | [ESL, Excel](#esl-excel), resumes | 2 | Saigon    | 2006 - 2007 |
+| <DefTerm def="Talk Group is an experiential language center that teaches through 2-hour activities called Mini Adventures at various topic-related venues throughout the city instead of a traditional (single) classroom.">Talk Group</DefTerm>  | Trainers, TAs  | [ESL, Excel](#esl-excel), resumes | 50+ | Shanghai    | 2002 - 2006 |
+| <DefTerm def="Learning Technologies and Testing Center is an experiential language center that teaches through 2-hour activities called Mini Adventures at various topic-related venues throughout the city instead of a traditional (single) classroom.">LTTC</DefTerm> | Trainers, TAs  | [ESL, Excel](#esl-excel), resumes | 40+ | Taipei    | 1998 - 2001 |
 
 
 <DefinitionPanel/>

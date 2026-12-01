@@ -579,7 +579,7 @@ const sidebars = {
     {
       type: 'doc',
       id: 'solar/before-you-install',
-      label: 'Before you install solar panels',
+      label: 'Before installing solar',
     },
     {
       type: 'doc',

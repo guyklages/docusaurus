@@ -213,7 +213,7 @@ A good option might be a group solar project or [balcony-mounted panels](#balcon
 
 ## Raise your highest bill
 
-Determine which month creates your highest electric bill and then try to raise your electric use during that month:
+Determine which month creates your highest electric bill and then raise your electric use during that one month.
 
 **Why:**
 

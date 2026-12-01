@@ -223,6 +223,7 @@ Determine which month creates your highest electric bill and then raise your ele
 
 **How:**
 
-- Charge your EV more (or your neighbor's EV)
-- Use a space heater in more rooms
-- Buy a second refrigerator or freezer
+- Charge your EV more--or your neighbor's EV.
+- Use a space heater more often.
+- Buy a second refrigerator or freezer.
+- Leave your TV and computers on all day and night.

@@ -81,9 +81,11 @@ See the **[Most impactful automations I've built](./most-impactful-automating.md
 
 #### Websites
 
-- Atelio ............ Dev Portal _(product discontinued)_
-- Nium ............. [Dev Portal](https://app.nium.com/)
-- Couchbase ... [Forums](https://www.couchbase.com/forums)
+| Company   | Website                                    | Active contributors | Remarks                  |
+|-----------|--------------------------------------------|:-------------------:|--------------------------|
+| Atelio    | Dev Portal                                 | 250                 | _(product discontinued)_ |
+| Nium      | [Dev Portal](https://app.nium.com/)        | 1,500               |                          |
+| Couchbase | [Forums](https://www.couchbase.com/forums) | 12,400              |                          |
 
 #### Roles I performed at those websites
 

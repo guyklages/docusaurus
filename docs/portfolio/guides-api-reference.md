@@ -205,8 +205,8 @@ To troubleshoot this, try `kubectl delete pod <name> --grace-period=0 --force` o
 | <DefTerm def={<>NICE is a technology company specializing in customer relations management software, artificial intelligence, and digital and workforce engagement management. <br/> <br/> I documented how to install, configure, use, and troubleshoot their employee monitoring software.</>}>NICE Systems</DefTerm> | May 2014 | Sep 2014 |  0.4  |  ✅  |   |  ✅     |      |       |
 | <DefTerm def={<>The Jamaica Plain Veteran Affairs Medical Center is the primary outpatient and abulatory hub for military veterans. <br/> <br/> Their epidemiology department was converting from paper forms to electronic forms for their clinical trials. For these I documented user guides and wrote class materials to train PMs how to use the new system.</>}>V.A. Medical</DefTerm> | Feb 2011 | Dec 2014 |  3.7  |  ✅  |   | ✅ |  |  |
 | <DefTerm def={<>ADP offers payroll, tax, HR and HCM solutions for businesses of every size. <br/> <br/> I documented their processes and created database reports to automate big parts of their garnishments, payroll, AP/AR, GL, and reimbursements workflows.</>}>ADP Payroll</DefTerm>  | Oct 2008 | Dec 2010 | 2.2 | ✅ |  |  | ✅ |  |
-|                                               |          |          |       | ===== | ===== |   ======   | ===== | ===== |
-|                                               |          |          |       |  9.2  |  1.2  |    5.8     |  2.7  |  0.5  |
+|                                               |          |          |       | ===== | ===== | ===== | ===== | ===== |
+|                                               |          |          |       |  9.2  |  1.2  |  5.8  |  2.7  |  0.5  |
 
 <DefinitionPanel/>
 

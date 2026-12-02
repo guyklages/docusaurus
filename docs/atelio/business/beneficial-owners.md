@@ -673,16 +673,16 @@ success failure error timeout documents_required under_review_foreign_bo
 
 After a customer has been successfully vetted, further KYC attempts are not be allowed. The KYC service responds with an error and displays the timestamp of the previous successful KYC request
 
-### KYC webhook events 
+### KYC webhook events
 
-We provide a `kyc.verification.status``passed`/`failed` response to the `callback_url` configured in the webhook. If the `kyc.verification.status` is `passed`, the Business Owner's information has been validated and they are eligible to access the services provided by the bank. You can now create a card for the Business Owner.
+We provide a `kyc.verification.status` `passed`/`failed` response to the `callback_url` configured in the webhook. If the `kyc.verification.status` is `passed`, the Business Owner's information has been validated and they are eligible to access the services provided by the bank. You can now create a card for the Business Owner.
 
 | Event enum values | Description |
 | --- | --- |
-| `kyc.verification.error` | KYC failed to complete due to a server error. Send a\ <br/> ```undefined <br/> POST /businesses/{business_id}/beneficial_owners/ <br/> {beneficial_owner_id}/verification-kyc <br/> ``` <br/> to retry. |
+| `kyc.verification.error` | KYC failed to complete due to a server error. To retry, send a <br/> `POST /businesses/{business_id}/beneficial_owners/{beneficial_owner_id}/verification-kyc` |
 | `kyc.verification.failure` | KYC failed due to low confidence in the identity validation. |
 | `kyc.verification.success` | KYC passed. |
-| `kyc.verification.timeout` | KYC failed to complete due to a connection timeout. Send a <br/> ```undefined <br/> POST /businesses/{business_id}/beneficial_owners/ <br/> {beneficial_owner_id}/verification-kyc <br/> ``` <br/> to retry. |
+| `kyc.verification.timeout` | KYC failed to complete due to a connection timeout. To retry, send a <br/> `POST /businesses/{business_id}/beneficial_owners/{beneficial_owner_id}/verification-kyc` |
 | `kyc.verification.document_required` | KYC requires further information to continue. This includes a `documents` field that indicates the types of documents required. |
 | `kyc.verification.under_review` | KYC documents have been submitted and are under review, or a foreign beneficial owner's KYC has been routed to manual review for alternative verification methods. |
 

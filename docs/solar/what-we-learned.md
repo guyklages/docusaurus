@@ -273,7 +273,7 @@ Batteries are mostly weather-proof nowadays, so it's up to you whether you prefe
 
 It's important to look at your solar panel app at least once per month to distinguish between normal and abnormal system behavior as well as notice when there might be an issue with your system.
 
-| Normal solar production | Normal cloudy production | <div style={{ width: '550px'}}> Abnormal solar production </div> |
+| Normal solar production | Normal cloudy production | <div style={{ width: '250px'}}> Abnormal solar production </div> |
 |-------------------------|--------------------------|---------------------------|
 | ![](https://cdn.delivr.net/gh/guyklages/portfolio@master/solar/solar-production-normal.png) | ![](https://cdn.delivr.net/gh/guyklages/portfolio@master/solar/solar-production-cloudy.jpg) | ![](https://cdn.delivr.net/gh/guyklages/portfolio@master/solar/solar-production-up-and-down.png) |
 | Normal solar production creates a smooth and constant flow of energy throughout the day. | When clouds pass by, production drops for a short while. |  When production fluctuates for most of the day, contact your installer. <br/><br/> (In this case, our inverter was overheating and needed coolant) |

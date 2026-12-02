@@ -36,7 +36,7 @@ To initiate a KYC request, call [StartKYC](https://docs.atelio.com/embedded/refe
 | `phone` | string | Numeric or numeric/dashes, for example `555-111-2222`. |
 | `phone_country_code` | string | Numeric, between 1 and 3 digits, for example `325`. |
 | `email` | string | Valid email address, for example `nick.smith@goldfinger.com` |
-| `ip`\ **conditionally required based on program configuration** | string | Valid IPV4 dot-separated address, for example `192.168.1.139`.<br/>Can be conditionally required based on `program_id`. |
+| `ip`\ **conditionally required based on program configuration** | string | Valid IPV4 dot-separated address, for example `192.168.1.139`. <br/> Can be conditionally required based on `program_id`. |
 
 The combination of `customer_id` and `program_id` in the request indicates that Atelio will do a verification check on a particular customer on behalf of a particular bank partnered with the brand.
 
@@ -210,14 +210,14 @@ The following table provides a list of possible KYC statuses.
 
 We provide a `kyc.verification.status``passed`/`failed` response to the `callback_url` configured in the webhook. If the `kyc.verification.status` is `passed`, the customer's information has been validated and they are eligible to access the services provided by the bank. You can now create a card for the customer.
 
-| `kyc.verification`<br/>values | Description |
+| `kyc.verification` <br/> values | Description |
 | --- | --- |
 | `.document_required` | KYC requires further information to continue. This includes a `documents` field that indicates the types of documents required. See [documents required](https://docs.atelio.com/embedded/docs/kyc-documentation#example-webhook). |
-| `.error` | KYC failed to complete due to server error. <br/>Send a `POST /customer/{customer_id}/verification-kyc` to retry |
+| `.error` | KYC failed to complete due to server error. <br/> Send a `POST /customer/{customer_id}/verification-kyc` to retry |
 | `.failure` | KYC failed due to low confidence in identity validation |
-| `.reenter_information` | This is optional and will be sent at the same time as `kyc.verification.document_required`<br/>Customer might have entered information incorrectly, and can potentially resolve the exception by reentering their information. This includes an 'incorrect\_information' field that indicates the specific piece of information that should be checked by the customer. |
+| `.reenter_information` | This is optional and will be sent at the same time as `kyc.verification.document_required` <br/> Customer might have entered information incorrectly, and can potentially resolve the exception by reentering their information. This includes an 'incorrect\_information' field that indicates the specific piece of information that should be checked by the customer. |
 | `.success` | KYC passed |
-| `.timeout` | KYC failed to complete due to connection timeout to the KYC vendor (Persona). <br/>Send a `POST /customer/{customer_id}/verification-kyc` request to retry.<br/>If the customer does not upload documents within 28 days, the customer's KYC attempt expires and a `kyc.verification.timeout` webhook is sent to any subscribed listeners. A new KYC must be initialized for customers when this happens.<br/>You can differentiate between the two webhook cases by checking if the `kyc.verification.document_required` webhook was sent and/or by tracking completed KYC process steps using a flag or timestamp on your backend. |
+| `.timeout` | KYC failed to complete due to connection timeout to the KYC vendor (Persona). <br/> Send a `POST /customer/{customer_id}/verification-kyc` request to retry. <br/> If the customer does not upload documents within 28 days, the customer's KYC attempt expires and a `kyc.verification.timeout` webhook is sent to any subscribed listeners. A new KYC must be initialized for customers when this happens. <br/> You can differentiate between the two webhook cases by checking if the `kyc.verification.document_required` webhook was sent and/or by tracking completed KYC process steps using a flag or timestamp on your backend. |
 | `.under_review` | KYC documents have been submitted and are under review. |
 
 > 📘 **`kyc.verification.timeout` events**

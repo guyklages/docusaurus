@@ -11,13 +11,13 @@ To execute an internal transfer, use the `POST /transfers` endpoint and provide 
 
 | Parameter         | Required  | Type   | Description |
 | ----------------- | --------- | ------ | ----------- |
-| `account_id`      | Yes       | string | Bond account UUID (36 characters) for the transfer destination account, for example `6f0e7dcb-6073-42df-bf02-ce71bd5fac3b`.<br/>Use the `external_account_id`. |
+| `account_id`      | Yes       | string | Bond account UUID (36 characters) for the transfer destination account, for example `6f0e7dcb-6073-42df-bf02-ce71bd5fac3b`. <br/> Use the `external_account_id`. |
 | `ach_class_code`  | Yes       | string | ACH [SEC](https://docs.bond.tech/v0/docs/loading-funds#ach-standard-entry-class-codes) code. |
 | `ach_description` | Yes       | string | Freeform, alphanumeric description (maximum 10 characters) of the ACH transfer. Describes the purpose of the transfer and is displayed on the receiver's account statement. |
-| `ach_direction`   | Yes       | string | ACH transfer direction of the money movement. Valid values are `debit` or `credit`.<br/>The direction is in reference to the funds at the receiving account. An ACH `debit` "pulls" funds to the originating account, debiting the receiver. An ACH `credit` "pushes" funds from the originator to the receiver, crediting the receiver. |
+| `ach_direction`   | Yes       | string | ACH transfer direction of the money movement. Valid values are `debit` or `credit`. <br/> The direction is in reference to the funds at the receiving account. An ACH `debit` "pulls" funds to the originating account, debiting the receiver. An ACH `credit` "pushes" funds from the originator to the receiver, crediting the receiver. |
 | `ach_network`     | Yes       | string | ACH transfer network. Either `ach` or `same-day-ach` |
-| `amount`          | Yes       | string | Transfer amount as a decimal string with two digits of precision, for example `175.00`.<br/>Currently only USD is supported. |
-| `origination_account_id` | Yes | string | Bond account UUID (36 characters) for the originating account, for example `6f0e7dcb-6073-42df-bf02-ce71bd5fac3b`.<br/>Use the `card_account_id`. |
+| `amount`          | Yes       | string | Transfer amount as a decimal string with two digits of precision, for example `175.00`. <br/> Currently only USD is supported. |
+| `origination_account_id` | Yes | string | Bond account UUID (36 characters) for the originating account, for example `6f0e7dcb-6073-42df-bf02-ce71bd5fac3b`. <br/> Use the `card_account_id`. |
 | `type`            | Yes       | string | The type of transfer being initiated. Use `ach`. |
 
 > 📘 **Note**

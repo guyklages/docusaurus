@@ -227,7 +227,7 @@ Understanding the lifecycle of a transaction is just as important as knowing tha
 
 Atelio transactions typically have the following states across all payment types, with the exception of card-to-card transactions that can only have a `complete` state.
 
-![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_transaction-state-lifecycle.png)
+![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_transaction-state-lifecycle.png)
 
 ### Transaction states
 
@@ -235,7 +235,7 @@ The states of a transaction and their descriptions are shown in the table below.
 
 | Transaction state | Definition | Card | Account to Account | ACH |
 | ----------------- | ---------- |:----:|:------------------:|:---:|
-| `cancelled` | The transaction has been cancelled or voided. This may be due to: <br/>- the customer canceling the process <br/>- an ACH transfer not being correctly defined <br/>- certain infrequent types of declines that may occur at physical POS locations or ATMs | ✅ | ✅ | ✅ |
+| `cancelled` | The transaction has been cancelled or voided. This may be due to: <br/> - the customer canceling the process <br/> - an ACH transfer not being correctly defined <br/> - certain infrequent types of declines that may occur at physical POS locations or ATMs | ✅ | ✅ | ✅ |
 | `completed` | The transaction has finalized, posted, and funds have been debited or credited from the receiver account. | ✅ | ✅ | ✅ |
 | `declined`  | Declined transactions are usually caused by insufficient funds, use of a frozen account, or if there are limitations on the merchant categories for using the card. | ✅ |  |  |
 | `failed`    | Transaction error based on network failure or a process timeout. |  |  | ✅ |

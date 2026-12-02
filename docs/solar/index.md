@@ -53,4 +53,4 @@ So, we learned to use heavy appliances at different times--until we added a seco
 
 ## 30-year comparison
 
-![30-year comparison](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/30-year-comparison.png)
+![30-year comparison](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/30-year-comparison.png)

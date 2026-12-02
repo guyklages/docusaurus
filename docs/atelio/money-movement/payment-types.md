@@ -54,7 +54,7 @@ The following table describes the `details` attributes for a card transaction.
 | ---------------------- | ----------- |
 | `arn`                  | ARN, also called the Trace ID. Tracks a debit or credit transaction from the merchant's bank to the card holder's bank. |
 | `card_id`              | UUID for the card. |
-| `cardholder_presence`  | - `true` if the cardholder was present when the card was swiped.<br/>- `false` if the cardholder was present when the card was swiped. |
+| `cardholder_presence`  | - `true` if the cardholder was present when the card was swiped. <br/> - `false` if the cardholder was present when the card was swiped. |
 | `currency`             | Currency the transaction was processed in. |
 | `exchange_rate`        | Exchange rate, if applicable. |
 | `fraud_rule_triggered` | Identifies the fraud rule, if any, for this transaction. |

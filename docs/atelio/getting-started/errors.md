@@ -6,7 +6,7 @@ It's frustrating when you receive an error. At Atelio, we provide standardized e
 
 In general, we use [HTTP Status Codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) to indicate the success or failure of request calls, but we also provide our own codes to aid in problem solving.
 
-![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_error-classification.png)
+![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_error-classification.png)
 
 Every error has the same format consisting of four main parts:
 

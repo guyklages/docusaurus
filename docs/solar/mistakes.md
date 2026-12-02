@@ -49,7 +49,7 @@ When we finally got our first single-family house, we were thrilled to be free f
 
 | Mistake | Cost               | Days              | Solution |
 |---------|:------------------:|:-----------------:|----------|
-| We agreed to Tesla's original design of "partial home backup" since they said we could use our existing (obsolete) 70-amp main panel from 1964. <br/><br/> You always want a _"whole home backup"_ instead. | [20-30% of electric bills until fixed](./what-we-learned.md#2nd-battery-avoids-grid) | 740 | Best to first upgrade your main panel to 200-amp, if it isn't already. <br/><br/> We eventually upgraded to a 200-amp panel and paid a [Licensed Tesla installer](https://www.tesla.com/support/certified-installers) to make our solar system a "whole home backup" |
+| We agreed to Tesla's original design of "partial home backup" since they said we could use our existing (obsolete) 70-amp main panel from 1964. <br/> <br/> You always want a _"whole home backup"_ instead. | [20-30% of electric bills until fixed](./what-we-learned.md#2nd-battery-avoids-grid) | 740 | Best to first upgrade your main panel to 200-amp, if it isn't already. <br/> <br/> We eventually upgraded to a 200-amp panel and paid a [Licensed Tesla installer](https://www.tesla.com/support/certified-installers) to make our solar system a "whole home backup" |
 
 ### Submit your highest electric bill
 
@@ -67,11 +67,11 @@ When we finally got our first single-family house, we were thrilled to be free f
 
 Below is a graph of our utility bills before, during, and after solar panel installation--and a second battery.
 
-![utility-bills](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/electric-bills-2021-2026.png)
+![utility-bills](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/electric-bills-2021-2026.png)
 
 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |------|------|------|------|------|
-| Sep: solar installed <br/><br/> Dec: solar approved | Jan: insulated walls <br/><br/> July-Aug: 4 weeks Powerwall offline | July: installed second Powerwall <br/><br/> Nov: installed heat pump |  Aug: 2 weeks to reroof <br/><br/> moved 6 panels from NW to SE side | Dec: adjusted thermostat from 68º to 66º <br/><br/> |
+| Sep: solar installed <br/> <br/> Dec: solar approved | Jan: insulated walls <br/> <br/> July-Aug: 4 weeks Powerwall offline | July: installed second Powerwall <br/> <br/> Nov: installed heat pump |  Aug: 2 weeks to reroof <br/> <br/> moved 6 panels from NW to SE side | Dec: adjusted thermostat from 68º to 66º <br/> <br/> |
 
 
 ## Before installer leaves
@@ -120,4 +120,4 @@ Utility companies are almost always correct, so don't wait another month to call
 
 | [Netzero](https://www.netzero.energy/) | Netzero Dashboard |
 |----------------------------------------|-------------------|
-| The Tesla app gives a good overview of your solar panel system, but people like me who geek-out on the many underlying settings and automations that can be built, will enjoy downloading the [Netzero](https://www.netzero.energy/) app. <br/><br/> Netzero uses the Tesla app data displayed over time with many more features than the Tesla app, such as: <br/><br/> - Ability to view four (of five) aspects at a single time <br/> - Automating your Powerwall <br/> - Dynamic tariff integration <br/> - Monitor Powerwall health <br/> - AI connectors to Claude and ChapGPT | ![Netzero Dashboard](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/Netzero-dashboard.jpg) |
+| The Tesla app gives a good overview of your solar panel system, but people like me who geek-out on the many underlying settings and automations that can be built, will enjoy downloading the [Netzero](https://www.netzero.energy/) app. <br/> <br/> Netzero uses the Tesla app data displayed over time with many more features than the Tesla app, such as: <br/> <br/> - Ability to view four (of five) aspects at a single time <br/> - Automating your Powerwall <br/> - Dynamic tariff integration <br/> - Monitor Powerwall health <br/> - AI connectors to Claude and ChapGPT | ![Netzero Dashboard](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Netzero-dashboard.jpg) |

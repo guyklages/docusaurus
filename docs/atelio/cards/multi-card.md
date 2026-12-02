@@ -49,7 +49,7 @@ The following diagram is an example of the relationships between the entities wh
 - The Secondaries are employees of that business. 
 - The Secondaries are created as Customer objects in the Atelio platform.
 
-![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_multi-card-experiences-overall.jpeg)
+![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_multi-card-experiences-overall.jpeg)
 
 ### Primary-Secondary
 
@@ -71,8 +71,8 @@ To onboard a:
 | ---------------- | --------------------- | --------- | ----------- |
 | Primary Business | `account_holder_type` | `primary` | [create business](https://docs.atelio.com/embedded/reference/post_businesses) |
 | Primary Customer | `account_holder_type` | `primary` | [create customer](https://docs.atelio.com/embedded/reference/post_customers) |
-| Secondary Business | `account_holder_type` <br/><br/> `primary_id` | `secondary` <br/><br/> `business_id` of the Primary Business | [create business](https://docs.atelio.com/embedded/reference/post_businesses) |
-| Secondary Customer | `account_holder_type` <br/><br/> `primary_id` | `secondary` <br/><br/> `customer_id` of the Primary Customer | [create customer](https://docs.atelio.com/embedded/reference/post_customers) |
+| Secondary Business | `account_holder_type` <br/> <br/> `primary_id` | `secondary` <br/> <br/> `business_id` of the Primary Business | [create business](https://docs.atelio.com/embedded/reference/post_businesses) |
+| Secondary Customer | `account_holder_type` <br/> <br/> `primary_id` | `secondary` <br/> <br/> `customer_id` of the Primary Customer | [create customer](https://docs.atelio.com/embedded/reference/post_customers) |
 
 ### Parent-Child
 
@@ -106,7 +106,7 @@ Multi-Card Experiences exist to share an overarching Parent card spend limit acr
 
 | Card type | Spend limit |
 |-----------|-------------|
-| Prepaid <br/> Debit <br/> Secured Charge Cards | The Parent card account spend limit is determined by the funds held in the account backing the card. <br/><br/> For example, in secured card programs, the balance of the Security Deposit Account (SDA) drives the Parent card's credit limit. |
+| Prepaid <br/> Debit <br/> Secured Charge Cards | The Parent card account spend limit is determined by the funds held in the account backing the card. <br/> <br/> For example, in secured card programs, the balance of the Security Deposit Account (SDA) drives the Parent card's credit limit. |
 | Unsecured&nbsp;Charge&nbsp;Cards <br/> Revolving&nbsp;Credit&nbsp;Cards | The Parent card account spend limit is determined by the result of an underwriting process. |
 
 Child card accounts may be given additional spend controls that will apply solely to that Child card. 
@@ -212,9 +212,9 @@ Link an external account, and fund the SDA.
 
 | Step | Endpoint | Remarks |
 | --- | --- | --- |
-| 9 | [Create a customer](https://docs.atelio.com/embedded/reference/post_customers) | • `account_holder_type`: \[ secondary\] <br/>• `primary_id`: UUID: Use the business\_ID <br/>• For compliance purposes, the brand should ensure that the child card users provide (i) first name, last name (ii) DOB (iii) address (iv) either email or phone for OTP |
-| 10 | [Perform CIP](https://docs.atelio.com/embedded/reference/post_verification_kyc) | • `program_id`: UUID: Program ID provided during setup <br/>For commercial child cards, a full KYC is not required, but rather we run a CIP (Customer Identification Program). A CIP only does a basic verification on customer information. Please allow up to 3 minutes before attempting to [retrieve the CIP status](https://docs.atelio.com/embedded/reference/get_verification_kyc). |
-| 11 | [Create&nbsp;a&nbsp;Child&nbsp;Card](https://docs.atelio.com/embedded/reference/post_cards) | • `parent_card_account_id`: UUID: Use the parent card account\_id from step (9) <br/>• `customer_id`: UUID: Use the customer ID returned from step (10) <br/>• `is_parent`: bool "\[true, false\]": set to False. <br/>• `program_id`: provided during setup. <br/>• `credit_limit`: `{integer in cents}` |
+| 9 | [Create a customer](https://docs.atelio.com/embedded/reference/post_customers) | • `account_holder_type`: \[ secondary\] <br/> • `primary_id`: UUID: Use the business\_ID <br/> • For compliance purposes, the brand should ensure that the child card users provide (i) first name, last name (ii) DOB (iii) address (iv) either email or phone for OTP |
+| 10 | [Perform CIP](https://docs.atelio.com/embedded/reference/post_verification_kyc) | • `program_id`: UUID: Program ID provided during setup <br/> For commercial child cards, a full KYC is not required, but rather we run a CIP (Customer Identification Program). A CIP only does a basic verification on customer information. Please allow up to 3 minutes before attempting to [retrieve the CIP status](https://docs.atelio.com/embedded/reference/get_verification_kyc). |
+| 11 | [Create&nbsp;a&nbsp;Child&nbsp;Card](https://docs.atelio.com/embedded/reference/post_cards) | • `parent_card_account_id`: UUID: Use the parent card account\_id from step (9) <br/> • `customer_id`: UUID: Use the customer ID returned from step (10) <br/> • `is_parent`: bool "\[true, false\]": set to False. <br/> • `program_id`: provided during setup. <br/> • `credit_limit`: `{integer in cents}` |
 
 ## Other API endpoints 
 
@@ -222,7 +222,7 @@ Link an external account, and fund the SDA.
 | --- | --- |
 | `Interact with a child card` |  |
 | [Manage a child card](https://docs.atelio.com/embedded/docs/manage-card) | Manages card states, reissuance, and card account closure. |
-| `Update a child card limit` | • `credit_limit`: `{integer in cents}` <br/>• While credit limits can be set during initial creation requests, this endpoint can be used to update an existing card's limit. |
+| `Update a child card limit` | • `credit_limit`: `{integer in cents}` <br/> • While credit limits can be set during initial creation requests, this endpoint can be used to update an existing card's limit. |
 | `Manage transactions and pay balances` |  |
-| [Retrieve transactions](https://docs.atelio.com/embedded/reference/get_transactions) | • `include_child_transactions`: boolean "\[true , false\]": Setting this to true will return all child transactions if the account is a parent account. This parameter requires `account_id` to be set. <br/>• `account_id`: Use the parent account id from step (9) while also setting `include_child_transactions=true` to get all transactions for the Business. |
-| [Make a payment](https://docs.atelio.com/embedded/reference/post-transfer) | • `Destination_account_id`: `{parent account ID}`: this is the account number from step (9). <br/>• Repayments must be made to the Parent account ID, repayments to the child account ID can cause unpredictable behaviour in the presentment of balances. <br/>• Atelio card programs require payment in full by the end of a statement |
+| [Retrieve transactions](https://docs.atelio.com/embedded/reference/get_transactions) | • `include_child_transactions`: boolean "\[true , false\]": Setting this to true will return all child transactions if the account is a parent account. This parameter requires `account_id` to be set. <br/> • `account_id`: Use the parent account id from step (9) while also setting `include_child_transactions=true` to get all transactions for the Business. |
+| [Make a payment](https://docs.atelio.com/embedded/reference/post-transfer) | • `Destination_account_id`: `{parent account ID}`: this is the account number from step (9). <br/> • Repayments must be made to the Parent account ID, repayments to the child account ID can cause unpredictable behaviour in the presentment of balances. <br/> • Atelio card programs require payment in full by the end of a statement |

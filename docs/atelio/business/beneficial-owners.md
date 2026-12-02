@@ -38,8 +38,8 @@ The `addresses` array contains the following parameters.
 | `street`       | Yes      | string  | Business' street, between 8 and 30 characters. May contain only alphanumeric characters and `. , _ - #` |
 | `street2`      |          | string  | Second line for the business' address; must be between 3 and 20 characters. |
 | `city`         | Yes      | string  | Business' city; maximum of 20 characters. |
-| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States)<br/>For non-U.S.: maximum of 20 characters. |
-| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code.<br/>For non-US: must be between 2 and 20 characters. |
+| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States) <br/> For non-U.S.: maximum of 20 characters. |
+| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code. <br/> For non-US: must be between 2 and 20 characters. |
 | `country`      | Yes      | string  | Business' country code in [ISO 3166-1 alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format. |
 | `is_primary`   | Yes      | boolean | Is this the business' primary address; either `true` or `false`. |
 
@@ -333,8 +333,8 @@ To create a beneficial owner's address, use the [CreateBeneficialOwnerAddress](h
 | `street`       | Yes      | string  | Business' street, between 8 and 30 characters. May contain only alphanumeric characters and `. , _ - #` |
 | `street2`      |          | string  | Second line for the business' address; must be between 3 and 20 characters. |
 | `city`         | Yes      | string  | Business' city; maximum of 20 characters. |
-| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States)<br/>For non-U.S.: maximum of 20 characters. |
-| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code.<br/>For non-US: must be between 2 and 20 characters. |
+| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States) <br/> For non-U.S.: maximum of 20 characters. |
+| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code. <br/> For non-US: must be between 2 and 20 characters. |
 | `country`      | Yes      | string  | Business' country code in [ISO 3166-1 alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format. |
 | `is_primary`   | Yes      | boolean | Is this the business' primary address; either `true` or `false`. |
 
@@ -449,8 +449,8 @@ To update a beneficial owner's address, use the [UpdateBeneficialOwnerAddress](h
 | `street`       | Yes      | string  | Business' street, between 8 and 30 characters. May contain only alphanumeric characters and `. , _ - #` |
 | `street2`      |          | string  | Second line for the business' address; must be between 3 and 20 characters. |
 | `city`         | Yes      | string  | Business' city; maximum of 20 characters. |
-| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States)<br/>For non-U.S.: maximum of 20 characters. |
-| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code.<br/>For non-US: must be between 2 and 20 characters. |
+| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States) <br/> For non-U.S.: maximum of 20 characters. |
+| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code. <br/> For non-US: must be between 2 and 20 characters. |
 | `country`      | Yes      | string  | Business' country code in [ISO 3166-1 alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format. |
 | `is_primary`   | Yes      | boolean | Is this the business' primary address; either `true` or `false`. |
 
@@ -679,10 +679,10 @@ We provide a `kyc.verification.status``passed`/`failed` response to the `callbac
 
 | Event enum values | Description |
 | --- | --- |
-| `kyc.verification.error` | KYC failed to complete due to a server error. Send a\<br/>```undefined<br/>POST /businesses/{business_id}/beneficial_owners/<br/>{beneficial_owner_id}/verification-kyc<br/>```<br/>to retry. |
+| `kyc.verification.error` | KYC failed to complete due to a server error. Send a\ <br/> ```undefined <br/> POST /businesses/{business_id}/beneficial_owners/ <br/> {beneficial_owner_id}/verification-kyc <br/> ``` <br/> to retry. |
 | `kyc.verification.failure` | KYC failed due to low confidence in the identity validation. |
 | `kyc.verification.success` | KYC passed. |
-| `kyc.verification.timeout` | KYC failed to complete due to a connection timeout. Send a<br/>```undefined<br/>POST /businesses/{business_id}/beneficial_owners/<br/>{beneficial_owner_id}/verification-kyc<br/>```<br/>to retry. |
+| `kyc.verification.timeout` | KYC failed to complete due to a connection timeout. Send a <br/> ```undefined <br/> POST /businesses/{business_id}/beneficial_owners/ <br/> {beneficial_owner_id}/verification-kyc <br/> ``` <br/> to retry. |
 | `kyc.verification.document_required` | KYC requires further information to continue. This includes a `documents` field that indicates the types of documents required. |
 | `kyc.verification.under_review` | KYC documents have been submitted and are under review, or a foreign beneficial owner's KYC has been routed to manual review for alternative verification methods. |
 

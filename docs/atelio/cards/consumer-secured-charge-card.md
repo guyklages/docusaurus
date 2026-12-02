@@ -511,7 +511,7 @@ To enable users to start spending immediately after initiating an ACH transfer, 
 
 Implementing Instant Funding for CBCs is a relatively simple technical process (described in the diagram below), and developers on Atelio typically can add Instant Funding to their application in under a week.
 
-![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_instant-funding-mechanism.png)
+![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_instant-funding-mechanism.png)
 
 #### Performing Instant Funding
 
@@ -546,7 +546,7 @@ There are two cases you'll see:
 | Webhook says that the ACH is now | Description |
 |----------------------------------|-------------|
 | `completed`                      | In this case, you'll return the full amount of the Instant Funding back to the Funding account, and the account will continue operating as usual. |
-| `returned`                       | This means that the ACH did not clear successfully (common reasons are that there were insufficient funds in the source account, the source account was closed, etc). In this case, you'll return the lesser of the instant funding amount and the current balance of the user's SDA into the Funding account. <br/><br/> For example, if a user initiates an ACH to fund their account, you trigger an instant funding to provide them $25 while the ACH is waiting to clear, the user spends $5 of the $25 on the card while the ACH is waiting to clear, and then the ACH gets returned, then assuming there have been no further deposits into the SDA, you will only be able to transfer $20 back into the Funding Account, with the $5 being losses on the program. |
+| `returned`                       | This means that the ACH did not clear successfully (common reasons are that there were insufficient funds in the source account, the source account was closed, etc). In this case, you'll return the lesser of the instant funding amount and the current balance of the user's SDA into the Funding account. <br/> <br/> For example, if a user initiates an ACH to fund their account, you trigger an instant funding to provide them $25 while the ACH is waiting to clear, the user spends $5 of the $25 on the card while the ACH is waiting to clear, and then the ACH gets returned, then assuming there have been no further deposits into the SDA, you will only be able to transfer $20 back into the Funding Account, with the $5 being losses on the program. |
 
 #### Example request to return funds:
 

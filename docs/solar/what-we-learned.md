@@ -59,7 +59,7 @@ That is, install as many solar panels as you can afford.
 
 Solar generation fluctuates throughout the year, so summer months generate about 2.5x as much energy as winter months.
 
-![Seasonal kWh highs and lows](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/Seasonal-kWh-production.png)
+![Seasonal kWh highs and lows](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Seasonal-kWh-production.png)
 
 This fluctuation creates:
 
@@ -79,7 +79,7 @@ That will result in even more of a surplus during summer, which is good because:
 
 For example, in our case:
 
-![4 more panels for 2% more](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/4-more-panels-for-2-percent-more.png)
+![4 more panels for 2% more](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/4-more-panels-for-2-percent-more.png)
 
 If you have an EV made in 2024 or newer, your EV has bidirectional charging built-in. That means your home solar system needs only 1 battery because you can use your EV's huge battery to be your home's second (and third and forth) solar battery.
 
@@ -210,7 +210,7 @@ From a fully charged state, during an overcast power outage:
 
 | Real-life example: Aakash Mehta, 2024 |
 |---------------------------------------|
-| _Thank goodness owning two Powerwalls has built-in redundancy for backup! I recently experienced Powerwall #2 failing to charge or deliver power. My 1st Powerwall was ON and working, and even though it wasn't communicating with the Tesla Gateway, it was still working fine and continued to charge and discharge, which saved me from using the grid mostly. <br/><br/> Only you can monitor to see if your Powerwall is functioning properly. If your Powerwall doesn't behave properly, immediately call 877-961-7652 Option #2 for 24x7 support from knowledgeable engineers who are really good in helping you reset the system and read the telemetry available from the Gateway. <br/><br/> Tip: they are located in Las Vegas and calling after 6pm PT generally results in getting engineers on the new shift who are more patient and have the empathy to look and talk to you much better than those in the morning shift._ |
+| _Thank goodness owning two Powerwalls has built-in redundancy for backup! I recently experienced Powerwall #2 failing to charge or deliver power. My 1st Powerwall was ON and working, and even though it wasn't communicating with the Tesla Gateway, it was still working fine and continued to charge and discharge, which saved me from using the grid mostly. <br/> <br/> Only you can monitor to see if your Powerwall is functioning properly. If your Powerwall doesn't behave properly, immediately call 877-961-7652 Option #2 for 24x7 support from knowledgeable engineers who are really good in helping you reset the system and read the telemetry available from the Gateway. <br/> <br/> Tip: they are located in Las Vegas and calling after 6pm PT generally results in getting engineers on the new shift who are more patient and have the empathy to look and talk to you much better than those in the morning shift._ |
 
 ## SoC of 1 vs 2 Powerwalls
 
@@ -236,7 +236,7 @@ The following graph shows the how the SoC fluctuates throughout the day in diffe
 - 1 battery won't last 1 full day of overcast and will require 8 - 10 hours of grid energy at night.
 - 2 batteries can last 3 - 4 days of overcast, while 3 batteries can last 6+ days.
 
-![](https://cdn.delivr.net/gh/guyklages/portfolio@master/solar/graph-of-multiple-Powerwall-SoC.png)
+![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/graph-of-multiple-Powerwall-SoC.png)
 
 ## 2nd battery avoids grid
 
@@ -252,7 +252,7 @@ The below graph shows data from our Tesla mobile app:
 
 | Graphs of solar vs battery vs grid                                                             | <div style={{ width: '360px' }}>Remarks</div> |
 |------------------------------------------------------------------------------------------------|-----------------------------------------------|
-| ![Energy sources with 1 Powerwall](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/energy-sources_1-powerwall.png) <br/><br/> ![Energy sources with 2 Powerwalls](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/energy-sources_2-powerwalls.png) | **2022** <br/> - **Mar:** PW issue that a second PW would've lessened. <br/> - **Aug:** a cheap, used 3rd-party Gateway breaker broke. <br/><br/> **2023** <br/> - **Jan:** two weeks we weren't home. <br/> - **Jul:** we installed a second Powerwall2. <br/> - **Sep:** started charging our EV at home, not office. <br/> - **Nov:** we installed a Heat Pump. <br/><br/> **2024** <br/> - **Aug:** we re-roofed and moved 6 NW panels to SE. <br/> - **Oct:** a heat wave caused our Powerwalls to stop supplying power occasionally until they cooled down. |
+| ![Energy sources with 1 Powerwall](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/energy-sources_1-powerwall.png) <br/> <br/> ![Energy sources with 2 Powerwalls](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/energy-sources_2-powerwalls.png) | **2022** <br/> - **Mar:** PW issue that a second PW would've lessened. <br/> - **Aug:** a cheap, used 3rd-party Gateway breaker broke. <br/> <br/> **2023** <br/> - **Jan:** two weeks we weren't home. <br/> - **Jul:** we installed a second Powerwall2. <br/> - **Sep:** started charging our EV at home, not office. <br/> - **Nov:** we installed a Heat Pump. <br/> <br/> **2024** <br/> - **Aug:** we re-roofed and moved 6 NW panels to SE. <br/> - **Oct:** a heat wave caused our Powerwalls to stop supplying power occasionally until they cooled down. |
 
 ## Where to place batteries
 
@@ -275,14 +275,14 @@ It's important to look at your solar panel app at least once per month to distin
 
 | Normal solar production | Normal cloudy production | <div style={{ width: '250px'}}> Abnormal solar production </div> |
 |-------------------------|--------------------------|---------------------------|
-| ![](https://cdn.delivr.net/gh/guyklages/portfolio@master/solar/solar-production-normal.png) | ![](https://cdn.delivr.net/gh/guyklages/portfolio@master/solar/solar-production-cloudy.jpg) | ![](https://cdn.delivr.net/gh/guyklages/portfolio@master/solar/solar-production-up-and-down.png) |
-| Normal solar production creates a smooth and constant flow of energy throughout the day. | When clouds pass by, production drops for a short while. |  When production fluctuates for most of the day, contact your installer. <br/><br/> (In this case, our inverter was overheating and needed coolant) |
+| ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/solar-production-normal.png) | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/solar-production-cloudy.jpg) | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/solar-production-up-and-down.png) |
+| Normal solar production creates a smooth and constant flow of energy throughout the day. | When clouds pass by, production drops for a short while. |  When production fluctuates for most of the day, contact your installer. <br/> <br/> (In this case, our inverter was overheating and needed coolant) |
 
 It's important to be aware of your monthly kWh generated and notice how each month compares to that month of the previous year.
 
 | Monthly kWh over the years | Remarks |
 |----------------------------|---------|
-| ![](https://cdn.delivr.net/gh/guyklages/portfolio@master/solar/Monthly-generated-kWh.png) | **Aug 2022** <br/> Expected drop since the Gateway breaker broke <br/><br/> **Aug 2024** <br/> Expected drop since we re-roofed <br/><br/> **Sep-Oct 2026** <br/> Abnormal drop due to the inverter overheating |
+| ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Monthly-generated-kWh.png) | **Aug 2022** <br/> Expected drop since the Gateway breaker broke <br/> <br/> **Aug 2024** <br/> Expected drop since we re-roofed <br/> <br/> **Sep-Oct 2026** <br/> Abnormal drop due to the inverter overheating |
 
 In Sep 2026, I noticed that we generated slightly fewer kWh than Sep 2025 and that it was less than the average of the past five Augusts' kWh, but I thought it might just be an anomoly.
 
@@ -371,7 +371,7 @@ Plan ahead which electrical appliances you'll use, and schedule their use to avo
 
 #### Graph of appliances' electrical use compared to 1, 2, and 3 Powerwall2 batteries
 
-![Appliance kW usage versus 1, 2, and 3 Powerwalls](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/appliance-kw-usage-1-2-3-powerwalls.png)
+![Appliance kW usage versus 1, 2, and 3 Powerwalls](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/appliance-kw-usage-1-2-3-powerwalls.png)
 
 
 ## Graph of bills and kWh
@@ -382,7 +382,7 @@ The below graphs show our utility bills and our journey to $0 utility bills:
 
 | Graphs of bills and usage                                                                      | <div style={{ width: '380px' }}>Remarks</div> |
 |------------------------------------------------------------------------------------------------|-----------------------------------------------|
-| ![Electric bills 2021-2026](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/electric-bills-2021-2026.png) <br/><br/><br/> ![kwH used and given 2021-2026](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/kWh-used-given_2021-2026.png) | **2021** <br/> - **Oct:** Solar installed; didn't know not activated <br/> - **Nov:** Laundry at night drained battery <br/> - **Dec:** solar panels activated <br/><br/> **2022** <br/> - **Jan:** Insulated walls and attic <br/> - **Feb:** Replaced water heater with electric one <br/> - **Feb:** electric water heater [wasn't backed up](./mistakes.md#get-whole-home-backup) <br/> - **Mar:** Fixed string issue (40% increase) <br/> - **Mar:** charged EV [overnight incorrectly](#when-to-charge-evs) <br/> - **Jul:** Faulty gateway breaker; 3.5 weeks offline <br/><br/> **2023** <br/> - **Jul:** Installed second Powerwall2 <br/> - **Aug:** started charging EV at home <br/> - **Nov:** Installed electric heat pump <br/><br/> **2024** <br/> - **Aug:** Re-roofed; moved six NW panels to SE <br/><br/> **2025** <br/> - **Dec:** Lowered thermostat to 67° |
+| ![Electric bills 2021-2026](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/electric-bills-2021-2026.png) <br/> <br/> <br/> ![kwH used and given 2021-2026](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/kWh-used-given_2021-2026.png) | **2021** <br/> - **Oct:** Solar installed; didn't know not activated <br/> - **Nov:** Laundry at night drained battery <br/> - **Dec:** solar panels activated <br/> <br/> **2022** <br/> - **Jan:** Insulated walls and attic <br/> - **Feb:** Replaced water heater with electric one <br/> - **Feb:** electric water heater [wasn't backed up](./mistakes.md#get-whole-home-backup) <br/> - **Mar:** Fixed string issue (40% increase) <br/> - **Mar:** charged EV [overnight incorrectly](#when-to-charge-evs) <br/> - **Jul:** Faulty gateway breaker; 3.5 weeks offline <br/> <br/> **2023** <br/> - **Jul:** Installed second Powerwall2 <br/> - **Aug:** started charging EV at home <br/> - **Nov:** Installed electric heat pump <br/> <br/> **2024** <br/> - **Aug:** Re-roofed; moved six NW panels to SE <br/> <br/> **2025** <br/> - **Dec:** Lowered thermostat to 67° |
 
 ## When to charge EVs
 
@@ -425,4 +425,4 @@ When I tested this feature on a sunny day in May with my two Powerwalls at 80% f
 - Soon after, production was 6.5 kW, as shown in the following screenshot of my [Netzero](https://www.netzero.energy/) app which displays the Tesla app data over time.
 
 
-![Go Off-Grid test via Netzero](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/Netzero_Solar_0.7-to-6.5_Off-Grid.jpg)
+![Go Off-Grid test via Netzero](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Netzero_Solar_0.7-to-6.5_Off-Grid.jpg)

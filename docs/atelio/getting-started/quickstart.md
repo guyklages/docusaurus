@@ -155,7 +155,7 @@ After creating and verifying an API key, your next step depends on which product
 
 | For product | Next step |
 | --- | --- |
-| - Cards<br/>- Accounts | [Creating a customer](https://docs.atelio.com/embedded/docs/create-a-customer-2) |
+| - Cards <br/> - Accounts | [Creating a customer](https://docs.atelio.com/embedded/docs/create-a-customer-2) |
 | - Identity | [Creating a flow](https://docs.atelio.com/embedded/docs/atelio-identity-portal) |
 | - Pay by Bank | [Set up payments](https://docs.atelio.com/embedded/docs/pay-by-bank-payments) |
 

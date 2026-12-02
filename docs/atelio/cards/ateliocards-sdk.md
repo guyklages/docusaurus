@@ -548,11 +548,11 @@ You can manipulate card numbers and expiry dates in a number of ways, as shown i
 
 | Change required | Replace this: | With this: |
 | --- | --- | --- |
-| To separate card number using dashes:<br/>`4111111111111111` --\> `4111-1111-1111-1111` | `'(\\d{4})(\\d{4})(\\d{4})(\\d{4})',` | `'$1-$2-$3-$4'` |
-| To separate card number using spaces:<br/>`4111111111111111` --\> `4111 1111 1111 1111` | `'(\\d{4})(\\d{4})(\\d{4})(\\d{4})',` | `'$1 $2 $3 $4'` |
-| To remove spaces:<br/>`4111 1111 1111 1111` --\> `4111111111111111` | `' '` | `''` |
-| To remove the first two dashes:<br/>`4111-1111-1111-1111` --\> `411111111111-1111` | `'-'` | `"", count: 2` |
-| To separate card expiry month and year using a slash:<br/>`122021` --\> `12/2021` | `'(\\d{2})(\\d{4})'` | `'$1/$2'` |
+| To separate card number using dashes: <br/> `4111111111111111` --\> `4111-1111-1111-1111` | `'(\\d{4})(\\d{4})(\\d{4})(\\d{4})',` | `'$1-$2-$3-$4'` |
+| To separate card number using spaces: <br/> `4111111111111111` --\> `4111 1111 1111 1111` | `'(\\d{4})(\\d{4})(\\d{4})(\\d{4})',` | `'$1 $2 $3 $4'` |
+| To remove spaces: <br/> `4111 1111 1111 1111` --\> `4111111111111111` | `' '` | `''` |
+| To remove the first two dashes: <br/> `4111-1111-1111-1111` --\> `411111111111-1111` | `'-'` | `"", count: 2` |
+| To separate card expiry month and year using a slash: <br/> `122021` --\> `12/2021` | `'(\\d{2})(\\d{4})'` | `'$1/$2'` |
 
 
 ## Setting a card's PIN

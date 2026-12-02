@@ -677,8 +677,8 @@ To create a business address, use the [CreateBusinessAddress](https://docs.ateli
 | `street`       | Yes      | string  | Business' street, between 8 and 30 characters. May contain only alphanumeric characters and `. , _ - #` |
 | `street2`      |          | string  | Second line for the business' address; must be between 3 and 20 characters. |
 | `city`         | Yes      | string  | Business' city; maximum of 20 characters. |
-| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States)<br/>For non-U.S.: maximum of 20 characters. |
-| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code.<br/>For non-US: must be between 2 and 20 characters. |
+| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States) <br/> For non-U.S.: maximum of 20 characters. |
+| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code. <br/> For non-US: must be between 2 and 20 characters. |
 | `country`      | Yes      | string  | Business' country code in [ISO 3166-1 alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format. |
 | `is_primary`   | Yes      | boolean | Is this the business' primary address; either `true` or `false`. |
 
@@ -798,8 +798,8 @@ To update a business address, use the [UpdateBusinessAddress](https://docs.ateli
 | `street`       | Yes      | string  | Business' street, between 8 and 30 characters. May contain only alphanumeric characters and `. , _ - #` |
 | `street2`      |          | string  | Second line for the business' address; must be between 3 and 20 characters. |
 | `city`         | Yes      | string  | Business' city; maximum of 20 characters. |
-| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States)<br/>For non-U.S.: maximum of 20 characters. |
-| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code.<br/>For non-US: must be between 2 and 20 characters. |
+| `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States) <br/> For non-U.S.: maximum of 20 characters. |
+| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code. <br/> For non-US: must be between 2 and 20 characters. |
 | `country`      | Yes      | string  | Business' country code in [ISO 3166-1 alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format. |
 | `is_primary`   | Yes      | boolean | Is this the business' primary address; either `true` or `false`. |
 

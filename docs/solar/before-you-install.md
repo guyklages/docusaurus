@@ -30,7 +30,7 @@ How many solar panels you need depends on:
 
 | Mounted on                       | Advantages         | Disadvantages    |
 |----------------------------------|--------------------|------------------|
-| [Ground <br/><br/> (or DAT)](#ground-mounted) | - Easier to remove snow, clean, and maintain <br/> - Isn't affected by roof age or repairs  <br/> - Better airflow keeps them cooler and more efficient <br/> - No need to pay $7k - $9k when re-roofing <br/> - Infinitely safer than climbing/walking on a roof <br/> - DAT produces 50% more power throughout the year | - Needs space in your backyard <br/> - 10-20% more expensive to install <br/> - Hard to find an installer |
+| [Ground <br/> <br/> (or DAT)](#ground-mounted) | - Easier to remove snow, clean, and maintain <br/> - Isn't affected by roof age or repairs  <br/> - Better airflow keeps them cooler and more efficient <br/> - No need to pay $7k - $9k when re-roofing <br/> - Infinitely safer than climbing/walking on a roof <br/> - DAT produces 50% more power throughout the year | - Needs space in your backyard <br/> - 10-20% more expensive to install <br/> - Hard to find an installer |
 | [Rooftop](#rooftop-mounted)      | Has the most installers | - Difficult to clean or maintain <br/> - Costs $7k - 9k to remove/reinstall |
 | [Carport](#carport-mounted)      | - Easier to clean and maintain <br/> - Isn't affected by roof repairs or replacement <br/> - Protects driveway vehicles | Need to build a structure over your driveway |
 | [Balcony](#balcony-mounted)      | - Easy to install yourself <br/> - Costs only $385 - $500 | - Smaller than rooftop installs <br/> - Produces 10% of rooftop installs |
@@ -44,7 +44,7 @@ Rooftop panels are the most common, but non-rooftop panels are cheaper in the lo
 
 | Dual-Axis Tracking (DAT) panels |  |
 |---------------------------------|--|
-| If you have a backyard that would allow Dual-Axis Tracking (DAT) panels, then each panel will produce ~50% more than being on a rooftop since these move with the sun: <br/> - East-to-west during the day <br/> - Flat-to-steep with the seasons <br/><br/> For example, twenty-four 200-watt (4.8 kW) DAT panels produce about the same as eighteen 400-watt (7.2 kW) rooftop panels. | ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/DAT-solar-panels.png) |
+| If you have a backyard that would allow Dual-Axis Tracking (DAT) panels, then each panel will produce ~50% more than being on a rooftop since these move with the sun: <br/> - East-to-west during the day <br/> - Flat-to-steep with the seasons <br/> <br/> For example, twenty-four 200-watt (4.8 kW) DAT panels produce about the same as eighteen 400-watt (7.2 kW) rooftop panels. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/DAT-solar-panels.png) |
 
 ### Rooftop-mounted
 
@@ -59,7 +59,7 @@ Solar installers calculate your needed number of rooftop panels based on the kWh
 
 | <div style={{ width: '630px' }}>Keep in mind:</div>   |    |
 |-------------------------------------------------------|----|
-| - Winter kWh usage is about twice as much as summer kWh usage. <br/><br/> - Winter months produce about one-third as much electricity as summer months. <br/><br/> - Panels degrade 0.5% per year; so after 40 years, panels produce 20% less.        | ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/Seasonal-kWh-production.png) |
+| - Winter kWh usage is about twice as much as summer kWh usage. <br/> <br/> - Winter months produce about one-third as much electricity as summer months. <br/> <br/> - Panels degrade 0.5% per year; so after 40 years, panels produce 20% less.        | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Seasonal-kWh-production.png) |
 
 #### Roof must be less than 10 years old
 
@@ -82,7 +82,7 @@ Building a carport over one's driveway is gaining popularity, but the $10k - $16
 
 | Carport solar panels |  |
 |----------------------|--|
-| If you have a driveway and would like to protect your vehicles from the elements, then building a sturdy carport for solar panels on top could be a good solution for you. | ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/solar-panel-carport.jpg) |
+| If you have a driveway and would like to protect your vehicles from the elements, then building a sturdy carport for solar panels on top could be a good solution for you. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/solar-panel-carport.jpg) |
 
 ### Balcony-mounted
 
@@ -90,7 +90,7 @@ Since the free-install plug-in solar panels have become legal in most states, ma
 
 | Balcony solar panels |  |
 |----------------------|--|
-| Whether you rent an apartment or own a home, balcony solar panels are cheap and takes less than one hour to install--just plug them into a microinverter after notifying your landlord or HOA. | ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/solar/balcony-solar-panels.png) |
+| Whether you rent an apartment or own a home, balcony solar panels are cheap and takes less than one hour to install--just plug them into a microinverter after notifying your landlord or HOA. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/balcony-solar-panels.png) |
 
 ## Ask many questions
 

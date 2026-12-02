@@ -13,7 +13,7 @@ To create a subscription, use the `POST /webhooks` operation and provide the par
 |-----------| --- | --- |
 | `url`     | string | URL to which the event should be sent. |
 | `description` | string | Freeform description of the webhook's intended use, for example `Jun 28 2021 KYC approved update`. |
-| `events`  | array&nbsp;of&nbsp;strings | One or more events to enable.<br/>For a list of events, see [Event types](https://docs.atelio.com/embedded/docs/event-subscriptions#event-types). |
+| `events`  | array&nbsp;of&nbsp;strings | One or more events to enable. <br/> For a list of events, see [Event types](https://docs.atelio.com/embedded/docs/event-subscriptions#event-types). |
 | `version` | string | The version of the webhook event envelope to use. |
 | `status`  | string | The status to set of the webhook, either `STATUS_ENABLED` or `STATUS_DISABLED`. |
 
@@ -341,7 +341,7 @@ To update a subscription, use the `PATCH /webhooks/{webhook_id}` operation and p
 | --- | --- | --- |
 | `url` | string | URL to which the event should be sent, for example, `www.bondjames.com`. |
 | `description` | string | Freeform description of the webhook's intended use. |
-| `events` | array of strings | One or more events to update.<br/>For a list of events, see [Event types](https://docs.atelio.com/embedded/docs/event-subscriptions#event-types). |
+| `events` | array of strings | One or more events to update. <br/> For a list of events, see [Event types](https://docs.atelio.com/embedded/docs/event-subscriptions#event-types). |
 | `version` | string | The version of the webhook event envelope to use. |
 | `status` | string | The status to set of the webhook, either `STATUS_ENABLED` or `STATUS_DISABLED`. |
 

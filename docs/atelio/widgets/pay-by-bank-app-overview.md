@@ -17,7 +17,7 @@ Our focus here is on leveraging the Pay by Bank product to enable users to make 
 | **Cost efficiency** | Processing fees are significantly lower compared to traditional card payments, such as $0.10 for ACH vs. 2-4% per card transaction. |
 | **Security**        | Users avoid sharing sensitive card or bank details outside the banking portal, minimizing fraud risk. |
 | **Fewer steps**     | Single-use and 1-click repeat payment experience. No need for card details. |
-| **Business value**  | Reduces payment processing costs for sticky-bank payments, with no need to store payments credentials -- making this attractive for merchants.<br/>Increases security, authentication, and verification via user-permissions for their users. |
+| **Business value**  | Reduces payment processing costs for sticky-bank payments, with no need to store payments credentials -- making this attractive for merchants. <br/> Increases security, authentication, and verification via user-permissions for their users. |
 | **Faster ACH**      | Same-day ACH processing. Atelio can also provide faster next-day ACH settlement with risk reserve and controls for trusted use cases. |
 | **Anti-fraud tools**  | Anti-fraud tools include entity and transactions screening and monitoring. |
 | **Account switching** | Customers can choose at any time to switch which bank account to pay from. |
@@ -43,8 +43,8 @@ Pay by Bank transactions are safer, more secure, and more private than physicall
 
 | User | Description |
 | --- | --- |
-| Consumer | Paying large dollar transactions, such as:<br/>• rent<br/>• utility bills<br/>• phone bills<br/>• internet and wi-fi bills<br/>• real-estate payments, such as closing costs and down payments<br/>• any other large purchase |
-| Merchant | Billers, Brands, Payment facilitators, and Property Management companies promote Pay by Bank to:<br/>• save on interchange costs associated with card payments<br/>• increase payment stickiness<br/>• reduce payment disruptions due to card expiration<br/>• get an opportunity to study the customer’s cash flow patterns<br/>• avoid the risk and security complications of storing the payer’s payment credentials |
+| Consumer | Paying large dollar transactions, such as: <br/> • rent <br/> • utility bills <br/> • phone bills <br/> • internet and wi-fi bills <br/> • real-estate payments, such as closing costs and down payments <br/> • any other large purchase |
+| Merchant | Billers, Brands, Payment facilitators, and Property Management companies promote Pay by Bank to: <br/> • save on interchange costs associated with card payments <br/> • increase payment stickiness <br/> • reduce payment disruptions due to card expiration <br/> • get an opportunity to study the customer’s cash flow patterns <br/> • avoid the risk and security complications of storing the payer’s payment credentials |
 
 ## Payment flow
 
@@ -69,16 +69,16 @@ The first time you use Pay by Bank, you'll see the following steps and screens:
   </thead>
   <tbody>
     <tr>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu01_-_Office_visit_-_without_Example.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu02_-_Atelio_uses_Plaid.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu03_-_plaid_-_choose_bank.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_tfu04_-_plaid_-_search_for_bank.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu01_-_Office_visit_-_without_Example.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu02_-_Atelio_uses_Plaid.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu03_-_plaid_-_choose_bank.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_tfu04_-_plaid_-_search_for_bank.png) </td>
     </tr>
     <tr>
       <td>Consumer selects <b>Pay by Bank</b> as their preferred payment option, which invokes the Atelio Pay by Bank widget.</td>
-      <td>Consumer begins to link the bank account of their choice.<br/><br/><br/> </td>
-      <td>Consumer selects their preferred bank.<br/><br/><br/> </td>
-      <td>Consumer can also type in their bank name in the search box. <br/><br/><br/> </td>
+      <td>Consumer begins to link the bank account of their choice. <br/> <br/> <br/> </td>
+      <td>Consumer selects their preferred bank. <br/> <br/> <br/> </td>
+      <td>Consumer can also type in their bank name in the search box. <br/> <br/> <br/> </td>
     </tr>
   </tbody>
 </table>
@@ -97,14 +97,14 @@ _... continuing the first-time payment flow ..._
   </thead>
   <tbody>
     <tr>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu07_-_chase_log_in.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu09_-_chase_select_bank_account.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu12_-_successful_link.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu07_-_chase_log_in.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu09_-_chase_select_bank_account.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu12_-_successful_link.png) </td>
       <td>  </td>
     </tr>
     <tr>
       <td>Consumer enters their username and password and then selects the <b>Sign in</b> button. </td>
-      <td>Consumer selects which account to use. <br/><br/> </td>
+      <td>Consumer selects which account to use. <br/> <br/> </td>
       <td>Plaid has successfully linked your bank account to your Atelio account. </td>
       <td> </td>
     </tr>
@@ -124,14 +124,14 @@ _... continuing the first-time payment flow ..._
   </thead>
   <tbody>
     <tr>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu13a_-_save_for_future_payments_or_not.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu14_-_confirm_payment.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu16_-_successful_submitted.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftu17_-_payment_in_progress.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu13a_-_save_for_future_payments_or_not.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu14_-_confirm_payment.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu16_-_successful_submitted.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftu17_-_payment_in_progress.png) </td>
     </tr>
     <tr>
       <td>Consumer is given the option to save their payment information for future purchases. <br/> <b>←</b> goes to the _Select a different &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;account?_ page. <br/> <b>x</b> &nbsp;&nbsp;goes to the _Cancel this &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;payment?_ page. </td>
-      <td>Consumer confirms payment. <br/><br/> </td>
+      <td>Consumer confirms payment. <br/> <br/> </td>
       <td>Consumer receives confirmation of payment submission. </td>
       <td>Consumer sees the status of their payment at any time. </td>
     </tr>
@@ -153,14 +153,14 @@ If you've used Pay by Bank before and saved your account earlier, then you have 
   </thead>
   <tbody>
     <tr>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftv21_-_Service_provider.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftv22_-_confirm_payment.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_ftv23_-_successful_submitted.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftv21_-_Service_provider.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftv22_-_confirm_payment.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_ftv23_-_successful_submitted.png) </td>
       <td> </td>
     </tr>
     <tr>
       <td>Consumer selects <b>Pay by Bank</b> as their preferred payment option, which invokes the Atelio Pay by Bank widget. </td>
-      <td>Consumer confirms payment. <br/><br/> </td>
+      <td>Consumer confirms payment. <br/> <br/> </td>
       <td>Consumer receives confirmation of payment submission. </td>
       <td> </td>
     </tr>
@@ -184,14 +184,14 @@ You can link an account in your Pay by Bank wallet or setting page at any time, 
   </thead>
   <tbody>
     <tr>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_pref1_-_Your_account.png) </td>
-      <td> ![](https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Atelio_pbb_pref2_-_pbb_settings_-_single.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_pref1_-_Your_account.png) </td>
+      <td> ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_pbb_pref2_-_pbb_settings_-_single.png) </td>
       <td> </td>
       <td> </td>
     </tr>
     <tr>
       <td>This page lets you manage your account at any time. </td>
-      <td>This page lists the account linked to your Pay by Bank Wallet. <br/><br/> This page lets you manage your account at any time. </td>
+      <td>This page lists the account linked to your Pay by Bank Wallet. <br/> <br/> This page lets you manage your account at any time. </td>
       <td> </td>
       <td> </td>
     </tr>

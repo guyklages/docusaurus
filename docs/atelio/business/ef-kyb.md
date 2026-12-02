@@ -15,7 +15,7 @@ In general, running a KYB in the sandbox results in a manual approval needed. Ho
 
 | Trigger EIN | Result |
 | --- | --- |
-| `11-1111111` | Auto-pass after filling out the Persona inquiry.<br/>- \*Note:\*\* Auto-pass will occur about five minutes after completing the Persona inquiry. |
+| `11-1111111` | Auto-pass after filling out the Persona inquiry. <br/> - \*Note:\*\* Auto-pass will occur about five minutes after completing the Persona inquiry. |
 | `22-2222222` | Auto-reject after filling out the Persona inquiry |
 | Any other EIN | KYB will be sent for manual approval |
 
@@ -33,7 +33,7 @@ There are three different KYB process flows that are tied to different sponsor b
 
 | Step | Description |
 | --- | --- |
-| 1. Obtain the `business_id` | Obtain the `business_id` by using the Business API to either:<br/>- [Retrieve an existing business](https://docs.atelio.com/embedded/reference/get_business)<br/>- [Create a new business](https://docs.atelio.com/embedded/reference/post_businesses) |
+| 1. Obtain the `business_id` | Obtain the `business_id` by using the Business API to either: <br/> - [Retrieve an existing business](https://docs.atelio.com/embedded/reference/get_business) <br/> - [Create a new business](https://docs.atelio.com/embedded/reference/post_businesses) |
 | 2. [Start KYB process](https://docs.atelio.com/embedded/docs/ef-kyb#start-kyb-process) | Initiate the KYB process on a business by calling the [StartKYB](https://docs.atelio.com/embedded/reference/post_kyb_2) endpoint. |
 | 3. [Listen for webhook events](https://docs.atelio.com/embedded/docs/ef-kyb#listen-for-webhook-events) | View your webhook events to check if KYB passed. |
 | 4. [Get KYB status](https://docs.atelio.com/embedded/docs/ef-kyb#get-kyb-status) | Retrieve the KYB status using the [GetKYBStatus](https://docs.atelio.com/embedded/reference/get_kyb) endpoint. |
@@ -57,7 +57,7 @@ Before starting, you need the following requirements:
 | Requirement | Description |
 | --- | --- |
 | A program ID | This is shared with you as part of the onboarding or go-live process. For details on what a program ID represents, see [Issue consumer secured charge card](https://docs.atelio.com/embedded/docs/issue-consumer-secured-charge-cards) . |
-| A business ID | Retrieve your `business_id` by either: <br/>- [Retrieving an existing business](https://docs.atelio.com/embedded/reference/get_business)<br/>- [Creating a new business](https://docs.atelio.com/embedded/reference/post_businesses) |
+| A business ID | Retrieve your `business_id` by either: <br/> - [Retrieving an existing business](https://docs.atelio.com/embedded/reference/get_business) <br/> - [Creating a new business](https://docs.atelio.com/embedded/reference/post_businesses) |
 | A registered webhook | We use [webhooks](https://docs.atelio.com/embedded/docs/webhook) to notify you of events that have happened as a result of certain API Requests or real-world events that have taken place. Our webhooks are provided for your convenience, and any information that is provided via webhook may also be obtained from our API. This guide will mainly deal with webhooks that pertain to the KYC/KYB process. |
 
 To start the KYB process, use the [StartKYB](https://docs.atelio.com/embedded/reference/post_kyb_2) endpoint.

@@ -14,7 +14,7 @@ import cdnLinkPlugin from './src/remark/cdn-link-plugin.js';
 const config = {
   title: 'Hi, I\'m Guy Klages!',
   tagline: '',
-  favicon: 'https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Guy-suit-head-shot.png',  // favicon.ico',
+  favicon: 'https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Guy-suit-head-shot.png',  // favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -111,7 +111,7 @@ presets: [
 
   themeConfig:
     {
-      image: 'https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Guy-suit-head-shot.png',
+      image: 'https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Guy-suit-head-shot.png',
       zoom: {
         selector: '.markdown :not(em) > img', // Targets images inside markdown
         background: {
@@ -131,7 +131,7 @@ presets: [
         title: 'Hi, I\'m Guy Klages （柯進強、ガイ-クラゲス）',
         // logo: {
         //   alt: 'My Site Logo',
-        //  src: 'https://cdn.jsdelivr.net/gh/guyklages/portfolio@master/Images/Guy-suit-head-shot.png',
+        //  src: 'https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Guy-suit-head-shot.png',
         // },
         items: [
           {

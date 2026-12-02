@@ -7,7 +7,7 @@ To execute a transfer, use the [CreateTransfer](https://docs.atelio.com/embedded
 | Parameter                | Required | Type   | Description |
 | ------------------------ | -------- | ------ | ----------- |
 | `ach`                    | Required if the origination or destination account is an external account | object | Details of the `ach` transfer to be made, as shown in the **ach** object table below. |
-| `amount`                 | Yes      | string | Transfer amount as a decimal string, for example `8550` being $85.50.<br/>Currently only USD is supported. |
+| `amount`                 | Yes      | string | Transfer amount as a decimal string, for example `8550` being $85.50. <br/> Currently only USD is supported. |
 | `description`            |          | string | Freeform description for the transfer. |
 | `destination_account_id` | Yes      | string | Atelio account UUID (36 characters) for the transfer destination account, for example `6f0e7dcb-6073-42df-bf02-ce71bd5fac3b`. |
 | `origination_account_id` | Yes      | string | Atelio account UUID (36 characters) for the originating account, for example `6f0e7dcb-6073-42df-bf02-ce71bd5fac3b`. |
@@ -16,7 +16,7 @@ The `ach` object has the structure shown in the table below.
 
 | ACH object   | Required | Type    | Description |
 | ------------ | -------- | ------- | ----------- |
-| `class_code` | Yes      | string  | ACH Standard Entry Class (SEC) code. One of:<br/>`CCD`, `PPD`, `WEB` |
+| `class_code` | Yes      | string  | ACH Standard Entry Class (SEC) code. One of: <br/> `CCD`, `PPD`, `WEB` |
 | `same_day`   | Yes      | boolean | ACH transfer network. Either `false`=standard, or `true`=same-day-ach. |
 
 

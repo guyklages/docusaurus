@@ -241,7 +241,7 @@ To troubleshoot this, try `kubectl delete pod <name> --grace-period=0 --force` o
 | <DefTerm def={<>Talk Group was an experiential English school in Shanghai and five other cities in China. <br/> <br/> I managed five software engineers who built on the database I designed as well as two graphic artists and three translators who helped me make the textbooks, activities, and other learning materials. I hired and managed 20+ teachers who wrote English-learning materials and taught them to our students.</>}>Talk Group</DefTerm>                    | Feb 2002 | May 2006 |  4.3    |  5        |  2       |  3          |  20+     |  20+    |
 | <DefTerm def={<>Pyramid Software was a startup company in Vietnam making an auction website to rival eBay. <br/> <br/> I managed 12 developers to build the website, two graphic artists who made the site look good, two translators who make our site multi-lingual, and one junior technical writer.</>}>Pyramid Software</DefTerm> | Feb 1998 | Aug 1999 |  1.5    |  12       |  2       |  2          |          |  1      |
 |                           |          |          | =====   | =====     | =====    | =====       | =====    | =====   |
-| Total years               |          |          | **8.4** | 5.8       |  5.8     |  5.8        | 4.3      | 4.1     |
+| Total years               |          |          | **8.4** |  5.8      |  5.8     |  5.8        |  4.3     |  8.4    |
 
 <DefinitionPanel/>
 

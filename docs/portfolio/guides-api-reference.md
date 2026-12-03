@@ -205,8 +205,8 @@ To troubleshoot this, try `kubectl delete pod <name> --grace-period=0 --force` o
 | <DefTerm def={<>NICE is a technology company specializing in customer relations management software, artificial intelligence, and digital and workforce engagement management. <br/> <br/> I documented how to install, configure, use, and troubleshoot their employee monitoring software.</>}>NICE Systems</DefTerm> | May 2014 | Sep 2014 |  0.4  |  ✅  |   |  ✅     |      |       |
 | <DefTerm def={<>The Jamaica Plain Veteran Affairs Medical Center is the primary outpatient and abulatory hub for military veterans. <br/> <br/> Their epidemiology department was converting from paper forms to electronic forms for their clinical trials. For these I documented user guides and wrote class materials to train PMs how to use the new system.</>}>V.A. Medical</DefTerm> | Feb 2011 | Dec 2013 |  2.7  |  ✅  |   | ✅ |  |  |
 | <DefTerm def={<>ADP offers payroll, tax, HR and HCM solutions for businesses of every size. <br/> <br/> I documented their processes and created database reports to automate big parts of their garnishments, payroll, AP/AR, GL, and reimbursements workflows.</>}>ADP Payroll</DefTerm>  | Oct 2008 | Dec 2010 | 2.2 | ✅ |  |  | ✅ |  |
-|                                               |          |          |       | ===== | ===== | ===== | ===== | ===== |
-|                                               |          |          |       |  8.2  |  1.2  |  5.8  |  2.7  |  0.5  |
+|                                               |          |          |       | =====   | ===== | ===== | ===== | ===== |
+| Total years                                   |          |          |       | **8.2** |  1.2  |  5.8  |  2.7  |  0.5  |
 
 <DefinitionPanel/>
 
@@ -216,14 +216,14 @@ To troubleshoot this, try `kubectl delete pod <name> --grace-period=0 --force` o
 
 <DefinitionProvider>
 
-| Company                                    | From     | Until    | Years | DITA | Framemaker | Oxygen | Pages |
-|--------------------------------------------|:--------:|:--------:|:-----:|:----:|:----------:|:------:|:-----:|
+| Company                                    | From     | Until    | Years | DITA    | Framemaker | Oxygen | Pages |
+|--------------------------------------------|:--------:|:--------:|:-----:|:-------:|:----------:|:------:|:-----:|
 | <DefTerm def={<>Auris Health is a medical robotics company that makes robotic-assisted technology. <br/> <br/> I documented their Monarch Platform, which is used for diagnostic and therapeutic bronchoscopic procedures, <br/> such as lung cancer detection.</>}>Auris Health</DefTerm> | Dec 2020 | May 2021 | 0.5 | ✅ | ✅ | ✅ |  |
 | <DefTerm def={<>ChargePoint makes chargers for electric vehicles. <br/> <br/> I wrote internal PDF guides for the managers of those chargers (such as a store manager at Target) to adjust the charging, billing, and power-sharing settings for cars parked in their parking lots.</>}>ChargePoint</DefTerm>    | Nov 2018 | May 2019 |  0.5  |  ✅  | ✅ |  ✅  |     |
 | <DefTerm def={<>The Apple department I worked in was responsible for the robots that assembled iPads. <br/> <br/> I documented how to activate, configure, operate, and troubleshoot these robots for their corresponding team in China.</>}>Apple</DefTerm>        | Jan 2015 | Jul 2015 |  0.5  |  ✅  |  |  |  ✅  |
 | <DefTerm def={<>Siemens Medical provides diagnostic imaging, laboratory diagnostics, and cancer care systems. <br/> <br/> I documented the usage, configuring, and troubleshooting of their CAT and CT scanners.</>}>Siemens Medical</DefTerm>  | Jan 2006 | Dec 2008 |  2.0  |  ✅  |  ✅ |  ✅  |  |
-|              |          |          |       | ===== | ===== | =====  | ===== |
-|              |          |          |       |  3.5  |  3.0  |  3.0   |  0.5  |
+|                                            |          |          |       | =====   | =====     | =====   | ===== |
+| Total years                                |          |          |       | **3.5** |  3.0      |  3.0    |  0.5  |
 
 <DefinitionPanel/>
 
@@ -233,14 +233,15 @@ To troubleshoot this, try `kubectl delete pod <name> --grace-period=0 --force` o
 
 <DefinitionProvider>
 
-| Company                   | From     | Until    | Years | Software <br/> engineers | Graphic <br/> artists  | Language <br/> translators | Teachers | Technical <br/> writers |
-|---------------------------|:--------:|:--------:|:-----:|:------------------------:|:----------------------:|:--------------------------:|:--------:|:-----------------------:|
-| <DefTerm def={<>Atelio was the fintech startup of FIS (Fidelity). <br/> <br/> I hired, mentored, and managed two technical writers.</>}>Atelio</DefTerm> | Aug 2024 | Oct 2025 | 1.3 | | | | | ✅ |
-| <DefTerm def={<>Nium was a fintech startup. <br/> <br/> I hired, mentored, and managed one technical writer.</>}>Nium</DefTerm> | Jan 2024 | Oct 2024 | 0.8 |  |  |  |  |  ✅  |
-| <DefTerm def={<>Talk Group was an experiential English school in Shanghai and five other cities in China. <br/> <br/> I managed five software engineers who built on the database I designed as well as two graphic artists and three translators who helped me make the textbooks, activities, and other learning materials, as well as 20+ teachers who taught those English-learning materials to our students.</>}>Talk Group</DefTerm>    | Feb 2002 | May 2006 |  4.3  |  ✅  |  ✅  |  ✅  |  ✅ |   |
-| <DefTerm def={<>Pyramid Software was a startup company in Vietnam making an auction website to rival eBay. <br/> <br/> I managed 12 developers who built the auction website, two graphic artists who made the site look good, and two translators who make our site support seven languages.</>}>Pyramid Software</DefTerm> | Feb 1998 | Aug 1999 | 1.5 | ✅ | ✅ | ✅ |  |  |
-|                           |          |          | ===== | =====                    |   =====                | =====                      | =====    | ===== |
-|                           |          |          | 7.9   | 5.8                      |    5.8                 |  5.8                       | 4.3      | 2.1   |
+| Company                   | From     | Until    | Years   | Engineers | Artists  | Translators | Teachers | Writers |
+|---------------------------|:--------:|:--------:|:-------:|:---------:|:--------:|:-----------:|:--------:|:-------:|
+| <DefTerm def={<>Atelio was the fintech startup of FIS (Fidelity). <br/> <br/> I hired, mentored, and managed two technical writers in another group.</>}>Atelio</DefTerm>         | Aug 2024 | Oct 2025 |  1.3    |           |          |             |          |  2      |
+| <DefTerm def={<>Nium was a fintech startup. <br/> <br/> I hired, mentored, and managed two technical writers, one in California and one in India.</>}>Nium</DefTerm>             | Jan 2024 | Oct 2024 |  0.8    |           |          |             |          |  2      |
+| <DefTerm def={<>VMware makes desktop virtualization products. <br/> <br/> I managed two junior technical writers.</>}>VMware</DefTerm>                    | Jun 2016 | Dec 2016 |  0.5    |           |          |             |          |  2      |
+| <DefTerm def={<>Talk Group was an experiential English school in Shanghai and five other cities in China. <br/> <br/> I managed five software engineers who built on the database I designed as well as two graphic artists and three translators who helped me make the textbooks, activities, and other learning materials, as well as 20+ teachers who wrote English-learning materials and taught them to our students.</>}>Talk Group</DefTerm>                    | Feb 2002 | May 2006 |  4.3    |  5        |  2       |  3          |  20+     |  20+    |
+| <DefTerm def={<>Pyramid Software was a startup company in Vietnam making an auction website to rival eBay. <br/> <br/> I managed 12 developers to build the website, two graphic artists who made the site look good, two translators who make our site multi-lingual, and one junior technical writer.</>}>Pyramid Software</DefTerm> | Feb 1998 | Aug 1999 |  1.5    |  12       |  2       |  2          |          |  1      |
+|                           |          |          | =====   | =====     | =====    | =====       | =====    | =====   |
+| Total years               |          |          | **8.4** | 5.8       |  5.8     |  5.8        | 4.3      | 4.1     |
 
 <DefinitionPanel/>
 

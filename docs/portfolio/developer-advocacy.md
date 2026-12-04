@@ -41,16 +41,6 @@ Nium
 | Atelio APIs                                     | _(Discontinued product)_ Nearly identical to Nium                           |
 | **[Nium APIs](./guides-api-reference.md#nium)** | Cards, Clients, Customers, Payins, Payouts, Reports, RFIs, Testing, Wallets |
 
-## SDK
-
-See the **[table of SDKs](./sdk-for-developers.md)** I've written for developers.
-
-
-## KB
-
-See the **[table of Knowledge Base articles](./kb-articles.md)** I've written for developers.
-
-
 ## Dev problems I've solved
 
 | Developer problem | My solution and _impact_ | Company |

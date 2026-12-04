@@ -101,7 +101,7 @@ const sidebars = {
     {
         type: 'category',
         label: 'Most impactful items',
-        collapsed: false,
+        collapsed: true,
         items: [
           {
             type: 'doc',
@@ -109,18 +109,6 @@ const sidebars = {
             label: 'Training',
             className: 'portfolio-sidebar-item',
           },
-          {
-            type: 'doc',
-            id: 'portfolio/most-impactful-software-engineering',
-            label: 'Software engineering',
-            className: 'portfolio-sidebar-item',
-          },
-          {
-            type: 'doc',
-            id: 'portfolio/most-impactful-automating',
-            label: 'Automating',
-            className: 'portfolio-sidebar-item',
-          }
         ],
     },
     {

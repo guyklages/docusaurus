@@ -96,43 +96,43 @@ const sidebars = {
               label: 'Diagrams and flows',
               className: 'portfolio-sidebar-item',
           },
+          {
+            type: 'doc',
+            id: 'portfolio/archived-work',
+            label: 'Archive of all work samples',
+            className: 'portfolio-sidebar-item',
+          },
         ]
     },
     {
         type: 'category',
-        label: 'Most impactful items',
+        label: 'Training',
         collapsed: true,
         items: [
           {
             type: 'doc',
             id: 'portfolio/most-impactful-training',
-            label: 'Training',
+            label: 'Most impactful training',
             className: 'portfolio-sidebar-item',
           },
+          {
+              type: 'doc',
+              id: 'portfolio/training',
+              label: 'Training & ID',
+              className: 'portfolio-sidebar-item sidebar-label-newlines',
+          },
+          {
+              type: 'doc',
+              id: 'portfolio/training-tools-and-stack',
+              label: 'Training Tools and Stack',
+              className: 'portfolio-sidebar-item',
+          },
         ],
-    },
-    {
-        type: 'doc',
-        id: 'portfolio/tools-and-stack',
-        label: 'Tools and Stack',
-        className: 'portfolio-sidebar-item',
-    },
-    {
-        type: 'doc',
-        id: 'portfolio/training',
-        label: 'Instructional design\nand training',
-        className: 'portfolio-sidebar-item sidebar-label-newlines',
     },
     {
       type: 'doc',
       id: 'portfolio/recommendations',
       label: 'LinkedIn Recommendations',
-      className: 'portfolio-sidebar-item',
-    },
-    {
-      type: 'doc',
-      id: 'portfolio/archived-work',
-      label: 'Archive of all work samples',
       className: 'portfolio-sidebar-item',
     },
   ],

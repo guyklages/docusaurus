@@ -218,11 +218,11 @@ To troubleshoot this, try `kubectl delete pod <name> --grace-period=0 --force` o
 
 | Company                                    | From     | Until    | Years | DITA    | Framemaker | Oxygen | Pages |
 |--------------------------------------------|:--------:|:--------:|:-----:|:-------:|:----------:|:------:|:-----:|
-| <DefTerm def={<>ChargePoint makes chargers for electric vehicles. <br/> <br/> I wrote internal PDF guides for the managers of those chargers (such as a store manager at Target) to adjust the charging, billing, and power-sharing settings for cars parked in their parking lots.</>}>ChargePoint</DefTerm>    | Nov 2018 | May 2019 |  0.5  |  ✅  | ✅ |  ✅  |     |
-| <DefTerm def={<>The Apple department I worked in was responsible for the robots that assembled iPads. <br/> <br/> I documented how to activate, configure, operate, and troubleshoot these robots for their corresponding team in China.</>}>Apple</DefTerm>        | Jan 2015 | Jul 2015 |  0.5  |  ✅  |  |  |  ✅  |
-| <DefTerm def={<>Siemens Medical provides diagnostic imaging, laboratory diagnostics, and cancer care systems. <br/> <br/> I documented the usage, configuring, and troubleshooting of their CAT and CT scanners.</>}>Siemens Medical</DefTerm>  | Jan 2006 | Dec 2008 |  2.0  |  ✅  |  ✅ |  ✅  |  |
-|                                            |          |          |       | =====   | =====     | =====   | ===== |
-| Total years                                |          |          |       | **3.5** |  3.0      |  3.0    |  0.5  |
+| <DefTerm def={<>ChargePoint makes chargers for electric vehicles. <br/> <br/> I wrote internal PDF guides for the managers of those chargers (such as a store manager at Target) to adjust the charging, billing, and power-sharing settings for cars parked in their parking lots.</>}>ChargePoint</DefTerm>                                     | Nov 2018 | May 2019 |  0.5  |  ✅     |   ✅       |  ✅   |       |
+| <DefTerm def={<>This department created the robots that assemble iPads. <br/> <br/> I documented how to activate, configure, operate, and troubleshoot these robots.</>}>Apple</DefTerm>            | Jan 2015 | Jul 2015 |  0.5  |  ✅     |            |       |   ✅  |
+| <DefTerm def={<>Siemens Medical provides diagnostic imaging. <br/> <br/> I documented the usage, configuring, and troubleshooting of CAT and CT scanners.</>}>Siemens Medical</DefTerm>      | Jan 2006 | Dec 2008 |  2.0  |  ✅     |     ✅     |  ✅   |       |
+|                                            |          |          |       | =====   | =====      | ===== | ===== |
+| Total years                                |          |          |       | **3.0** |  2.5       |  2.5  |  0.5  |
 
 <DefinitionPanel/>
 

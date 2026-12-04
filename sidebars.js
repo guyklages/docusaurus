@@ -87,7 +87,7 @@ const sidebars = {
           {
             type: 'doc',
             id: 'portfolio/most-impactful-ux-ui',
-            label: 'UX/UI consulting',
+            label: 'Most impactful UX/UI',
             className: 'portfolio-sidebar-item',
           },
           {

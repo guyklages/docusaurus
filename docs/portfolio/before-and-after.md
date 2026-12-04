@@ -2,7 +2,7 @@
 
 This page lists UX/UI items I improved whose impact wasn't measured but did make items more readable and less error-prone.
 
-For a list of items that had a measurable impact, see the **[most impactful UX/UI items I solved](./most-impactful-ux-ui-consulting.md)** page.
+For a list of items that had a measurable impact, see the **[most impactful UX/UI items I solved](./most-impactful-ux-ui.md)** page.
 
 ## Couchbase
 

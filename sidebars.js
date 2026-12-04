@@ -40,12 +40,36 @@ const sidebars = {
     { 
         type: 'category',
         label: 'Writing',
-        collapsed: false,
+        collapsed: true,
         items: [
+          {
+              type: 'doc',
+              id: 'portfolio/five-favorite',
+              label: '5 favorite samples',
+              className: 'portfolio-sidebar-item',
+          },
+          {
+              type: 'doc',
+              id: 'portfolio/most-impactful-tech-writing',
+              label: 'Technical writing',
+              className: 'portfolio-sidebar-item'
+          },
           {
               type: 'doc',
               id: 'portfolio/guides-api-reference',
               label: 'Guides and API reference',
+              className: 'portfolio-sidebar-item',
+          },
+          {
+              type: 'doc',
+              id: 'portfolio/writing-tools-and-stack',
+              label: 'Writing tools and stack',
+              className: 'portfolio-sidebar-item',
+          },
+          {
+              type: 'doc',
+              id: 'portfolio/before-and-after',
+              label: 'Before-and-After',
               className: 'portfolio-sidebar-item',
           },
           {
@@ -60,13 +84,19 @@ const sidebars = {
               label: 'KB articles',
               className: 'portfolio-sidebar-item',
           },
+          {
+            type: 'doc',
+            id: 'portfolio/most-impactful-ux-ui',
+            label: 'UX/UI consulting',
+            className: 'portfolio-sidebar-item',
+          },
+          {
+              type: 'doc',
+              id: 'portfolio/diagrams',
+              label: 'Diagrams and flows',
+              className: 'portfolio-sidebar-item',
+          },
         ]
-    },
-    {
-        type: 'doc',
-        id: 'portfolio/five-favorite',
-        label: '5 favorite samples',
-        className: 'portfolio-sidebar-item',
     },
     {
         type: 'category',
@@ -75,20 +105,8 @@ const sidebars = {
         items: [
           {
             type: 'doc',
-            id: 'portfolio/most-impactful-tech-writing',
-            label: 'Technical writing',
-            className: 'portfolio-sidebar-item'
-          },
-          {
-            type: 'doc',
             id: 'portfolio/most-impactful-training',
             label: 'Training',
-            className: 'portfolio-sidebar-item',
-          },
-          {
-            type: 'doc',
-            id: 'portfolio/most-impactful-ux-ui-consulting',
-            label: 'UX/UI consulting',
             className: 'portfolio-sidebar-item',
           },
           {
@@ -107,20 +125,8 @@ const sidebars = {
     },
     {
         type: 'doc',
-        id: 'portfolio/before-and-after',
-        label: 'Before and After',
-        className: 'portfolio-sidebar-item',
-    },
-    {
-        type: 'doc',
         id: 'portfolio/tools-and-stack',
         label: 'Tools and Stack',
-        className: 'portfolio-sidebar-item',
-    },
-    {
-        type: 'doc',
-        id: 'portfolio/diagrams',
-        label: 'Diagrams and illustrations',
         className: 'portfolio-sidebar-item',
     },
     {

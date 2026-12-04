@@ -32,10 +32,29 @@ const sidebars = {
         ]
     },
     {
-        type: 'doc',
-        id: 'portfolio/developer-advocacy',
-        label: 'Developer advocacy',
-        className: 'portfolio-sidebar-item',
+        type: 'category',
+        label: 'DevRel',
+        collapsed: true,
+        items: [
+          {
+              type: 'doc',
+              id: 'portfolio/developer-advocacy',
+              label: 'Developer advocacy',
+              className: 'portfolio-sidebar-item',
+          },
+          {
+              type: 'doc',
+              id: 'portfolio/sdk-for-developers',
+              label: 'SDK for developers',
+              className: 'portfolio-sidebar-item',
+          },
+          {
+              type: 'doc',
+              id: 'portfolio/kb-articles',
+              label: 'KB articles',
+              className: 'portfolio-sidebar-item',
+          },
+        ]
     },
     { 
         type: 'category',
@@ -70,18 +89,6 @@ const sidebars = {
               type: 'doc',
               id: 'portfolio/before-and-after',
               label: 'Before-and-After',
-              className: 'portfolio-sidebar-item',
-          },
-          {
-              type: 'doc',
-              id: 'portfolio/sdk-for-developers',
-              label: 'SDK for developers',
-              className: 'portfolio-sidebar-item',
-          },
-          {
-              type: 'doc',
-              id: 'portfolio/kb-articles',
-              label: 'KB articles',
               className: 'portfolio-sidebar-item',
           },
           {

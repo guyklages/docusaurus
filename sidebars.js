@@ -51,7 +51,7 @@ const sidebars = {
           {
               type: 'doc',
               id: 'portfolio/most-impactful-tech-writing',
-              label: 'Technical writing',
+              label: 'Most impactful technical writing',
               className: 'portfolio-sidebar-item'
           },
           {

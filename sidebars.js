@@ -7,6 +7,31 @@ const sidebars = {
         className: 'portfolio-sidebar-item',
     },
     {
+        type: 'category',
+        label: 'Coding',
+        collapsed: true,
+        items: [
+          {
+              type: 'doc',
+              id: 'portfolio/most-impactful-software-engineering',
+              label: 'Most impactful coding',
+              className: 'portfolio-sidebar-item',
+          },
+          {
+              type: 'doc',
+              id: 'portfolio/most-impactful-automating',
+              label: 'Most impactful automating',
+              className: 'portfolio-sidebar-item',
+          },
+          {
+              type: 'doc',
+              id: 'portfolio/coding-tools-and-stack',
+              label: 'Coding tools and stack',
+              className: 'portfolio-sidebar-item',
+          },
+        ]
+    },
+    {
         type: 'doc',
         id: 'portfolio/developer-advocacy',
         label: 'Developer advocacy',
@@ -14,7 +39,7 @@ const sidebars = {
     },
     { 
         type: 'category',
-        label: 'Developer docs',
+        label: 'Writing',
         collapsed: false,
         items: [
           {

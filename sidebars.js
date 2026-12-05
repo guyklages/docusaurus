@@ -70,7 +70,7 @@ const sidebars = {
           {
               type: 'doc',
               id: 'portfolio/most-impactful-tech-writing',
-              label: 'Most impactful technical writing',
+              label: 'Most impactful tech writing',
               className: 'portfolio-sidebar-item'
           },
           {

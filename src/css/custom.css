@@ -137,7 +137,7 @@ div[class*="codeBlockTitle"] {
   font-size: 1.2rem;
 }
 .theme-doc-sidebar-menu .menu__list .menu__link {
-  font-size: 0.8rem;
+  font-size: 1.1rem;
 }
 
 /* Increase font size of 1st-level TOC headings only (not on blog posts) */

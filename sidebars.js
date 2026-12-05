@@ -125,7 +125,7 @@ const sidebars = {
           {
               type: 'doc',
               id: 'portfolio/training',
-              label: 'Training & ID',
+              label: 'Training and ID',
               className: 'portfolio-sidebar-item sidebar-label-newlines',
           },
           {

@@ -29,7 +29,7 @@ For each of the courses below that I delivered to Product Managers and Developer
 
 </DefinitionProvider>
 
-### Training Trainers, TAs, and Writers
+### Training Trainers and Writers
 
 For each of the in-person trainings below that I delivered to Trainers, Teaching Assistants (TAs), Facilitators, and Writers:
 

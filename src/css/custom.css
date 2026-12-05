@@ -144,7 +144,12 @@ div[class*="codeBlockTitle"] {
 .table-of-contents > li > .table-of-contents__link {
   font-size: 1.2rem;
 }
-.blog-post-page .table-of-contents > li > .table-of-contents__link {
+/* 2nd-level TOC headings */
+.table-of-contents ul > li > .table-of-contents__link {
+  font-size: 1.1rem;
+}
+.blog-post-page .table-of-contents > li > .table-of-contents__link,
+.blog-post-page .table-of-contents ul > li > .table-of-contents__link {
   font-size: inherit;
 }
 
@@ -153,7 +158,10 @@ div[class*="codeBlockTitle"] {
    are prefixed by their folder, so match on that prefix. */
 html[class*="docs-doc-id-atelio/"] .table-of-contents > li > .table-of-contents__link,
 html[class*="docs-doc-id-nium/"] .table-of-contents > li > .table-of-contents__link,
-html[class*="docs-doc-id-couchbase/"] .table-of-contents > li > .table-of-contents__link {
+html[class*="docs-doc-id-couchbase/"] .table-of-contents > li > .table-of-contents__link,
+html[class*="docs-doc-id-atelio/"] .table-of-contents ul > li > .table-of-contents__link,
+html[class*="docs-doc-id-nium/"] .table-of-contents ul > li > .table-of-contents__link,
+html[class*="docs-doc-id-couchbase/"] .table-of-contents ul > li > .table-of-contents__link {
   font-size: inherit;
 }
 

@@ -1,14 +1,5 @@
 # Developer advocacy
 
-
-## API
-
-| Company                                         | API categories                                                              |
-|-------------------------------------------------|-----------------------------------------------------------------------------|
-| Atelio APIs                                     | _(Discontinued product)_ Nearly identical to Nium                           |
-| **[Nium APIs](./guides-api-reference.md#nium)** | Cards, Clients, Customers, Payins, Payouts, Reports, RFIs, Testing, Wallets |
-
-
 ## Dev problems I've solved
 
 | Developer problem | My solution and _impact_ | Company |
@@ -128,3 +119,10 @@ Nium
 - Client Prefund Account APIs let you track those funds across all currencies
 - Wallet-to-Wallet Transfers APIs move funds across different clients
 - Customer Virtual Accounts APIs manage virtual account numbers for a customer's wallet
+
+## API
+
+| Company                                         | API categories                                                              |
+|-------------------------------------------------|-----------------------------------------------------------------------------|
+| Atelio APIs                                     | _(Discontinued product)_ Nearly identical to Nium                           |
+| **[Nium APIs](./guides-api-reference.md#nium)** | Cards, Clients, Customers, Payins, Payouts, Reports, RFIs, Testing, Wallets |

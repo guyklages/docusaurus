@@ -44,6 +44,12 @@ const sidebars = {
           },
           {
               type: 'doc',
+              id: 'portfolio/events-and-communities',
+              label: 'Events & communities',
+              className: 'portfolio-sidebar-item',
+          },
+          {
+              type: 'doc',
               id: 'portfolio/sdk-for-developers',
               label: 'SDK for developers',
               className: 'portfolio-sidebar-item',

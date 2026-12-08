@@ -1,31 +1,6 @@
 # Developer advocacy
 
 
-## Published articles
-
-#### LinkedIn (21,000+ followers)
-
-| Title                                                                                         | Target audience |
-|-----------------------------------------------------------------------------------------------|-----------------|
-| [Gmail agent for job auto-replies](/blog/gmail-agent-for-job-auto-replies)                    | Job hunters     |
-| [15 passive ways for employers to find you](/blog/15-passive-ways-for-employers-to-find-you)  | Everyone        |
-| [13 active ways for employers to find you](/blog/13-active-ways-for-employers-to-find-you)    | Job hunters     |
-| [The healthier doughnut](/blog/the-healthier-doughnut)                                        | Everyone        |
-
-#### Fintech blog posts
-
-FIS/Atelio
-
-- Pay by Bank payment method allows payments without credit/debit card info
-- Consumer Secured Charge Card is an embeddable solution for many use cases
-- Identity solves for use cases across key customer channels
-
-Nium
-
-- Client Prefund Account APIs let you track those funds across all currencies
-- Wallet-to-Wallet Transfers APIs move funds across different clients
-- Customer Virtual Accounts APIs manage virtual account numbers for a customer's wallet
-
 ## API
 
 | Company                                         | API categories                                                              |
@@ -127,3 +102,29 @@ While at Couchbase, there was a potential customer who wanted to buy if he could
 - A few months later, Couchbase modified their example database to include these and other index types for all customers.
 
 For a complete list of database developer guides I wrote, see [Couchbase SQL++ developer guides](./guides-api-reference.md#couchbase)
+
+
+## Published articles
+
+#### LinkedIn (21,000+ followers)
+
+| Title                                                                                         | Target audience |
+|-----------------------------------------------------------------------------------------------|-----------------|
+| [Gmail agent for job auto-replies](/blog/gmail-agent-for-job-auto-replies)                    | Job hunters     |
+| [15 passive ways for employers to find you](/blog/15-passive-ways-for-employers-to-find-you)  | Everyone        |
+| [13 active ways for employers to find you](/blog/13-active-ways-for-employers-to-find-you)    | Job hunters     |
+| [The healthier doughnut](/blog/the-healthier-doughnut)                                        | Everyone        |
+
+#### Fintech blog posts
+
+FIS/Atelio
+
+- Pay by Bank payment method allows payments without credit/debit card info
+- Consumer Secured Charge Card is an embeddable solution for many use cases
+- Identity solves for use cases across key customer channels
+
+Nium
+
+- Client Prefund Account APIs let you track those funds across all currencies
+- Wallet-to-Wallet Transfers APIs move funds across different clients
+- Customer Virtual Accounts APIs manage virtual account numbers for a customer's wallet

@@ -142,12 +142,29 @@ const sidebars = {
           },
         ],
     },
-    {
-      type: 'doc',
-      id: 'portfolio/recommendations',
-      label: 'LinkedIn Recommendations',
-      className: 'portfolio-sidebar-item',
-    },
+        type: 'category',
+        label: 'Recommendations',
+        collapsed: true,
+        items: [
+        {
+          type: 'doc',
+          id: 'portfolio/recommendations-writer',
+          label: 'Technical Writer',
+          className: 'portfolio-sidebar-item',
+        },
+        {
+          type: 'doc',
+          id: 'portfolio/recommendations-coder',
+          label: 'Software Engineer',
+          className: 'portfolio-sidebar-item',
+        },
+        {
+          type: 'doc',
+          id: 'portfolio/recommendations-trainer',
+          label: 'Trainer / Teacher',
+          className: 'portfolio-sidebar-item',
+        },
+      ]
   ],
   sidebarAtelioGuides: [
     {

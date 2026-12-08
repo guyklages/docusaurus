@@ -142,6 +142,7 @@ const sidebars = {
           },
         ],
     },
+    {
         type: 'category',
         label: 'Recommendations',
         collapsed: true,
@@ -165,6 +166,7 @@ const sidebars = {
           className: 'portfolio-sidebar-item',
         },
       ]
+    }
   ],
   sidebarAtelioGuides: [
     {

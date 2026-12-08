@@ -4,11 +4,12 @@ const sidebars = {
         type: 'doc',
         id: 'portfolio/index',
         label: 'Overview',
-        className: 'portfolio-sidebar-item',
+        className: 'portfolio-sidebar-item nav-group',
     },
     {
         type: 'category',
         label: 'Coding',
+        className: 'nav-group nav-group--coding',
         collapsed: true,
         items: [
           {
@@ -34,6 +35,7 @@ const sidebars = {
     {
         type: 'category',
         label: 'DevRel',
+        className: 'nav-group nav-group--devrel',
         collapsed: true,
         items: [
           {
@@ -65,6 +67,7 @@ const sidebars = {
     { 
         type: 'category',
         label: 'Writing',
+        className: 'nav-group nav-group--writing',
         collapsed: true,
         items: [
           {
@@ -120,6 +123,7 @@ const sidebars = {
     {
         type: 'category',
         label: 'Training',
+        className: 'nav-group nav-group--training',
         collapsed: true,
         items: [
           {
@@ -145,6 +149,7 @@ const sidebars = {
     {
         type: 'category',
         label: 'Recommendations',
+        className: 'nav-group',
         collapsed: true,
         items: [
         {

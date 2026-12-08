@@ -1,6 +1,6 @@
 # Recommendations on LinkedIn
 
-## ADP Payroll - DBA
+## ADP Payroll
 
 | Recommendation | Person |
 | --- | --- |

@@ -9,7 +9,7 @@ tags: [fintech]
 
 # Building a local Gmail job-reply agent with Mistral and Ollama
 
-*This article describes how I built a privacy-first agent (with Mistral and Ollama) that drafts customized <br/> replies to recruiter emails without sending my inbox to the cloud.*
+*This article describes how I built a privacy-first agent (with Mistral and Ollama) that drafts <br/> customized replies to recruiter emails without sending my inbox to the cloud.* <br/><br/> [`github.com/guyklages/gmail-job-agent-public`](https://github.com/guyklages/gmail-job-agent-public) (MIT license, drafts only by default)
 
 
 ## The problem
@@ -115,6 +115,8 @@ flowchart TD
 ---
 
 ## Project structure
+
+The full source is on [`github.com/guyklages/gmail-job-agent-public`](https://github.com/guyklages/gmail-job-agent-public) (MIT license, drafts only by default)
 
 ```
 gmail-job-agent/

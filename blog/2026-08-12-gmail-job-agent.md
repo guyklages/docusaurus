@@ -7,7 +7,6 @@ tags: [fintech]
 
 <img src="https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Blog_GmailAgent-inbox.png" alt="Gmail agent for job auto-replies" width="384" height="256" />
 
-# Building a local Gmail job-reply agent with Mistral and Ollama
 
 *This article describes how I built a privacy-first agent (with Mistral and Ollama) that drafts <br/> customized replies to recruiter emails without sending my inbox to the cloud.* <br/><br/> [`github.com/guyklages/gmail-job-agent-public`](https://github.com/guyklages/gmail-job-agent-public) (MIT license, drafts only by default)
 
@@ -24,7 +23,7 @@ I wanted an agent that would:
 4. Attach my latest resume
 5. Run _entirely locally_ for security (no LLM API calls with email content)
 
-My target account: `guy.klages@gmail.com`
+My target account: `YOUR_EMAIL@gmail.com`
 
 
 ## Prerequisites
@@ -125,10 +124,10 @@ gmail-job-agent/
 ├── reply_builder.py                 # Deterministic reply rules
 ├── gmail_client.py                  # Gmail API: read, draft, label
 ├── setup_auth.py                    # One-time OAuth
-├── config.yaml                      # Account, resume path, mode, labels
+├── config.example.yaml              # Account, resume path, mode, labels
 ├── credentials.json                 # Google OAuth client (gitignored)
 ├── token.json                       # Refresh token (gitignored)
-└── com.guyklages.gmail-agent.plist  # Optional macOS background job
+└── com.example.gmail-agent.plist    # Optional macOS background job
 ```
 
 
@@ -168,10 +167,11 @@ After running `setup_auth.py`, I hit:
 **Fix:**
 
 1. **APIs & Services** → **OAuth consent screen**
-2. **Test users** → Add `guy.klages@gmail.com`
+2. **Test users** → Add `YOUR.EMAIL@gmail.com`
 3. Save, wait ~1 minute, rerun `setup_auth.py`
 
 Notes:
+
 - You do _not_ need Google verification for a personal single-user agent. 
 - Testing mode + your email address as a test user is enough.
 
@@ -246,13 +246,15 @@ All of `.venv/bin/python`, `python3`, and `python3.12` work the same.
 Success looks like:
 
 ```
-Authenticated successfully as guy.klages@gmail.com
+Authenticated successfully as YOUR.EMAIL@gmail.com
 Token saved to .../token.json
 ```
 
 ---
 
 ## Step 4: Reply rules in code
+
+The reply rules are in the `config.example.yaml` file under the `reply:` section.
 
 Pay-range detection uses regex:
 
@@ -415,12 +417,12 @@ Point config at a single PDF. Update that file when you revise your resume; the 
 
 ```yaml
 gmail:
-  account: guy.klages@gmail.com
+  account: YOUR.EMAIL@gmail.com
   source_label: Job
   processed_label: job-agent/processed
 
 resume:
-  path: /Users/guyklages/Downloads/Guy_Klages_resume.pdf
+  path: /Users/YOUR_USERNAME/Downloads/PATH/TO/YOUR_RESUME_FILENAME.pdf
 
 ollama:
   base_url: http://localhost:11434
@@ -431,8 +433,8 @@ mode: draft
 poll_interval_seconds: 300
 
 reply:
-  legal_name: Guy Klages
-  birth_month_day: "0231"
+  legal_name: Your Name
+  birth_month_day: "MMDD"
 ```
 
 ---

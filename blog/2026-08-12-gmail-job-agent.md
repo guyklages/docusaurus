@@ -215,7 +215,7 @@ messages = [
 
 If the model still wanders, parse markers like `JOB OPENING`, `HIRING`, `NOT A JOB`, etc.
 
-<mark>Lesson</mark> Never assume instruction-following models follow instructions. Always validate and parse defensively.
+<mark>Lesson for builders</mark> Never assume instruction-following models follow instructions. Always validate and parse defensively.
 
 ---
 

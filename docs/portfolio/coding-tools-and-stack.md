@@ -6,7 +6,7 @@
 |-------------------|--------------------------------------------------------------|
 | Languages         | JavaScript, Python, TypeScript, YAML, Go (Golang)            |
 | Databases         | Airtable, MySQL, NoSQL, PostgreSQL, SQL, SQL Server, T-SQL   |
-| IDE               | VS Code, Xcode                                               |
+| IDE               | PyCharm, VS Code, IntelliJ, Xcode, Eclipse                   |
 | Version Control   | Git, GitHub, GitLab (pipelines and feature flags)            |
 | Operating Systems | MacOS, Windows, Bash, Unix                                   |
 

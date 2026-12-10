@@ -4,7 +4,7 @@
 
 | Type              | Tool                                                         |
 |-------------------|--------------------------------------------------------------|
-| Languages         | JavaScript, Python, TypeScript, YAML                         |
+| Languages         | JavaScript, Python, TypeScript, YAML, Go (Golang)            |
 | Databases         | Airtable, MySQL, NoSQL, PostgreSQL, SQL, SQL Server, T-SQL   |
 | IDE               | VS Code, Xcode                                               |
 | Version Control   | Git, GitHub, GitLab (pipelines and feature flags)            |

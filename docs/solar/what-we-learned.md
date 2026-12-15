@@ -85,7 +85,7 @@ If you have an EV made in 2024 or newer, your EV has bidirectional charging buil
 
 ## Why more panels
 
-**Note:** This section assumes you want to avoid using the grid and want to reduce the ever-growing fees utility companies keep adding and increasing.
+Besides avoiding grid-use and wanting to reduce the ever-growing fees utility companies keep adding and increasing, it's good to oversize your solar panel system with more panels for many reasons:
 
 <details>
     <summary> Cloudy / rainy / winter days </summary>
@@ -136,7 +136,7 @@ Money or credits earned from giving your excess electricity above **$400/year** 
 </details>
 
 <details>
-    <summary> Your grid pays a fraction of what they charge you </summary>
+    <summary> Your utility company pays a fraction of what they charge you </summary>
 
 - Most summer days generate a surplus that can fill three or four batteries each day.
 - And that surplus will be used during the darker winter months.

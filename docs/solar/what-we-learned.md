@@ -337,7 +337,7 @@ To reduce your use of the Grid, go to your Tesla app _Settings_ and select **Sel
 - If your Powerwall2 falls below your minimum setting (Tesla recommends 20%).
 - Very brief (1 - 3 seconds) "transition periods" of 0.1 - 0.2 kW when energy usage spikes from a big appliance.
 
-### Storm Watch needs a 2nd battery
+### Storm Watch: 2 batteries
 
 **Note:** If you live in an outage-prone area, then this tip may not apply to you since you may want to keep your battery fully charged as often as possible.
 
@@ -345,7 +345,7 @@ Storm Watch uses the Grid to fully charge your battery; but if your battery is u
 
 If you need to use Storm Watch, it's highly recommended you get a second or third battery.
 
-### How many appliances at a time?
+### Multiple appliances
 
 It depends on your battery. Most batteries can output only 5.7 kW. To avoid drawing from the Grid, keep in mind:
 

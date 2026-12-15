@@ -119,7 +119,9 @@ On days that generate very little power, you'll wish you had more panels to char
 
 ## Why 2+ batteries are needed
 
-**Note:** This section assumes you want to avoid using the grid and [avoid 1-battery system inconveniences](#tips-for-1-battery-systems).
+:::note
+This section assumes you want to avoid using the grid and [avoid 1-battery system inconveniences](#tips-for-1-battery-systems).
+:::
 
 I've never heard of anyone wishing they had fewer batteries.
 

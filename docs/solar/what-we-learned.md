@@ -59,7 +59,7 @@ That is, install as many solar panels as you can afford because solar generation
 
 | Summer months generate ~ 2.5x as much as winter |   |
 |-------------------------------------------------|---|
-| ![Seasonal kWh highs and lows](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Seasonal-kWh-production.png) | For our 8.5 kW system in California: <br/> - June / July / Aug &nbsp; generate 1400 - 1750 kWh <br/> - Mar / Apr / May &nbsp;&nbsp; generate &nbsp; 700 - 1400 kWh <br/> - Sep / Oct / Nov &nbsp; generate 1400 - &nbsp; 700 kWh <br/> - Dec / Jan / Feb &nbsp; generate &nbsp;&nbsp; 500 - &nbsp;&nbsp; 700 kWh <br/><br/> Winter produces way less than we expected! <br/><br/> Summer almost makes up for winter and probably would if we had a few more panels. |
+| ![Seasonal kWh highs and lows](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Seasonal-kWh-production.png) | For our 8.5 kW system in California: <br/> - June / July / Aug &nbsp; generate 1400 - 1750 kWh <br/> - Mar / Apr / May &nbsp;&nbsp;&nbsp; generate &nbsp; 700 - 1400 kWh <br/> - Sep / Oct / Nov &nbsp;&nbsp;&nbs; generate 1400 - &nbsp; 700 kWh <br/> - Dec / Jan / Feb &nbsp;&nbsp;&nbsp; generate &nbsp;&nbsp; 500 - &nbsp;&nbsp; 700 kWh <br/><br/> Winter produces way less than we expected! <br/><br/> Summer almost makes up for winter and probably would if we had a few more panels. |
 
 This fluctuation creates:
 

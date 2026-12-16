@@ -55,11 +55,11 @@ Other things to consider:
 
 ## Install as much as you can
 
-That is, install as many solar panels as you can afford.
+That is, install as many solar panels as you can afford because solar generation fluctuates throughout the year.
 
-Solar generation fluctuates throughout the year, so summer months generate about 2.5x as much energy as winter months.
-
-![Seasonal kWh highs and lows](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Seasonal-kWh-production.png)
+| Summer months generate about 2.5x as much energy as winter months |   |
+|-------------------------------------------------------------------|---|
+| ![Seasonal kWh highs and lows](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Seasonal-kWh-production.png) | For our 8.5 kW system in California: <br/> - June/July/Aug generate 1400 - 1750 kWh <br/> - Mar/Apr/May generate 700 - 1400 kWh <br/> - Sep/Oct/Nov generate 1400 - 700 kWh <br/> - Dec/Jan/Feb generate 500 - 700 kWh <br/><br/> Winter produces way less than we expected! <br/><br/> Summer almost makes up for winter and probably would if we had a few more panels. |
 
 This fluctuation creates:
 
@@ -67,6 +67,8 @@ This fluctuation creates:
 - a deficit of energy during winter months --> that is drawn from the grid.
 
 <mark> So, if you size your solar array based on _annual_ kWh usage on your electric bills, then you won't have enough to power your home during a winter outage --> you will be affected just like houses without solar panels. </mark> <br/>
+
+&nbsp;
 
 **The solution is to size your solar array on the single month that uses the most kWh and then multiply that number by 12 to calculate your "annual" usage**.
 

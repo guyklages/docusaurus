@@ -224,12 +224,12 @@ The State of Charge (SoC) fluctuates throughout the day based on season and weat
 
 Having only one Powerwall, we had the following SoC values:
 
-|                        | Highest SoC | Highest SoC time | Lowest SoC     | Lowest SoC time |
-|------------------------|:-----------:|:----------------:|:--------------:|:---------------:|
-| Sunny summer days      | 100%        | 10 - 11 am       | 30 - 60%       | Sunrise         |
-| Sunny spring/fall days | 50 - 90%    | 1 - 3 pm         | 20 - 30%       | Sunrise         |
-| Sunny winter days      | 20 - 50%    | 3 - 5 pm         | Setting on app | 9 - 11 pm       |
-| Overcast / rainy days  | 20 - 40%    | 4 - 6 pm         | Setting on app | 9 - 11 pm       |
+|                        | Highest SoC | Highest SoC time | | Lowest SoC     | Lowest SoC time |
+|------------------------|:-----------:|:----------------:|-|:--------------:|:---------------:|
+| Sunny summer days      | 100%        | 10 - 11 am       | | 30 - 60%       | Sunrise         |
+| Sunny spring/fall days | 50 - 90%    | 1 - 3 pm         | | 20 - 30%       | Sunrise         |
+| Sunny winter days      | 20 - 50%    | 3 - 5 pm         | | Setting on app | 9 - 11 pm       |
+| Overcast / rainy days  | 20 - 40%    | 4 - 6 pm         | | Setting on app | 9 - 11 pm       |
 
 The following graph shows the how the SoC fluctuates throughout the day in different conditions:
 

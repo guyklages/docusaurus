@@ -205,7 +205,7 @@ My website portfolio has examples of all four kinds of page that Diátaxis defin
 | Framework                   | Main idea                                                        | My written example                               |
 |-----------------------------|------------------------------------------------------------------|--------------------------------------------------|
 | [Diátaxis](https://diataxis.fr/)                     | Sort content by reader need into the four types above            | (see above examples)                             |
-| [DITA](https://www.oasis-open.org/committees/dita/)  | XML topics types as concept, task, or reference, built for reuse | [Oxygen, XMetaL, and FrameMaker](#years-of-dita) |
+| [DITA](https://www.oasis-open.org/committees/dita/)  | XML topics types as concept, task, or reference, built for reuse | [Oxygen, XMetaL, and AEM](#years-of-dita) |
 | [Every Page is Page One](https://everypageispageone.com/)  | Each page stands alone, since readers arrive from search   | [Google consolidation where readers had to assemble an answer from many linked pages](https://guyklages.com/portfolio/most-impactful-tech-writing#defragmented-5yo-doc-set) |
 | [Minimalism](https://mitpress.mit.edu/9780262031639/the-nurnberg-funnel/) | Get users doing real tasks fast, cut the reading, support error recovery | [Nium onboarding](https://guyklages.com/portfolio/most-impactful-tech-writing#70-more--70-fewer) |
 

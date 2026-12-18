@@ -4,6 +4,8 @@
 // src/components/PageSearch). For every doc and blog post it emits
 //   {title, url, sections: [{h: heading, a: anchor, t: lowercased text}]}
 // to a generated JSON file, exposed to client code as `@search-index`.
+// After the build it also writes build/mcp-index.json (full Markdown per page)
+// for the read-only MCP server in api/mcp.ts.
 
 const fs = require('fs');
 const path = require('path');
@@ -78,8 +80,20 @@ function readSource(siteDir, source) {
   }
 }
 
+// Markdown for the MCP server (api/mcp.ts): frontmatter and MDX import/export
+// lines are dropped so agents get readable text.
+function toAgentMarkdown(raw) {
+  return raw
+    .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '')
+    .split(/\r?\n/)
+    .filter((line) => !/^(import|export)\s/.test(line))
+    .join('\n')
+    .trim();
+}
+
 module.exports = function searchIndexPlugin(context) {
   let indexPath = null;
+  let mcpPages = [];
 
   return {
     name: 'search-index-plugin',
@@ -100,13 +114,20 @@ module.exports = function searchIndexPlugin(context) {
       }
 
       const index = [];
+      mcpPages = [];
       for (const {title, url, source} of entries) {
         const raw = readSource(context.siteDir, source);
         if (raw === null) continue;
         index.push({title, url, sections: parseSections(raw, title)});
+        mcpPages.push({title, url, markdown: toAgentMarkdown(raw)});
       }
 
       indexPath = await actions.createData('search-index.json', JSON.stringify(index));
+    },
+
+    // Read-only content snapshot served to the MCP function at /mcp-index.json.
+    async postBuild({outDir}) {
+      fs.writeFileSync(path.join(outDir, 'mcp-index.json'), JSON.stringify(mcpPages));
     },
 
     configureWebpack() {

@@ -22,3 +22,6 @@ Developer Advocate and Technical Writer with 10+ years of experience in develope
 ## About Guy Klages
 - [Tools and stack](/portfolio/tools-and-stack): Tools and stack.
 - [Recommendations](/portfolio/recommendations): LinkedIn recommendations. 
+
+## MCP server
+- Read-only MCP server (streamable HTTP): https://guyklages.com/mcp — tools: list_pages, search_site, get_page.

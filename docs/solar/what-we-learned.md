@@ -49,7 +49,7 @@ Other things to consider:
 - Panels last many decades--latest studies state solar panels last at least 40 or 50 years.
 - Panels degrade 0.5% per year, so by year 40, your system will generate 20% less than their first year.
 - Electricity rates keep increasing, so it's best to [oversize your solar panel system as much as you can](#install-as-much-as-you-can).
-- Batteries seem expensive but are totaaly worth it--and are necessary for evenings, cloudy days, and outtages.
+- Batteries seem expensive but are completely worth it--and are necessary for evenings, cloudy days, and outtages.
 - 10-year financing is probably the most affordable method (we paid $260/mo) since there's no penalty on extra payments.
 
 

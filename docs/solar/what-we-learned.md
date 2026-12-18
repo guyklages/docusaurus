@@ -398,7 +398,7 @@ The below graphs show our utility bills and our journey to $0 utility bills:
 ### The best time to charge
 
 - When your Powerwall is full and excess energy is going to the Grid.
-- Tesla's Charge On Sunshine automatically adjusts the amps charging your EV to match your excess kW.
+- Tesla's _Charge On Sunshine_ automatically adjusts the amps charging your EV to match your excess kW.
 
 **Note:**  For longest EV battery life, keep EV batteries charged 50-80% and charge them slowly (1-5 kW).
 

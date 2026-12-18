@@ -26,14 +26,14 @@ When we finally got our first single-family house, we were thrilled to be free f
 
 | Mistake | Cost               | Days              | Solution |
 |---------|:------------------:|:-----------------:|----------|
-| We upgraded our roof _before_ upgrading our furnace. | [$20,000 roof + $100/year](./what-we-learned.md#no-battery----grid-usage) | 3 | Install the heat pump first, then remove unused vents and move any active vents to the shaded side before re-roofing. <br/> <br/> Moving vents to the shaded side avoids panel installation on the shaded side. |
-| We upgraded to a heat pump two years after solar installation, so now we have too few panels for our winter kWh usage. | [$390/year](./what-we-learned.md#no-battery----grid-usage) (two years) | 1,100 | Install your heat pump one winter before getting solar panels to know your true kWh usage. |
+| We upgraded our roof _before_ upgrading our furnace. | [$20,000 roof + $100/year](./what-we-learned.md#2nd-battery-avoids-grid) | 3 | Install the heat pump first, then remove unused vents and move any active vents to the shaded side before re-roofing. <br/> <br/> Moving vents to the shaded side avoids panel installation on the shaded side. |
+| We upgraded to a heat pump two years after solar installation, so now we have too few panels for our winter kWh usage. | [$390/year](./what-we-learned.md#2nd-battery-avoids-grid) (two years) | 1,100 | Install your heat pump one winter before getting solar panels to know your true kWh usage. |
 
 ### Upgrade your main panel to 200 amps
 
 | Mistake | Cost               | Days              | Solution |
 |---------|:------------------:|:-----------------:|----------|
-| We trusted our installer who didn't explain the limitations of a 70-amp panel and said "It's fine", so big appliances weren't backed up and drew tons of power from the grid.| [$800](./what-we-learned.md#no-battery----grid-usage) | 720 | Upgrade your main panel to 200-amp before solar installation. |
+| We trusted our installer who didn't explain the limitations of a 70-amp panel and said "It's fine", so big appliances weren't backed up and drew tons of power from the grid.| [$800](./what-we-learned.md#2nd-battery-avoids-grid) | 720 | Upgrade your main panel to 200-amp before solar installation. |
 | After upgrading our main panel, it took five months to find someone to fix the "partial backup" to be a "whole backup". | $1,000 + $600 labor | 150 | Our installer would've fixed this for free if we had upgraded our main panel on our own before solar installation. |
 
 ### Hire licensed contractors

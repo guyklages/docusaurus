@@ -36,7 +36,7 @@ claude mcp add --transport http guyklages https://guyklages.com/mcp
 
 ### Claude Desktop and claude.ai
 
-Open **Settings > Connectors**, choose **Add custom connector**, and enter `https://guyklages.com/mcp`.
+Click **Plugins**, then the **Add** dropdown, then choose **Add custom connector**, and enter `https://guyklages.com/mcp`.
 
 ### Cursor and other clients
 

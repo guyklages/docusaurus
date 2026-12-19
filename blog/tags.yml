@@ -67,3 +67,12 @@ vm:
   label: VM
   permalink: /vm
   description: vm tag description
+ai:
+  label: AI
+  permalink: /ai
+  description: Articles about AI agents and tools
+
+mcp:
+  label: MCP
+  permalink: /mcp
+  description: Articles about the Model Context Protocol

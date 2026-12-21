@@ -2,6 +2,8 @@
 
 ## Event hosting
 
+I ran events end-to-end and have co-hosted with Training and Product colleagues for the following companies and events:
+
 | Company                                | Venue | <div style={{ width: '170px' }}>Topic</div> | Audience | Crowd | Details |
 |----------------------------------------|-------|---------------------------------------------|----------|-------|---------|
 | Atelio <br/> <sup>_2024-2025_</sup>    | Monthly [MeetUps](https://www.meetup.com/find/?keywords=Atelio&source=EVENTS) | Atelio products | - Devs <br/> - PMs | 20+ | Ran events end-to-end: <br/> - Found venues <br/> - Negotiated food & drink prices <br/> - Showcased Atelio products <br/> - Cleaned up and packed up |

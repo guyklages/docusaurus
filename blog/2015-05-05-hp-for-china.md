@@ -13,6 +13,7 @@ I left a stable software engineering role at HP in Mountain View to start an Eng
 
 I was confident I would do well because I had:
 
+- 2 years of Chinese classes in college
 - 5 years' experience teaching English to foreign exchange students in college
 - 3 years' experience writing and improving curriculum for other teachers
 - 3 years' experience studying Chinese and using it while living in Taiwan

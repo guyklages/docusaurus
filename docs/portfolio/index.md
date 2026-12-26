@@ -6,6 +6,8 @@ hide_table_of_contents: true
 
 import { DefinitionProvider, DefTerm, DefinitionPanel } from '@site/src/components/DefTerm';
 
+**Languages:** English (native), and Mandarin Chinese (professional working proficiency; studied in college, then 6 years in Taipei and Shanghai)
+
 <table style={{borderCollapse: 'separate', borderSpacing: 0}}>
 <tbody>
 <tr>

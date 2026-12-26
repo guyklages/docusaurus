@@ -105,7 +105,7 @@ TEDxBeaconStreet wanted their Adventures guidebook (left side) to have a newer a
 
 ### 25% more players and sales
 
-#### Mica Games (Seattle, remote part-time) –– <mark> 25% more players and revenue from my suggested changes to his games </mark>
+#### Mica Games (Seattle, remote part-time, 1998-2014) –– <mark> 25% more players and revenue from my suggested changes to his games </mark>
 
 | Before  | After  |
 |---------|--------|

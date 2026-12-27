@@ -54,11 +54,13 @@ Add the server to the client's MCP configuration. The exact file and keys vary b
 
 ## Try it
 
-After connecting, ask your agent:
+After connecting, ask your agent anything you'd like to know. The following are some examples.
 
-- "List the pages in Guy Klages's portfolio."
-- "Search guyklages.com for webhook documentation."
-- "Get the page /portfolio/kb-articles and summarize it."
+| Agent prompt                                          | Agent response |
+|-------------------------------------------------------|----------------|
+| "List the pages in Guy Klages's portfolio"            | Guy Klages's portfolio has 27 pages under /portfolio: <br/><br/> Overview and highlights <br/><br/> Portfolio: `/portfolio/` <br/> Five favorite samples: `/portfolio/five-favorite` <br/> Before and After: `/portfolio/before-and-after` <br/> Archive of all work samples: `/portfolio/archived-work` <br/><br/> Most impactful work <br/><br/> Automating: `/portfolio/most-impactful-automating` <br/> Software engineering: `/portfolio/most-impactful-software-engineering` <br/> Technical writing: `/portfolio/most-impactful-tech-writing` <br/> Training: `/portfolio/most-impactful-training` <br/> UX/UI: `/portfolio/most-impactful-ux-ui` <br/><br/> ... |
+| "Search guyklages.com for webhook documentation       | The main webhook documentation on guyklages.com is a set of six pages in the Atelio docs: <br/><br/> [Webhooks]()	&emsp; Introduction to webhooks as asynchronous, server-to-server "HTTP callbacks" <br/> [Webhook subscriptions]() &emsp; Creating event subscriptions with POST to the webhooks API <br/> [Webhook requests]() &emsp; Configuring a callback URL, and accepting and handling events <br/> [Webhook events]() &emsp; Subscribing to one or more events <br/> [Webhook payloads]() &emsp; Sample JSON payloads for each event <br/> [Testing webhooks]() &emsp; Setting up a listener to test events |
+| "Get the page /portfolio/kb-articles and summarize it |  |
 
 ## How it works
 

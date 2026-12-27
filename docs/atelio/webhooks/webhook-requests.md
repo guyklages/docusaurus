@@ -9,7 +9,7 @@ This guide describes how to accept and handle webhook events.
 
 ## Configuring a callback URL 
 
-The webhook callback URL used for an event subscription needs to be configured on the your system to accept an HTTPS `POST` request in JSON format. After verifying the request signature provided in the headers, the preconfigured endpoint needs to return a `200` (OK) or `201` (created) HTTP response code to the Webhooks API request made using the `atelio.com` domain. All webhook requests come from this domain which must be whitelisted on your system for further authentication.
+The webhook callback URL used for an event subscription needs to be configured on your system to accept an HTTPS `POST` request in JSON format. After verifying the request signature provided in the headers, the preconfigured endpoint needs to return a `200` (OK) or `201` (created) HTTP response code to the Webhooks API request made using the `atelio.com` domain. All webhook requests come from this domain which must be whitelisted on your system for further authentication.
 
 > 📘 **Webhook authentication**
 >

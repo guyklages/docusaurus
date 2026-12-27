@@ -103,6 +103,24 @@ table.fixedFourColumn th {
   width: 25%;
 }
 
+/* Opt-in sticky table header: wrap a table in <div className="sticky-header">.
+   Infima makes each table its own scroll box (display: block; overflow: auto),
+   which keeps a header from sticking to the page, so undo that here. Desktop
+   only: narrow screens keep the sideways scrolling. */
+@media (min-width: 997px) {
+  .sticky-header table {
+    display: table;
+    overflow: visible;
+  }
+  .sticky-header thead th {
+    position: sticky;
+    top: var(--ifm-navbar-height);
+    z-index: 1;
+    /* Collapsed borders don't travel with a sticky cell, so draw the underline */
+    box-shadow: inset 0 -2px 0 var(--ifm-table-border-color);
+  }
+}
+
 div[class*="codeBlockTitle"] {
   font-size: 0.75rem;
 }

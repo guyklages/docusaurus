@@ -35,7 +35,7 @@ The process of changing the license file is straightforward and you have two opt
 | Option | Description |
 |:------:|-------------|
 | A      | If you run a newer version of the UEM installer, the MSI installer will ask you for a license file. If you specify a new license file, the MSI installer will copy that new license file to the local installation folder of UEM during the upgrade. This works for both manual and unattended MSI installations. |
-| B      | If you have a new license file, you can simply rename that file to “FlexEngine.lic” and copy it to the installation folder of the UEM agent, overwriting the exiting license file. You need to do this for each computer where the UEM agent is installed. |
+| B      | If you have a new license file, you can simply rename that file to “FlexEngine.lic” and copy it to the installation folder of the UEM agent, overwriting the existing license file. You need to do this for each computer where the UEM agent is installed. |
 
 UEM 9.0 made a change to the license file check; on computers that have Horizon Agent, you don't need a UEM license file. In this case, the MSI installer will not ask you for a license file.
 

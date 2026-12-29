@@ -279,7 +279,7 @@ The following table summarizes [Bob Vila's article](https://www.bobvila.com/arti
 
 - When there's little or no sun: evenings, nights, winters, cloudy/rainy/foggy days, outages, or blackouts.
 
-### Electric Vehicles (EVs)
+<h3 id="electric-vehicles-evs">Electric Vehicles (EVs)</h3>
 
 #### Do car chargers come with inverters?
 

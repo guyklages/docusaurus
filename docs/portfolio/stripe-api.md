@@ -878,7 +878,7 @@ The following are the arguments of this feature.
 | `shipping`      | Optional | Shipping information for the charge. Helps prevent fraud on charges for physical goods. Default is `{}` | 
 | `customer`      | Either `customer` or `source` is required | The ID of an existing customer that will be charged in this request. |
 | [`source`](#create-source) | Either `customer` or `source` is required | A payment source to be charged, such as a credit card. If you also pass a customer ID, the source must be the ID of a source belonging to the customer. Otherwise, if you do not pass a customer ID, the source you provide must either be a token, like the ones returned by Stripe.js, or a dictionary containing a user’s credit card details, with the options described below. Although not all information is required, the extra info helps prevent fraud. |
-| `statement_descriptor` | Optional | An arbitrary string to be displayed on your customer’s credit card statement. This may be up to 22 characters. As an example, if your website is `RunClub` and the item you’re charging for is a race ticket, you may want to specify a `statement_descriptor` of `RunClub 5K race ticket`. The statement description may not include `<>"'` characters, and will appear on your customer’s statement in capital letters. Non-ASCII characters are automatically stripped. While most banks display this information consistently, some may display it incorrectly or not at all. Default is `None` |
+| `statement_descriptor` | Optional | An arbitrary string to be displayed on your customer’s credit card statement. This may be up to 22 characters. As an example, if your website is `RunClub` and the item you’re charging for is a race ticket, you may want to specify a `statement_descriptor` of `RunClub 5K race ticket`. The statement descriptor may not include `< > " '` characters, and will appear on your customer’s statement in capital letters. Non-ASCII characters are automatically stripped. While most banks display this information consistently, some may display it incorrectly or not at all. Default is `None` |
 
 #### `create-source`
 
@@ -1113,7 +1113,7 @@ The following are the _optional_ arguments of this feature.
 
 | Attribute      | Definition |
 |----------------|------------|
-| `description`  | An arbitrary string which you can attach to a charge object. It is displayed when in the web interface alongside the charge. Note that if you use Stripe to send automatic email receipts to your customers, your receipt emails will include the `description` of the charges that they are describing. This will be unset if you POST an empty value. This can be unset by updating the value to `None` and then saving. Default is `None`. |
+| `description`  | An arbitrary string which you can attach to a charge object. It is displayed in the web interface alongside the charge. Note that if you use Stripe to send automatic email receipts to your customers, your receipt emails will include the `description` of the charges that they are describing. This will be unset if you POST an empty value. This can be unset by updating the value to `None` and then saving. Default is `None`. |
  `fraud_details` | A set of key/value pairs you can attach to a charge giving information about its riskiness. If you believe a charge is fraudulent, include a `user_report` key with a value of `fraudulent` . If you believe a charge is safe, include a `user_report` key with a value of `safe`. Note that you must refund a charge before setting the `user_report` to `fraudulent`. Stripe will use the information you send to improve our fraud detection algorithms. Default is `{}` |
 | `metadata`     | A set of key/value pairs that you can attach to a charge object. It can be useful for storing additional information about the charge in a structured format. You can unset individual keys if you POST an empty value for that key. You can clear all keys if you POST an empty value for metadata. You can unset an individual key by setting its value to `None` and then saving. To clear all keys, set metadata to `None`, then save. Default is `{}` |
 | `receipt_email` | This is the email address that the receipt for this charge will be sent to. If this field is updated, then a new email receipt will be sent to the updated address. Default is `None` |
@@ -1213,7 +1213,7 @@ The following are the arguments in this feature.
 | `amount`          | Optional  | The amount to capture, which must be less than or equal to the original amount. Any additional amount will be automatically refunded. |
 | `application_fee` | Optional  | An application fee to add on to this charge. Can only be used with Stripe Connect. |
 | `receipt_email`   | Optional  | The email address to send this charge’s receipt to. This will override the previously-specified email address for this charge, if one was set. Receipts will not be sent in test mode. |
-| `statement_descriptor` | Optional | An arbitrary string to be displayed on your customer’s credit card statement. This may be up to 22 characters. As an example, if your website is `RunClub` and the item you’re charging for is a race ticket, you may want to specify a `statement_descriptor` of `RunClub 5K race ticket`. The statement description may not include `<>"'` characters, and will appear on your customer’s statement in capital letters. Non-ASCII characters are automatically stripped. Updating this value will overwrite the previous statement descriptor of this charge. While most banks display this information consistently, some may display it incorrectly or not at all. |
+| `statement_descriptor` | Optional | An arbitrary string to be displayed on your customer’s credit card statement. This may be up to 22 characters. As an example, if your website is `RunClub` and the item you’re charging for is a race ticket, you may want to specify a `statement_descriptor` of `RunClub 5K race ticket`. The statement descriptor may not include `< > " '` characters, and will appear on your customer’s statement in capital letters. Non-ASCII characters are automatically stripped. Updating this value will overwrite the previous statement descriptor of this charge. While most banks display this information consistently, some may display it incorrectly or not at all. |
 
 The following is an example request: 
 
@@ -1411,19 +1411,19 @@ The following is an example response:
 }
 ```
 
-##  &nbsp; 
+##  &nbsp;
 
 ## Authentication API
 
 Authenticate your account when using the API by including your secret API key in the request. You can manage your API keys in the Dashboard. Your API keys carry many privileges, so be sure to keep them secret! Do not share your secret API keys in publicly accessible areas such as GitHub, client-side code, and so forth.
 
-To use your API keys, assign it to `Stripe.apiKey`. The Python will then automatically send this key in each request.
+To use your API keys, assign them to `Stripe.apiKey`. The Python library will then automatically send this key in each request.
 
 All API requests must be made over HTTPS. Calls made over plain HTTP will fail. API requests without authentication will also fail.
 
 The following is an example request. You can set the default API key, or you can always pass a key directly to an object’s constructor. Authentication is transparently handled for you in subsequent method calls.
 
-```
+```bash
 Stripe.apiKey = "test_BQokikJOvBiI2HlWgH4olfQ2";
 ```
 
@@ -1431,7 +1431,7 @@ Stripe.apiKey = "test_BQokikJOvBiI2HlWgH4olfQ2";
 
 ### Errors
 
-Stripe uses conventional HTTP response codes to indicate the success or failure of an API request. However, not all errors map cleanly onto HTTP response codes. When a request is valid but does not complete successfully (for example, a card is declined), we return a 402 error code. 
+Stripe uses conventional HTTP response codes to indicate the success or failure of an API request. However, not all errors map cleanly onto HTTP response codes. When a request is valid but does not complete successfully (for example, a card is declined), we return a `402` error code.
 
 #### HTTP status code
 
@@ -1444,7 +1444,7 @@ The following table shows an HTTP status code summary:
 | `401` - Unauthorized   | No valid API key provided. |
 | `402` - Request Failed | The parameters were valid but the request failed. | 
 | `404` - Not Found      | The requested resource does not exist. 
-| `409` - Conflict       | The request conflict with another request, perhaps due to using the same idempotent key. |
+| `409` - Conflict       | The request conflicts with another request, perhaps due to using the same idempotent key. |
 | `429` - Too Many Requests | Too many requests hit the API too quickly. |
 | `500`, `502`, `503`, `504` - Server Errors | Something went wrong on Stripe’s end. (These are rare.) |
 
@@ -1456,7 +1456,7 @@ The following table shows the error types that you might come across:
 |------------|---------|
 | `api_connection_error`  | Failure to connect to Stripe’s API. |
 | `api_error `            | API errors cover any other type of problem (for example, a temporary problem with Stripe’s servers) and are extremely uncommon. |
-| `authentication-error`  | Failure to properly authenticate yourself in the request. |
+| `authentication_error`  | Failure to properly authenticate yourself in the request. |
 | `card_error`            | Card errors are the most common type of error you should expect to handle. They result when the user enters a card that cannot be charged for some reason. |
 | `invalid_request_error` | Invalid request errors arise when your request has invalid parameters. |
 | `rate_limit_error`      | Too many requests hit the API too quickly. 
@@ -1483,7 +1483,7 @@ The following table shows the kind of card error that might occur:
 
 ### Handling errors 
 
-Our API libraries raise exceptions for many reasons, such as failed charge, invalid parameters, authentication errors, and network
+Our API libraries raise exceptions for many reasons, such as failed charges, invalid parameters, authentication errors, and network
 unavailability. We recommend writing code that gracefully handles all possible API exceptions as shown in the following example. 
 
 ```json
@@ -1643,7 +1643,7 @@ The following details some common metadata use cases that you might come across:
 
 ### Pagination
 
-All top-level API resources have support for bulk fetches via “list” API methods. For instance you can list charge, list customers, and list invoices. These list API methods share a common structure, taking at least these three parameters:
+All top-level API resources have support for bulk fetches via “list” API methods. For example, you can list charges, customers, or invoices. These list API methods share a common structure, taking at least these three parameters:
 
 - `limit`
 - `starting_after`
@@ -1739,7 +1739,7 @@ The following table details some _optional_ arguments that you will come across.
 |----------|------------| 
 | `limit`          | A limit on the number of objects to be returned, between 1 and 100. |
 | `starting_after` | A cursor for use in pagination. `starting_after` is an object ID that defines your place in the list. <br/> For example, if you make a list request and receive 100 objects, ending with `obj_foo`, your subsequent call can include `starting_after=obj_foo` to fetch the next page of the list. |
-| `ending_before`  | A cursor for use in pagination. `ending_before` is an object ID that defines your place in the list. <br/> For example, if you make a list request and receive 100 objects, starting `obj_bar`, your subsequent call can include `ending_before=obj_bar` to fetch the previous page of the list. |
+| `ending_before`  | A cursor for use in pagination. `ending_before` is an object ID that defines your place in the list. <br/> For example, if you make a list request and receive 100 objects, starting with `obj_bar`, your subsequent call can include `ending_before=obj_bar` to fetch the previous page of the list. |
 
 The following table details some response formats that you will come across.
 
@@ -1781,7 +1781,7 @@ Each API request has an associated request identifier. You can find this value i
 
 When we make backwards-incompatible changes to the API, we release new, dated versions. Read our API upgrades guide to see our API changelog and to learn more about backwards compatibility.
 
-All request will use your account API settings, unless you override the API version. The changelog lists every available version. Note that events generated by aPI requests will always be structured according to your account API version.
+All requests use your account API settings, unless you override the API version. The changelog lists every available version. Note that events generated by API requests will always be structured according to your account API version.
 
 The following is an example version request:
 
@@ -1855,7 +1855,7 @@ The following table details all the attributes of the `balance_transaction` obje
 | `id`           | string    | The unique ID. |
 | `object`       | string    | The value is `balance_transaction` |
 | `amount`       | integer   | Gross amount of the transaction, in cents. |
-| `available_on` | timestamp | The date the transaction in net funds will become available in the Stripe balance. |
+| `available_on` | timestamp | The date the transaction's net funds will become available in the Stripe balance. |
 | `created`      | timestamp | Date created |
 | `currency`     | currency  | The currency used |
 | `description`  | string    | Memo field for any remarks |
@@ -1863,7 +1863,7 @@ The following table details all the attributes of the `balance_transaction` obje
 | [`fee_details`](#fee_details) | list    | Detailed breakdown of fees (in cents) paid for this transaction. |
 | `net`          | integer   | Net amount of the transaction, in cents. |
 | `source`       | string    |The Stripe object this transaction is related to. |
-| [`sourced_transfer](#sourced_transfer) | list | The transfers (if any) for which source is a `source_transaction` |
+| [`sourced_transfer`](#sourced_transfer) | list | The transfers (if any) for which source is a `source_transaction` |
 | `status`       | string    | If the transaction’s net funds are available in the Stripe balance yet. Valid values are `available` or `pending`. | 
 | `type`         | string | Transaction type valid values: <br/> `adjustment` <br/> `application_fee` <br/> `application_fee_refund and charge` <br/> `payment` <br/> `payment_refund` <br/> `refund and transfer` <br/> `transfer_cancel` <br/> `transfer_failure` <br/> `transfer_refund` |
 

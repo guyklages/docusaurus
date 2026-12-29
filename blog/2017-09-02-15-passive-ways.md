@@ -20,7 +20,7 @@ But did you know that LinkedIn supports media? Build your portfolio of work samp
 
 - Documents
 - Photos / screenshots
-- Powerpoint presentations
+- PowerPoint presentations
 - Excel sheets
 - Videos
 
@@ -32,9 +32,9 @@ Since my current and six previous companies in the U.S. and Asia _found me_ on L
 
 It's a 3-step process:
 
-1. Add ***all*** your resume info, skills, accomplishments, and samples.
-2. Add ***all*** the people you've ever worked with or studied with.
-3. Eventually, one of your contact's friends (or that friend's friend) will see you while searching for someone with your skills.
+1. Add **_all_** your resume info, skills, accomplishments, and samples.
+2. Add **_all_** the people you've ever worked with or studied with.
+3. Eventually, one of your contacts' friends (or that friend's friend) will see you while searching for someone with your skills.
 
 
 
@@ -91,7 +91,7 @@ Replace the long default URL with a personalized one such as `linkedin.com/in/my
 
 - Add the "Honors & Awards" section to your profile.
 - Summarize (re-list) the accomplishments you've achieved in your school/career in _single_-line bullet points.
-- (add the company name in parenthesis)
+- (add the company name in parentheses)
 
 ## Add all education info
 
@@ -101,7 +101,7 @@ Replace the long default URL with a personalized one such as `linkedin.com/in/my
 
 ## Add all "Languages"
 
-- Add the "Languges" section to your profile and list all those you speak or have studied.
+- Add the "Languages" section to your profile and list all those you speak or have studied.
 - Add your level of fluency in each--including your native language.
 - This makes you appear more international and social.
 
@@ -113,7 +113,7 @@ If you have earned any certificates or completed any trainings, add the "Certifi
 
 Pictures are worth a thousand words, and employers/recruiters want to _see_ what you have actually made and are capable of.
 
-Buy a domain with your name in it (prices have come way down!) and use PrestaShop or other website-making tool and then add any type of file that shows your skills for managers to look at any time, especially:
+Buy a domain with your name in it (prices have come way down!) and use PrestaShop or another website-making tool and then add any type of file that shows your skills for managers to look at any time, especially:
 
 - Your resume in PDF format.
 - Reference Letters from previous managers and teachers.
@@ -124,15 +124,17 @@ Buy a domain with your name in it (prices have come way down!) and use PrestaSho
 ## Add a Summary
 
 Many people forget the "Summary" section at the top, but it's a great place to:
+
 - Add a brief paragraph of your skills, career, goals, etc. to show your personality.
 - Add your email address and phone number so non-contacts can reach you.
 - Add your resume in PDF format.
-- Add as your favorite work samples. Each job should also list work samples you did at that job, but copy your favorites to the Summary section to show them off.
+- Add your favorite work samples. Each job should also list work samples you did at that job, but copy your favorites to the Summary section to show them off.
 - Add your professional email address. If you don't have one, open a new email address that is close to your full name.
 
 ## Add more "Groups"
 
 Add Groups to:
+
 - meet more people of a certain crowd/industry/company/etc.
 - show your strengths in certain skills/tools/languages/etc.
 
@@ -183,7 +185,7 @@ High school might seem long ago, but we've all had some great friendships back t
 
 Even if certain friends aren't on LinkedIn now, check again after a few months since more and more people are joining all the time. 
 
-Adding people you know is great, but it's their friends they trust that makes LinkedIn such a powerful tool. When you search LinkedIn for people, your friends' friends will appear at the top of the search results; so the more connections you have, the more trustworthy search results you'll have. This is great whether you're looking for a dentist, a programmer, a teacher, an accountant, a new client, or a job.
+Adding people you know is great, but it's their friends they trust that make LinkedIn such a powerful tool. When you search LinkedIn for people, your friends' friends will appear at the top of the search results; so the more connections you have, the more trustworthy search results you'll have. This is great whether you're looking for a dentist, a programmer, a teacher, an accountant, a new client, or a job.
 
 ## Send Invite Requests
 

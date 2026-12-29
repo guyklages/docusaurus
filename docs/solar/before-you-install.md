@@ -10,7 +10,7 @@ Before buying anything, the following checklist will help you decide what is bes
 
 1. Learn from [our mistakes](./mistakes.md).
 
-1. [Ask many questions](#ask-many-questions) to as many solar panel providers you can.
+1. [Ask many questions](#ask-many-questions) of as many solar panel providers you can.
 
 1. [Get price quotes](#get-price-quotes) from at least three different solar panel providers.
 
@@ -24,7 +24,7 @@ Before buying anything, the following checklist will help you decide what is bes
 
 How many solar panels you need depends on:
 
-- The size of your panels (200 - 425 kW)
+- The size of your panels (200 - 425 Watts)
 - Your home's energy usage (kWh)
 - Where you'll mount your solar panels
 
@@ -37,7 +37,7 @@ How many solar panels you need depends on:
 
 ### Ground-mounted
 
-Rooftop panels are the most common, but non-rooftop panels are cheaper in the long-run because:
+Rooftop panels are the most common, but non-rooftop panels are cheaper in the long run because:
 
 - You won't need to pay $7,000 - 9,000 to remove and reinstall when fixing or updating your roof.
 - You won't need to climb onto your roof for cleaning or maintaining any issue with your panels.
@@ -52,8 +52,8 @@ Solar installers calculate your needed number of rooftop panels based on the kWh
 
 | Method                                   | Calculation                                            | Example                                 |
 |------------------------------------------|--------------------------------------------------------|----------------------------------------:|
-| **12 month's of kWh used**               | (__ kWh) / (400-watt panels) = Panels                  | 8000 / 400 = **20 panels** (8.0 kW)     |
-| **Highest month's kWh x 12**&nbsp;&nbsp; | (__ kwH) / (400-watt panels) * 12 = Panels&nbsp;&nbsp; | 800 / 400 * 12 = **24 panels** (9.6 kW) |
+| **12 months' of kWh used**               | (__ kWh) / (400-watt panels) = Panels                  | 8000 / 400 = **20 panels** (8.0 kW)     |
+| **Highest month's kWh x 12**&nbsp;&nbsp; | (__ kWh) / (400-watt panels) * 12 = Panels&nbsp;&nbsp; | 800 / 400 * 12 = **24 panels** (9.6 kW) |
 
 **Note:** This example uses our numbers, and we wish we had installed 24 panels instead of only 20. We're stuck with 20 since no installer wants to bother with a tiny $600 job ($200 profit) of installing 4 panels compared to installing $18,000 systems.
 
@@ -90,7 +90,7 @@ Since the free-install plug-in solar panels have become legal in most states, ma
 
 | Balcony solar panels |  |
 |----------------------|--|
-| Whether you rent an apartment or own a home, balcony solar panels are cheap and takes less than one hour to install--just plug them into a microinverter after notifying your landlord or HOA. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/balcony-solar-panels.png) |
+| Whether you rent an apartment or own a home, balcony solar panels are cheap and take less than one hour to install--just plug them into a microinverter after notifying your landlord or HOA. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/balcony-solar-panels.png) |
 
 ## Ask many questions
 
@@ -172,7 +172,7 @@ Below are items that are needed before your solar company designs your solar pan
 | 1           | [$500 - $700](https://www.google.com/search?q=electric+stove+oven+cost) | Upgrade your stove/oven to electric. |
 | 1           | $1000 - $3000, less if you're replacing roof | Make [the sunny side of your roof](https://sunroof.withgoogle.com/) flat. Remove unused vents and move vents to your roof's shaded side so solar companies install only on your sunny side. <br/> **Note:** Solar companies use Google Earth to see your roof for planning your solar design, so try to do this step as early as possible. |
 | 1 - 2       | [$12k - $20k](https://www.google.com/search?q=upgrade+roof+shingles+cost) | Upgrade your roof shingles if more than 10 years old. <br/> **Note:** Solar panels are guaranteed for 20+ years, so companies won't install on an old roof. |
-| 30 - 60     | Free | If no appliance uses gas, call PG&E to remove your gas meter. The gas meter cannot be removed until **4 weeks** after your gas has been shut-off and capped. |
+| 30 - 60     | Free | If no appliance uses gas, call PG&E to remove your gas meter. The gas meter cannot be removed until **4 weeks** after your gas has been shut off and capped. |
 | 120 - 365  | Priceless | After appliances are electric, wait at least one winter (Dec - Feb) or 12 months to see which month you use the highest amount of kWh (and submit your highest bill) since solar companies can't install more panels than the electric bill's kWh you submit to them for your solar permits. (They will multiply your bill by 12) <br/> This is why you make your single highest bill even higher before installing solar panels. |
 
 ### Upgrade your main panel
@@ -201,7 +201,7 @@ Our gas meter was on the side of our house which required the Emergency-Stop to 
 - Convert all appliances to electric, and then PG&E will remove the gas meter for free.
   - [electric heat pump vs. gas furnace](./appendix.md#heat-pump-vs-gas-furnace)
   - [Water heater: electric vs. gas](./appendix.md#water-heaters-elec-vs-gas)
-- My friend moved his front fence back 5 feet to allow his E-Stop and Powerwalls be installed on his side wall.
+- My friend moved his front fence back 5 feet to allow his E-Stop and Powerwalls to be installed on his side wall.
 
 ### HOA options
 

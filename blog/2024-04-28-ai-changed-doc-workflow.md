@@ -5,7 +5,7 @@ authors: [guyklages]
 tags: [database, fintech]
 ---
 
-Ever since I started using ChatGPT, Copilot, Promptless, and Claude, these AI tools have shifted my documentation workflows from manual drafting and formatting to high-speed generation that I then performed intensive editing and curation. Some examples of how I've used AI include:
+Ever since I started using ChatGPT, Copilot, Promptless, and Claude, these AI tools have shifted my documentation workflows from manual drafting and formatting to high-speed generation that I then edited and curated intensively. Some examples of how I've used AI include:
 
 | Use case                                        | AI tool    | Scenario |
 |-------------------------------------------------|------------|----------|

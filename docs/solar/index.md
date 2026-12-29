@@ -8,12 +8,12 @@ Since we didn't know what we didn't know, we ended up with a slightly smaller sy
 
 The flow of sunlight is measured in Watts and can be thought of as raindrops:
 
-| Unit                  | Example of usage         | | Analogy                                         | Analogy example of usage         |
-|-----------------------|--------------------------|-|-------------------------------------------------|----------------------------------|
-| 1 Watt (W)            | 1 LED night light        | | one raindrop per second                         | a light drizzle of rain          |
-| 1 Kilowatt (kW)       | a microwave oven's rays  | | 1,000 raindrops per second                      | a downpour of torrential rain    |
-| 1 Kilowatt-Hour (kWh) | electric oven for 24 min | | the amount of raindrops collected in one hour   | the amount of water in a jacuzzi |
-| 5 Kilowatt-Hour (kWh) | electric oven for 2 hrs  | | the amount of raindrops collected in five hours | the amount of water in a pool    |
+| Unit                   | Example of usage         | | Analogy                                         | Analogy example of usage         |
+|------------------------|--------------------------|-|-------------------------------------------------|----------------------------------|
+| 1 Watt (W)             | 1 LED night light        | | one raindrop per second                         | a light drizzle of rain          |
+| 1 Kilowatt (kW)        | a microwave oven's rays  | | 1,000 raindrops per second                      | a downpour of torrential rain    |
+| 1 Kilowatt-Hour (kWh)  | electric oven for 24 min | | the amount of raindrops collected in one hour   | the amount of water in a jacuzzi |
+| 5 Kilowatt-Hours (kWh) | electric oven for 2 hrs  | | the amount of raindrops collected in five hours | the amount of water in a pool    |
 
 ### Typical electric usage
 

@@ -2,7 +2,7 @@
 
 ## Benefits
 
-Compared to fossil-fuel alternative, electric appliances have many benefits
+Compared to fossil-fuel alternative, electric appliances have many benefits:
 
 ### Financial benefits
 

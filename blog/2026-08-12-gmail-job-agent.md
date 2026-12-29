@@ -447,7 +447,7 @@ The methods below turn off everything, depending on how you started your agent.
 
 If you ran `.venv/bin/python agent.py` then go to that terminal window and press `CTRL + C`. That stops the poll loop immediately.
 
-#### Running as a backgroup service
+#### Running as a background service
 
 If you used `launchd` to run your agent in the background, check if it's loaded:
 

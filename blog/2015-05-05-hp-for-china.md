@@ -9,7 +9,7 @@ tags: [seattle, celebrity]
 
 ## Introduction
 
-I left a stable software engineering role at HP in Mountain View to start an English school in China. I was reuniting with four former colleagues from Actual Living English (ALE), a highly successful experiential-learning school we'd worked together in Taiwan a few years earlier, to bet that the same model could work at 60 times the scale, in mainland China's <abbr title="English as a Second Language">ESL</abbr> market.
+I left a stable software engineering role at HP in Mountain View to start an English school in China. I was reuniting with four former colleagues from Actual Living English (ALE), a highly successful experiential-learning school we'd worked at together in Taiwan a few years earlier, to bet that the same model could work at 60 times the scale, in mainland China's <abbr title="English as a Second Language">ESL</abbr> market.
 
 I was confident I would do well because I had:
 

@@ -18,7 +18,7 @@
 | Recommendation | Person |
 | --- | --- |
 | _"Guy consistently demonstrates a high level of professionalism, and dedication. He has a collaborative spirit, always willing to go the extra mile to ensure the success of our projects. Guy has a positive attitude and strong work ethic. It's been a pleasure working alongside Guy, and I am confident that he will continue to excel in his future endeavors."_ | [Kranti Talluri](https://www.linkedin.com/in/krantitalluri/) <br/> <br/> Manager |
-| _"I enjoyed working with Guy very much. His sense of humor and flexibility to join late-night meetings helped us finish before deadlines. His ability to turn vague product documents to developer friendly technical content is miraculously. I hope to work with him again in the future."_ | [Nallana Abhishek](https://www.linkedin.com/in/abhishek-nallana/) <br/> <br/> Coworker |
+| _"I enjoyed working with Guy very much. His sense of humor and flexibility to join late-night meetings helped us finish before deadlines. His ability to turn vague product documents to developer friendly technical content is miraculous. I hope to work with him again in the future."_ | [Nallana Abhishek](https://www.linkedin.com/in/abhishek-nallana/) <br/> <br/> Coworker |
 | _"It's been a pleasure working with Guy due to his sense of humour and technical understanding. He has excellent collaborative skills and attention to detail. I find a big difference in NIUM's documentation from where we were a year ago. His contribution has helped us easily explain our product features especially customer onboarding to our Clients. I wish him the very best in his career and hope to have the opportunity of working with him again at some point of time in future."_ | [Romita Chakrabarti](https://www.linkedin.com/in/romita-chakrabarti-35128425/) <br/> <br/> Coworker |
 
 ## ChargePoint
@@ -31,13 +31,13 @@
 
 | Recommendation | Person |
 | --- | --- |
-| _"Guy did a great job for us. He took a 6 week contract assignment and turned it in to a 1.5 year job. Hardworking, easy to get along with and very profressional. I would highly recommend Guy."_ | [Mark McKim](https://www.linkedin.com/in/markmckim/) <br/> <br/> Recruiter |
+| _"Guy did a great job for us. He took a 6 week contract assignment and turned it in to a 1.5 year job. Hardworking, easy to get along with and very professional. I would highly recommend Guy."_ | [Mark McKim](https://www.linkedin.com/in/markmckim/) <br/> <br/> Recruiter |
 
 ## Wells Fargo
 
 | Recommendation | Person |
 | --- | --- |
-| _"It was a great pleasure for me to work with Guy in Wells Fargo API team, great personality,very knowledgeable and cooprative person."_ | [Navid Farzinnia](https://www.linkedin.com/in/navid-farzinnia-75299bb4/) <br/> <br/> Coworker |
+| _"It was a great pleasure for me to work with Guy in Wells Fargo API team, great personality,very knowledgeable and cooperative person."_ | [Navid Farzinnia](https://www.linkedin.com/in/navid-farzinnia-75299bb4/) <br/> <br/> Coworker |
 
 ## VMware
 
@@ -49,7 +49,7 @@
 
 | Recommendation | Person |
 | --- | --- |
-| _"Basically his performance was very excellent and always kept his promise for deadline with positive attitude managing his own schedule by him self. This is most important skill and attitude for business in my project management point of view. <br/> <br/> His top strength is his positive, cooperative and courageous attitude for any kind of urgent work. As you may understand, project always has some kind of conflict, especially regarding deadline. I have asked him for target document and deadline change many time, but he accomplished our goal managing his own human resource and time, communicating with project management team and technical developers. I guess my request was very tough for him, but he accomplished all communicating with others. In addition to above, his way of talk is very charming and attarct audience based on his variety of background, I think this is also his strength and you may aware once you talk with him. <br/> <br/> I would definitely work with him again.  He was No.1 technical writer as far as I know. He lost his position in our company because of financial issue of Hitachi, but I believe this was big mistake by his manager."_ | [Tetsuya Uda](https://www.linkedin.com/in/udatetsuya/) <br/> <br/> Coworker |
+| _"Basically his performance was very excellent and always kept his promise for deadline with positive attitude managing his own schedule by himself. This is most important skill and attitude for business in my project management point of view. <br/> <br/> His top strength is his positive, cooperative and courageous attitude for any kind of urgent work. As you may understand, project always has some kind of conflict, especially regarding deadline. I have asked him for target document and deadline change many time, but he accomplished our goal managing his own human resource and time, communicating with project management team and technical developers. I guess my request was very tough for him, but he accomplished all communicating with others. In addition to above, his way of talk is very charming and attract audience based on his variety of background, I think this is also his strength and you may aware once you talk with him. <br/> <br/> I would definitely work with him again.  He was No.1 technical writer as far as I know. He lost his position in our company because of financial issue of Hitachi, but I believe this was big mistake by his manager."_ | [Tetsuya Uda](https://www.linkedin.com/in/udatetsuya/) <br/> <br/> Coworker |
 
 ## ROAM Data
 
@@ -61,7 +61,7 @@
 
 | Recommendation | Person |
 | --- | --- |
-| _Guy worked to improve our existing user guides, update our training materials and deliver in-person training which he recorded and edited for use by those that cou"ld not attend the scheduled training sessions. He is congenial, detail-oriented and could always be counted on to provide a unique perspective on ways to improve the eDC product set. I enjoyed working with him and hope to work with him again in the future."_ | [Ted Krohner](https://www.linkedin.com/in/theodore-krohner) <br/> <br/> Manager |
+| _Guy worked to improve our existing user guides, update our training materials and deliver in-person training which he recorded and edited for use by those that could not attend the scheduled training sessions. He is congenial, detail-oriented and could always be counted on to provide a unique perspective on ways to improve the eDC product set. I enjoyed working with him and hope to work with him again in the future."_ | [Ted Krohner](https://www.linkedin.com/in/theodore-krohner) <br/> <br/> Manager |
 
 ## ADP Payroll
 

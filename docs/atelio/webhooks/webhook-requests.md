@@ -1,13 +1,13 @@
+# Webhook requests
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
-
-# Webhook requests
 
 ## Introduction
 
 This guide describes how to accept and handle webhook events.
 
-## Configuring a callback URL 
+## Configuring a callback URL
 
 The webhook callback URL used for an event subscription needs to be configured on your system to accept an HTTPS `POST` request in JSON format. After verifying the request signature provided in the headers, the preconfigured endpoint needs to return a `200` (OK) or `201` (created) HTTP response code to the Webhooks API request made using the `atelio.com` domain. All webhook requests come from this domain which must be whitelisted on your system for further authentication.
 
@@ -15,7 +15,7 @@ The webhook callback URL used for an event subscription needs to be configured o
 >
 > Verify the webhook signature before handling the request.
 
-## Webhook event examples 
+## Webhook event examples
 
 <Tabs>
     <TabItem value="success" label="KYC success" default>
@@ -54,8 +54,7 @@ JSON
 
 ```json
 {
-     'Bond-Signature':
-     't=1598980451,v1=3095c22f29d051e548cffd90c899369985f6e2b6,v2=536e828135322f29d051e548cffd90c69985f'
+    "Bond-Signature": "t=1598980451,v1=3095c22f29d051e548cffd90c899369985f6e2b6,v2=536e828135322f29d051e548cffd90c69985f"
 }
 ```
 
@@ -86,11 +85,11 @@ JSON
     "event": "event.label",
     "customer_id": "customer_uuid",
     "verification": "verification_status",
-    "occurred_at": "timestamp",
+    "occurred_at": "timestamp"
 }
 ```
 
-Events should be processed and recorded following your business logic. In rare cases, the event may be received more than once, so event processing should be idempotent. One way to accomplish this, is to not process any events that have already been received and logged.
+Events should be processed and recorded following your business logic. In rare cases, the event may be received more than once, so event processing should be idempotent. One way to accomplish this is not to process any events that have already been received and logged.
 
 > 📘 **Handling duplicate webhooks**
 >

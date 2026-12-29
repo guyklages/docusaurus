@@ -64,7 +64,7 @@ export default {
   ADP: {
     company: 'ADP',
     quote:
-      "It was so great working with Guy. Not only was he very detailed and always improving the database he was creating to fit our ever-changing needs, he was also always available and very quick to respond to any issue we were experiencing. Guy was always patient with those of us with less computer savy in explaining the new features he was constantly adding, and we wouldn't have gotten the job done without his help.",
+      "It was so great working with Guy. Not only was he very detailed and always improving the database he was creating to fit our ever-changing needs, he was also always available and very quick to respond to any issue we were experiencing. Guy was always patient with those of us with less computer savvy in explaining the new features he was constantly adding, and we wouldn't have gotten the job done without his help.",
     person: 'Allyn Anderson',
     role: 'Team lead',
     link: 'https://www.linkedin.com/in/allyn-anderson-adp',

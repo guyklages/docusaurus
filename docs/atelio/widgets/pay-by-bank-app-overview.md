@@ -17,7 +17,7 @@ Our focus here is on leveraging the Pay by Bank product to enable users to make 
 | **Cost efficiency** | Processing fees are significantly lower compared to traditional card payments, such as $0.10 for ACH vs. 2-4% per card transaction. |
 | **Security**        | Users avoid sharing sensitive card or bank details outside the banking portal, minimizing fraud risk. |
 | **Fewer steps**     | Single-use and 1-click repeat payment experience. No need for card details. |
-| **Business value**  | Reduces payment processing costs for sticky-bank payments, with no need to store payments credentials -- making this attractive for merchants. <br/> Increases security, authentication, and verification via user-permissions for their users. |
+| **Business value**  | Reduces payment processing costs for sticky bank payments, with no need to store payment credentials -- making this attractive for merchants. <br/> Increases security, authentication, and verification via user-permissions for their users. |
 | **Faster ACH**      | Same-day ACH processing. Atelio can also provide faster next-day ACH settlement with risk reserve and controls for trusted use cases. |
 | **Anti-fraud tools**  | Anti-fraud tools include entity and transactions screening and monitoring. |
 | **Account switching** | Customers can choose at any time to switch which bank account to pay from. |
@@ -199,8 +199,8 @@ You can link an account in your Pay by Bank wallet or setting page at any time, 
 </table>
 
 
-## Disputes 
+## Disputes
 
 Pay by bank payments have a lower risk of fraud or unrecognized payments because the customer must authenticate the payment in their banking app and the flow has other fraud protection measures included. In case of disputes or unrecognized payments that need to be reversed, you can use our Refunds functionality to execute this action.
 
-## == _Beta_ ==
+## === _Beta_ ===

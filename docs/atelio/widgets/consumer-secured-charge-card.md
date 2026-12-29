@@ -12,7 +12,7 @@ The Atelio app is embeddable via a secured URL and designed to work in web appli
 
 ## Authentication strategy
 
-The embedded experience is designed to authenticate via Atelio-issued embed tokens. These tokens are generated with a Brand's API keys and passed to the Atelio app via URL parameters within the iframe / WebView. Since there is no user-facing authentication within the Atelio App, these tokens must be retrieved by the parent app within an existing authenticated user session.
+The embedded experience is designed to authenticate by way of Atelio-issued embed tokens. These tokens are generated with a Brand's API keys and passed to the Atelio app via URL parameters within the iframe / WebView. Since there is no user-facing authentication within the Atelio App, these tokens must be retrieved by the parent app within an existing authenticated user session.
 
 > 📘 **Note**
 >
@@ -84,7 +84,7 @@ HTML
 
 The provided tokens will identify both the active user and the brand. The Atelio app will automatically load a custom brand theme and app configuration.
 
-_Note: The Atelio embedded app includes copy buttons, e.g. for account/routing numbers. Be sure to include the`allow="clipboard-read; clipboard-write"` attribute when mounting the app to enable those._
+**Note:** The Atelio embedded app includes copy buttons, e.g. for account/routing numbers. Be sure to include the `allow="clipboard-read; clipboard-write"` attribute when mounting the app to enable those.
 
 ## Handling expired sessions
 
@@ -145,13 +145,13 @@ window.addEventListener("message", (event) => {
        if (message.payload.isBase64) {
          // save to device as <message.payload.filename> from base64 source <message.payload.source>
        } else {
-       	 // save to device as <message.payload.filename> hosted at URL <message.payload.source>
+         // save to device as <message.payload.filename> hosted at URL <message.payload.source>
        }
      }
   }
 }, false);
 ```
 
-### Media Playback 
+### Media Playback
 
-To ensure full support for camera previews in some KYC flows, `allowsInlineMediaPlayback` should be enabled on the `Webview`that contains the embedded application. This property defaults to false on iOS webskit browsers and can cause camera previews to incorrectly open as a live broadcast. More information about this property is available [here](https://developer.apple.com/documentation/webkit/wkwebviewconfiguration/1614793-allowsinlinemediaplayback).
+To ensure full support for camera previews in some KYC flows, `allowsInlineMediaPlayback` should be enabled on the `Webview` that contains the embedded application. This property defaults to `false` on iOS WebKit browsers and can cause camera previews to incorrectly open as a live broadcast. For more information about this property, see [Apple's webkit that allows inline media plackback](https://developer.apple.com/documentation/webkit/wkwebviewconfiguration/1614793-allowsinlinemediaplayback).

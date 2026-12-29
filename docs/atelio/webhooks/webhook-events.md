@@ -101,7 +101,7 @@ For more details on fraud operations events, see [Fraud Operations Webhook Event
 | `kyc.verification.document_required` | KYC requires further information to continue. This includes a documents field that indicates the types of documents required. |
 | `kyc.verification.error` | KYC failed due to server error. |
 | `kyc.verification.failure` | KYC failed due to low confidence in identity validation. |
-| `kyc.verification.reenter_information` | This is optional and will be sent at the same time as `kyc.verification.document_required`. <br/> The customer may have entered incorrect information that can cause KY failure. Reentering this information may resolve the issue. This includes an `incorrect_information` field that identifies exactly what should be checked by the customer. |
+| `kyc.verification.reenter_information` | This is optional and will be sent at the same time as `kyc.verification.document_required`. <br/> The customer may have entered incorrect information that can cause KYC failure. Reentering this information may resolve the issue. This includes an `incorrect_information` field that identifies exactly what should be checked by the customer. |
 | `kyc.verification.success` | KYC passed. |
 | `kyc.verification.timeout` | The system timed out trying to verify the information. Run KYC again. |
 | `kyc.verification.under_review` | KYC documents submitted are being reviewed. |
@@ -194,7 +194,7 @@ For a complete specification and interactive examples, see [Managing subscriptio
 
 ## Transaction event example
 
-The transaction event example shown below sends notifications of every transaction type across card transactions, in addition to the ACH, and RCD transactions to the call-back URL provided.
+The transaction event example shown below sends notifications of every transaction type across card transactions, in addition to the ACH, and RDC transactions to the call-back URL provided.
 
 JSON
 

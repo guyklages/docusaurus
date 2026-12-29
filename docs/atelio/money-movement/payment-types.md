@@ -60,7 +60,7 @@ The following table describes the `details` attributes for a card transaction.
 | `fraud_rule_triggered` | Identifies the fraud rule, if any, for this transaction. |
 | `mcc`                  | Numeric value for the merchant category code. <br/> For details, see [MCC Codes and Descriptions](https://docs.atelio.com/embedded/docs/mcc-codes-and-descriptions). |
 | `mcc_description`      | Descriptions for the merchant category code. <br/> For details, see [MCC Codes and Descriptions](https://docs.atelio.com/embedded/docs/mcc-codes-and-descriptions). |
-| `merchant_amount`      | The original value of the transaction before an currency conversions. |
+| `merchant_amount`      | The original value of the transaction before any currency conversions. |
 | `merchant_city`        | City the merchant resides in. |
 | `merchant_country`     | Country the merchant resides in. |
 | `merchant_currency`    | ISO currency for the transaction, for example USD. |
@@ -125,7 +125,7 @@ The following code sample extract displays the attributes of a `details` object 
 
 Transaction types provide a granular category to classify and better understand transactions, whereas Payment types provide a high-level understanding of the money movement method.
 
-Each of the three card payment types (card, ACH, and account) has its own list of transaction types as described in the following sections.
+Each of the three payment types has its own list of transaction types as described in the following sections.
 
 ### Card transactions
 
@@ -150,7 +150,7 @@ The transaction types listed in the following table are all related to transacti
 
 ### ACH transactions
 
-The transactions types listed in the following table all result from an ACH transfer.
+The transaction types listed in the following table all result from an ACH transfer.
 
 | Transaction Type        | Description |
 | ----------------------- | ----------- |
@@ -549,7 +549,7 @@ To retrieve a list of all transactions, use the [GetAllTransactions](https://doc
 | `start_date` | string | Starting date from which to include transactions, in the `YYYY-MM-DD` format. |
 | `transaction_state` | string | The transaction state to be included. One of: `failed`, `declined`, `pending`, `cancelled`, `completed`, `returned` |
 
-#### Example request to get all transactions:
+#### Example request to get all transactions
 
 ```curl title="cURL"
 curl --request GET \
@@ -559,7 +559,7 @@ curl --request GET \
      --header 'Identity: <YOUR_IDENTITY>'
 ```
 
-#### Example response to a successful request to retrieve all transactions:
+#### Example response to a successful request to retrieve all transactions
 
 ```json title="JSON"
 {
@@ -645,7 +645,7 @@ curl --request GET \
      --header 'accept: application/json'
 ```
 
-#### Example response to a successful request to retrieve all transactions:
+#### Example response to a successful request to retrieve all transactions
 
 ```json title="JSON"
 {

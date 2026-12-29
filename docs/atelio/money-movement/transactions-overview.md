@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The [Transactions API](https://docs.atelio.com/embedded/reference/transactions) enables you to manage multi-settlement transactions and easily retrieve transaction details. 
+The [Transactions API](https://docs.atelio.com/embedded/reference/transactions) enables you to manage multi-settlement transactions and easily retrieve transaction details.
 
 The `transaction` object is a key component of the API. It contains a number of important attributes that apply to all types of payments, including card, ACH, RDC, and account payments. These attributes provide valuable information about the transaction, such as the payment amount, the date and time of the transaction, and the payment method used.
 
@@ -203,18 +203,18 @@ The following table describes all possible `transactions` attributes. Many of th
 | Attribute           | Description |
 | ------------------- | ----------- |
 | `account_id`        | The UUID of the account. Each `customer_id` can have more than one `account_id` associated with it. |
-| `amount`            | The value of the transaction in USD. |
+| `amount`            | The USD value of the transaction. |
 | `balances`          | Note that the current names are misleading, and will be changed in a future version. <br/> `prior_balance`— the "current" balance which includes all completed transactions but not pending transactions. <br/> `new_balance`— the "available" balance which includes all transactions, pending and completed. |
 | `bond_brand_id`     | The UUID of your brand. |
 | `created_time`      | The time the transaction is initiated. If the user swipes a card at a POS terminal, this timestamp displays the time at the POS. |
 | `currency`          | The currency used in the transaction. <br/> Currently only USD is supported. |
 | `customer_id`       | The UUID for your customer. |
 | `exchange_rate`     | The conversion rate used for the transaction. |
-| `merchant_amount`   | The original value of the transaction before an currency conversions. |
+| `merchant_amount`   | The original value of the transaction before any currency conversions. |
 | `merchant_currency` | ISO currency for the transaction, for example USD. |
-| `payment_type`      | Type of payment made. Valid values; `card`, `ach`, `rdc`, `account`. <br/> For details, see [Payment Types](doc:payment-types). |
+| `payment_type`      | Type of payment made. Valid values: `card`, `ach`, `rdc`, `account`. <br/> For details, see [Payment Types](doc:payment-types). |
 | `state`             | Varies, based on `payment_type`. <br/> For details, see [Transaction states](doc:transaction-states). |
-| `transaction_id`    | Unique ID for a Atelio transaction. |
+| `transaction_id`    | Unique ID for an Atelio transaction. |
 | `transaction_type`  | Varies, based on the `payment_type`. |
 | `updated_time`      | The time the transaction was updated. |
 

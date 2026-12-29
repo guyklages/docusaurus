@@ -1,9 +1,9 @@
+# Webhook subscriptions
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-# Webhook subscriptions
-
-## Creating a subscription 
+## Creating a subscription
 
 To set up an active event subscription, pass a list containing one or more events to the `webhooks` API for which you want to be notified.
 
@@ -15,9 +15,9 @@ To create a subscription, use the `POST /webhooks` operation and provide the par
 | `description` | string | Freeform description of the webhook's intended use, for example `Jun 28 2021 KYC approved update`. |
 | `events`  | array&nbsp;of&nbsp;strings | One or more events to enable. <br/> For a list of events, see [Event types](https://docs.atelio.com/embedded/docs/event-subscriptions#event-types). |
 | `version` | string | The version of the webhook event envelope to use. |
-| `status`  | string | The status to set of the webhook, either `STATUS_ENABLED` or `STATUS_DISABLED`. |
+| `status`  | string | The status to set for the webhook, either `STATUS_ENABLED` or `STATUS_DISABLED`. |
 
-> 📘 **Note** 
+> 📘 **Note**
 >
 > You can also use wildcards when creating webhooks. For example, to refer to all **card** webhooks, use `card*`.
 
@@ -191,11 +191,11 @@ JSON
 }
 ```
 
-The response contains a unique webhook "secret" string, (in this example, `whsec_ira5jceuzhxxBxoWckAU0hLFQe79bSMZ`), that you should store securely. This string is used to [verify the signature](doc:signatures#signature-verification) of requests from the `webhooks` API to the provided callback URL and can be retrieved at any time using the `webhooks` API.
+The response contains a unique webhook "secret" string (in this example, `whsec_ira5jceuzhxxBxoWckAU0hLFQe79bSMZ`), that you should store securely. This string is used to [verify the signature](doc:signatures#signature-verification) of requests from the `webhooks` API to the provided callback URL and can be retrieved at any time using the `webhooks` API.
 
 For a complete specification and interactive examples, see [Creating a webhook subscription](ref:post_webhooks).
 
-## Managing subscriptions 
+## Managing subscriptions
 
 Use the operations shown below to manage webhook subscriptions:
 
@@ -203,11 +203,11 @@ Use the operations shown below to manage webhook subscriptions:
 - [Updating a subscription](https://docs.atelio.com/embedded/docs/managing-subscriptions#updating-a-subscription)
 - [Removing a subscription](https://docs.atelio.com/embedded/docs/managing-subscriptions#removing-a-subscription)
 
-> 📘 **Note** 
+> 📘 **Note**
 >
 > You can also use wildcards when managing webhooks. For example, to refer to all **card** webhooks, use `card*`.
 
-### Retrieving all subscriptions 
+### Retrieving all subscriptions
 
 To retrieve a list of all webhook subscriptions, use the `GET /webhooks`.
 
@@ -329,7 +329,7 @@ The following is a response to a successful all-subscriptions request.
 
 For a complete specification and interactive examples, see [Retrieving all webhook subscriptions](ref:get_webhooks) in the Bond API reference.
 
-### Updating a subscription 
+### Updating a subscription
 
 To update a subscription, use the `PATCH /webhooks/{webhook_id}` operation and provide the body parameters as shown in the table below.
 
@@ -343,7 +343,7 @@ To update a subscription, use the `PATCH /webhooks/{webhook_id}` operation and p
 | `description` | string | Freeform description of the webhook's intended use. |
 | `events` | array of strings | One or more events to update. <br/> For a list of events, see [Event types](https://docs.atelio.com/embedded/docs/event-subscriptions#event-types). |
 | `version` | string | The version of the webhook event envelope to use. |
-| `status` | string | The status to set of the webhook, either `STATUS_ENABLED` or `STATUS_DISABLED`. |
+| `status` | string | The status to set for the webhook, either `STATUS_ENABLED` or `STATUS_DISABLED`. |
 
 The following is an example of a request to update the webhook ID `40515057-7e8c-4ae1-b8d9-61ea3378cad5` to subscribe to only the `account.history.ready` event.
 
@@ -517,7 +517,7 @@ The following is an example of a request to remove the webhook subscription ID `
         puts response.read_body
         ```
     </TabItem>
-    <TabItem value="javascript" label="Javascript">
+    <TabItem value="javascript" label="JavaScript">
 
         ```javascript
         const options = {

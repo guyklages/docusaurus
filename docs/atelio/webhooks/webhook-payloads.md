@@ -6,7 +6,7 @@ Below are JSON sample webhook payloads that will be sent to the configured webho
 
 ## `account.autopay`  
 
-### `.changed` 
+### `.changed`
 
 The `account.autopay.changed` payload:
 
@@ -19,7 +19,7 @@ The `account.autopay.changed` payload:
 }
 ```
 
-### `.failed` 
+### `.failed`
 
 The `account.autopay.failed` payload:
 
@@ -36,7 +36,7 @@ The `account.autopay.failed` payload:
 
 ### `.processed` 
 
-The`account.autopay.processed` payload:
+The `account.autopay.processed` payload:
 
 ```json
 {
@@ -51,7 +51,7 @@ The`account.autopay.processed` payload:
 
 ### `.scheduled` 
 
-The`account.autopay.scheduled` payload:
+The `account.autopay.scheduled` payload:
 
 ```json
 {
@@ -68,7 +68,7 @@ The`account.autopay.scheduled` payload:
 
 ### `.generated` 
 
-The`account.statements.generated` payload:
+The `account.statements.generated` payload:
 
 ```json
 {
@@ -82,7 +82,7 @@ The`account.statements.generated` payload:
 
 ### `.late_payment` 
 
-The`account.statements.late_payment` payload:
+The `account.statements.late_payment` payload:
 
 ```json
 {
@@ -463,7 +463,7 @@ The `kyb.verification.approved` payload:
 
 ### `.created` 
 
-The`credit.application.created` payload:
+The `credit.application.created` payload:
 
 ```json
 {

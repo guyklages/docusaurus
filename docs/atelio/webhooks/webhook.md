@@ -12,11 +12,11 @@ To do so, you must set up a polling request to check periodically if the `custom
 
 Updating your system from webhook events ensures that you have the correct state synchronized with your system.
 
-### Pull vs Push model 
+### Pull vs Push model
 
 In the “pull” model, where you’re pulling information via the KYC endpoint, the timing of the polling intervals can be difficult to optimize. Polling too fast and you’re wasting resources, too far apart and you’re slow to get updates.
 
-Webhooks, use a “push” model. An event triggers information to be automatically pushed from one system to another. Your application can passively wait for notifications to be sent to you.
+Webhooks use a “push” model. An event triggers information to be automatically pushed from one system to another. Your application can passively wait for notifications to be sent to you.
 
 The following diagram shows a webhook flow.
 
@@ -26,7 +26,7 @@ The following diagram shows a webhook flow.
 
 Making a webhook transmission secure is different from making an API call secure. This is because a webhook might be configured as a publicly accessible URL. Therefore, whenever there is a communication that hits the URL, it is important to ensure that the information truly came from the expected sender. Atelio authenticates transmissions by checking a unique string that is issued to you when you set up the webhook event subscription - this is your "secret code". For details, see [Signature verification](doc:signatures#signature-verification).
 
-## How do I set up a webhook?   
+## How do I set up a webhook?
 
 In simple steps:
 

@@ -71,6 +71,12 @@ As of June 2026, **[32 U.S. states have some sort of solar-panel-related propert
 ## Logistics
 
 <details>
+    <summary> Electrifying everything is expensive. What's the best order to do it? </summary>
+
+In the long run, this is **[the most inexpensive order to electrify everything](https://guyklages.com/solar/appendix#electrify-order)**.
+</details>
+
+<details>
     <summary> Do you need permits to install solar panels? </summary>
 
 Yes, and good installation companies do it for you.

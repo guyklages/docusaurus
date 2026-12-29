@@ -10,31 +10,31 @@ When we finally got our first single-family house, we were thrilled to be free f
 |---------|:------------------:|:-----------------:|----------|
 | We didn't read this website before getting solar panels ;-) | ~$33k | 1,100 | Really think about [your solar goals](what-we-learned#know-your-solar-goals) |
 
-### Convert gas appliances to electric
+### Electrify your gas appliances
 
 | Mistake | Cost               | Days              | Solution |
 |---------|:------------------:|:-----------------:|----------|
 | Our Solar Emergency Shut-off box is on the front of our garage instead of the normal side yard _because nothing can be within 36 inches of a gas meter._ | | 740 | After converting all gas appliances to electric, PG&E removed our gas meter and repaved our side yard for free. <br/> <br/> **Note:** If your technician only removes the physical meter and caps the above-ground pipe, they will usually not perform any repaving; so be sure to request to _"cap the gas line near the main"_ so the company must dig up your gas line to physically cut and cap it, which is also safer. |
 
-### Charge EV to know true kWh usage
+### Charge EV to know true kWh
 
 | Mistake | Cost               | Days              | Solution |
 |---------|:------------------:|:-----------------:|----------|
 | Since we were charging at the office before COVID, we didn't account for EV charging at home. <br/> <br/> During and after COVID, we started charging an EV at home and learned that we installed too few panels. | $200/year | | Charge as much as you can at home during the month you use electricity the most to boost your electric bill for the maximum allowed panels you can install. <br/> <br/> (also to future-proof your usage over the next 30-50 years) |
 
-### Install heat pump before re-roofing
+### Add heat pump before roof
 
 | Mistake | Cost               | Days              | Solution |
 |---------|:------------------:|:-----------------:|----------|
-| We upgraded our roof _before_ upgrading our furnace. | [$20,000 roof + $100/year](./what-we-learned.md#2nd-battery-avoids-grid) | 3 | Install the heat pump first, then remove unused vents and move any active vents to the shaded side before re-roofing. <br/> <br/> Moving vents to the shaded side avoids panel installation on the shaded side. |
+| We upgraded our roof _before_ upgrading our furnace to a heat pump. So all of the gas furnace pipes and vents were present and limited where solar panels could be installed. | [$20,000 roof + $100/year](./what-we-learned.md#2nd-battery-avoids-grid) | 3 | Install the heat pump first, then remove unused vents and move any active vents to the shaded side before re-roofing. <br/> <br/> Moving vents to the shaded side avoids panel installation on the shaded side. |
 | We upgraded to a heat pump two years after solar installation, so now we have too few panels for our winter kWh usage. | [$390/year](./what-we-learned.md#2nd-battery-avoids-grid) (two years) | 1,100 | Install your heat pump one winter before getting solar panels to know your true kWh usage. |
 
-### Upgrade your main panel to 200 amps
+### Main panel needs 200 amps
 
 | Mistake | Cost               | Days              | Solution |
 |---------|:------------------:|:-----------------:|----------|
 | We trusted our installer who didn't explain the limitations of a 70-amp panel and said "It's fine", so big appliances weren't backed up and drew tons of power from the grid.| [$800](./what-we-learned.md#2nd-battery-avoids-grid) | 720 | Upgrade your main panel to 200-amp before solar installation. |
-| After upgrading our main panel, it took five months to find someone to fix the "partial backup" to be a "whole backup". | $1,000 + $600 labor | 150 | Our installer would've fixed this for free if we had upgraded our main panel on our own before solar installation. |
+| After upgrading our main panel to 200 amps, it took five months to find someone to fix the "partial backup" to be a "whole backup". | $1,000 + $600 labor | 150 | Our installer would've fixed this for free if we had upgraded our main panel on our own before solar installation. |
 
 ### Hire licensed contractors
 
@@ -51,7 +51,7 @@ When we finally got our first single-family house, we were thrilled to be free f
 |---------|:------------------:|:-----------------:|----------|
 | We agreed to Tesla's original design of "partial home backup" since they said we could use our existing (obsolete) 70-amp main panel from 1964. <br/> <br/> You always want a _"whole home backup"_ instead. | [20-30% of electric bills until fixed](./what-we-learned.md#2nd-battery-avoids-grid) | 740 | Best to first upgrade your main panel to 200-amp, if it isn't already. <br/> <br/> We eventually upgraded to a 200-amp panel and paid a [Licensed Tesla installer](https://www.tesla.com/support/certified-installers) to make our solar system a "whole home backup" |
 
-### Submit your highest electric bill
+### Use your highest electric bill
 
 | Mistake | Cost               | Days              | Solution |
 |---------|:------------------:|:-----------------:|----------|
@@ -71,7 +71,7 @@ Below is a graph of our utility bills before, during, and after solar panel inst
 
 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |------|------|------|------|------|
-| Sep: solar installed <br/> <br/> Dec: solar approved | Jan: insulated walls <br/> <br/> July-Aug: 4 weeks Powerwall offline | July: installed second Powerwall <br/> <br/> Nov: installed heat pump |  Aug: 2 weeks to reroof <br/> <br/> moved 6 panels from NW to SE side | Dec: adjusted thermostat from 68º to 66º <br/> <br/> |
+| Sep: solar installed <br/> <br/> Dec: solar approved | Jan: insulated walls <br/> <br/> July-Aug: 4 weeks Powerwall offline | July: installed second Powerwall <br/> <br/> Nov: installed heat pump |  Aug: 2 weeks to reroof <br/> <br/> moved 6 panels from NW to SE side | Dec: adjusted thermostat from 68º to 67º <br/> <br/> |
 
 
 ## Before installer leaves
@@ -95,11 +95,11 @@ Checklist:
 
 ## After installation
 
-### Keep usage low until Power On
+### "Power On" isn't instant
 
 | Mistake | Cost               | Days              | Solution |
 |---------|:------------------:|:-----------------:|----------|
-| After panels were installed, we immediately started using more electricity as if it were free. | $200 | 60 | Wait until after your local utility company gives a Final Inspection and official Approval for "Power On" since energy from your new solar panels is _not_ acknowledged or credited until that approval. |
+| After panels were installed, we immediately started using more electricity as if it were free, so we received a high electric bill. | $200 | 60 | Wait until after your local utility company gives a Final Inspection and official Approval for "Power On" since energy from your new solar panels is _not_ acknowledged or credited until that approval. |
 
 That's 1 - 2 more months of high electric bills before your solar setup begins to lower your electric bills. So, keep your usage low until your utility company tells you that your solar setup has "Power On" status.
 

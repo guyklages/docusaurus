@@ -41,7 +41,7 @@ Compared to fossil-fuel alternative, electric appliances have many benefits:
 
 - Ours heats up instantly and cools down very fast when we’re done.
 - Low heat dissipates in a few seconds while high heat dissipates in 1-2 minutes.
-- Can use any material pan, but _non-magnetic_ ones cook slower, such as:
+- Can use any material pan, but _non-magnetic_ ones cook generally don't heat at all, such as:
   - aluminum
   - ceramic
   - copper

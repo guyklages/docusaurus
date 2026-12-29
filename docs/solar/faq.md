@@ -44,7 +44,7 @@ Yes, each state offers different incentives.
 <details>
     <summary> How much do solar panels increase home value? </summary>
 
-With panels, **[homes sell 20% faster for 17% more](https://www.solarmelon.com/articles/will-solar-panels-impact-property-value/)**.
+With panels, **[homes sell 20% faster for 4% more](https://www.solarmelon.com/articles/will-solar-panels-impact-property-value/)**.
 </details>
 
 <details>

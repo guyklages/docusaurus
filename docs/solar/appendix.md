@@ -10,9 +10,9 @@ Enter your zip code in [Tesla's list of certified electricians](https://www.tesl
 
 ## Time to install
 
-### Aakash: 5 months (2022)
+### Aakash: 6 months (2022)
 
-After upgrading our main panel, it took **121 days** from our call to Tesla until Alameda Municipal Power (AMP) approved our solar panels.
+After upgrading our main panel, it took **190 days** from our call to Tesla until Alameda Municipal Power (AMP) approved our solar panels.
 
 **Lessons learned:**
 
@@ -43,7 +43,7 @@ After upgrading our main panel, it took **121 days** from our call to Tesla unti
 
 ### Klages: 4 months (2021)
 
-After upgrading our main panel and roof shingles, it took **190 days** from our call to Tesla until Alameda Municipal Power (AMP) approved our solar panels.
+After upgrading our main panel and roof shingles, it took **121 days** from our call to Tesla until Alameda Municipal Power (AMP) approved our solar panels.
 
 **Lessons learned:**
 
@@ -137,7 +137,7 @@ And utility companies want to charge a tax on top of that _free_ electricity (mo
 | Advantage                        | What most people don't know |
 |----------------------------------|-----------------------------|
 | Lowers/removes electric bills    | Bills will be $0/mo if you buy 2 Powerwall batteries to store excess energy. |
-| Improves home value <sup>1</sup> | A [2024 SolarReviews study](https://www.solarreviews.com/blog/do-solar-panels-increase-home-value) found that homes with solar panels sold for 6.8% more than homes without solar panels. |
+| Improves home value <sup>1</sup> | A [2024 SolarReviews study](https://www.solarmelon.com/articles/will-solar-panels-impact-property-value/) found that homes with solar panels sold for 4% more than homes without solar panels. |
 | Sells home faster <sup>1</sup>   | Homes with solar panels sell 20% faster. |
 | Blackout protection              | 1 battery lasts 1 rainy day (lasts all sunny days); [2 batteries last 3-4 rainy days](./what-we-learned.md#soc-of-1-vs-2-powerwalls). |
 | Charge EV during the day         | Solar reduces or eliminates your electric bill, so afternoon charging is free. |

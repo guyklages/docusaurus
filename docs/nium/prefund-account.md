@@ -10,10 +10,6 @@ v2026.7.30
 
 OpenAPI 3.0.3
 
-# Nium API Reference
-
-[Nium API Reference](mailto:experience@nium.com)
-
 Copyright (c) 2025 NIUM
 
 The Nium API is a RESTful platform that helps you build and scale global financial services including payouts, foreign exchange, onboarding, and digital wallets. It offers secure, resource-oriented endpoints for onboarding, wallet management, foreign exchange, payments, compliance, and more.
@@ -646,7 +642,7 @@ Default
 
 
 
-This API may have lot of data in response and supports pagination. Entire response data is divided into pages with size as the upper limit on the number of data. Integer values from 0 onwards are acceptable.
+This API may have a lot of data in response and supports pagination. Entire response data is divided into pages with size as the upper limit on the number of data. Integer values from 0 onwards are acceptable.
 Default page is 0.
 
 - prefundStatusCopy link to prefundStatus
@@ -1254,7 +1250,7 @@ Show More
 
 ​Copy link
 
-REST API's for User Management Module
+REST APIs for User Management Module
 
 User Management Operations
 
@@ -1561,7 +1557,7 @@ Show More
 
 ​Copy link
 
-Use the Customer Funding requests to link, manage, and use funding instruments for topping up customer wallets. The funding source customer's use to fund wallets (bank accounts, cards, etc.) is represented by the `fundingInstrument` resource. These requests support multiple funding channels, including direct debit, cards, bank transfers, and prefunding.
+Use the Customer Funding requests to link, manage, and use funding instruments for topping up customer wallets. The funding source customers use to fund wallets (bank accounts, cards, etc.) is represented by the `fundingInstrument` resource. These requests support multiple funding channels, including direct debit, cards, bank transfers, and prefunding.
 
 You can:
 
@@ -1589,7 +1585,7 @@ Show More
 
 ​Copy link
 
-Use the Customer Virtual Accounts requests to assign and manage virtual account numbers (VANs) for a customer's wallet. Virtual accounts are represented by the `paymentId`. These virtual accounts act as unique identifiers for receiving funds, and enabling seamless payins via bank transfer.
+Use the Customer Virtual Accounts requests to assign and manage virtual account numbers (VANs) for a customer's wallet. Virtual accounts are represented by the `paymentId`. These virtual accounts act as unique identifiers for receiving funds, and enable seamless payins via bank transfer.
 
 You can:
 
@@ -2897,7 +2893,7 @@ This API allows you to levy a custom fee.
 
 ⚠️ **WARNING**
 
-Due to regulatory requirements, using the Fee endpoint requires explicit approval from Nium. Any fees charged to customers must be disclosed in the client’s terms and conditions and approved by Nium legal and compliance. If you have any questions, please reach out to your Nium account manager or [Nium Support](mailto:support@nium.com).
+Due to regulatory requirements, using the Fee endpoint requires explicit approval from Nium. Any fees charged to customers must be disclosed in the client’s terms and conditions and approved by Nium legal and compliance. If you have any questions, reach out to your Nium account manager or [Nium Support](mailto:support@nium.com).
 
 Path Parameters
 

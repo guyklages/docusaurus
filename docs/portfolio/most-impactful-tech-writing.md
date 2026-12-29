@@ -148,7 +148,7 @@
 
 | Before (Feb 2012) | After (Apr 2012) |
 |-------------------|------------------|
-| PROBLEM: <br/> PMs complained that they needed to enter long, complex eDC expressions that were hard-to-read and very error prone. | MY SOLUTION: <br/> I suggested to the engineers to separate each element into dropdown boxes with human-readable values that automatically matched the level of parentheses. <br/> <br/> Reviewed by 4 SMEs and 1 writer.  |
+| PROBLEM: <br/> PMs complained that they needed to enter long, complex eDC expressions that were hard-to-read and very error-prone. | MY SOLUTION: <br/> I suggested to the engineers to separate each element into dropdown boxes with human-readable values that automatically matched the level of parentheses. <br/> <br/> Reviewed by 4 SMEs and 1 writer.  |
 | For example: <br/> `NOT((intAge<="35") OR (ynSmoke !="1"))` | ![After](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/VA_Age=35+NoSmoke.png) |
 | On average, a clinical trial questionnaire took PMs 4 hours to create due to many errors created by unmatched parentheses. | After converting to dropdowns, it took PMs 2 hours (half the time) to create questionnaires. |
 

@@ -61,7 +61,7 @@
 
 | Recommendation | Person |
 | --- | --- |
-| _Guy worked to improve our existing user guides, update our training materials and deliver in-person training which he recorded and edited for use by those that could not attend the scheduled training sessions. He is congenial, detail-oriented and could always be counted on to provide a unique perspective on ways to improve the eDC product set. I enjoyed working with him and hope to work with him again in the future."_ | [Ted Krohner](https://www.linkedin.com/in/theodore-krohner) <br/> <br/> Manager |
+| _"Guy worked to improve our existing user guides, update our training materials and deliver in-person training which he recorded and edited for use by those that could not attend the scheduled training sessions. He is congenial, detail-oriented and could always be counted on to provide a unique perspective on ways to improve the eDC product set. I enjoyed working with him and hope to work with him again in the future."_ | [Ted Krohner](https://www.linkedin.com/in/theodore-krohner) <br/> <br/> Manager |
 
 ## ADP Payroll
 

@@ -1,7 +1,7 @@
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem'; 
-
 # Making ACH transfers
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
 ## Introduction
 
@@ -22,7 +22,7 @@ To execute an internal transfer, use the `POST /transfers` endpoint and provide 
 
 > 📘 **Note**
 >
-> The Transfers endpoint is idempotent and repeated requests using the same `Idempotency-Key` within a 24 hour period will fail.
+> The Transfers endpoint is idempotent and repeated requests using the same `Idempotency-Key` within a 24-hour period will fail.
 
 ## Example request
 

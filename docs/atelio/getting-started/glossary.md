@@ -25,7 +25,7 @@
 | **BIN** | Bank Identification Number (BIN) is also known as an IIN (Issuer Identification Number). The initial six to 10 digits that appear on a payment card, identifying the bank or entity that issued the card, that issuer’s location, and the card type (such as credit, debit, or gift). |
 | **BO** | A beneficial owner is a person or entity that has the power to control or own an interest in a legal entity, such as a company, trust, or foundation. This can be done directly, such as through shareholdings, or indirectly, such as through a bank or broker. |
 | **BOND Portal** | The primary system of record for bank and brand partnerships, and provides the operating tools you need to build personal financial products seamlessly and simply. |
-| **BOND Studio** | Banking-as-a-service APIs and SDKs giving the developers the tools to build financial innovations with just a few lines of code, and the bank partners to make it a reality. |
+| **BOND Studio** | Banking-as-a-service APIs and SDKs giving developers the tools to build financial innovations with just a few lines of code, and the bank partners to make it a reality. |
 | **brand** | A non-bank or non-financial institution business; an entity that doesn’t have its own banking charter. A brand may be a fintech, an ISV (Independent Software Vendor), or a non-software company. Examples: DoorDash, Amazon, X. |
 | **brokered&nbsp;deposit** | A bank deposit that a third-party broker makes on behalf of an individual or another company. |
 | **BSA** | (1) Bank Secrecy Act (BSA) is U.S. legislation aimed toward preventing criminals from using financial institutions to hide or launder money. <br/> (2) One of the Bond platform services handling know-your-customer (KYC) and know-your-business (KYB), which are required by the Bank Secrecy Act. <br/> (3) A BSA officer, also known as a BSA compliance officer, works for a financial institution to ensure compliance with BSA regulations. BSA officers are responsible for detecting and preventing money laundering. |
@@ -89,7 +89,7 @@
 | Term  | Description |
 | ----- | ----------- |
 | **IBS** | Integrated Banking Solution is an FIS core banking product that offers a comprehensive banking solution for financial institutions within a single platform. <br/> Learn more: [https://www.fisglobal.com/en/products/fis-ibs](https://www.fisglobal.com/en/products/fis-ibs) |
-| **idempotent** | Also known as "idempotence" and “idempotency” means that if you make the same API call to a server multiple times, the result is always the same (additional identical calls have no effect). This helps ensure the integrity of data on the server, preventing duplicate transactions and errors. |
+| **idempotent** | Also known as "idempotence" and “idempotency” means that if you make the same API call to a server multiple times, the result is always the same and that additional identical calls have no effect. This helps ensure the integrity of data on the server, preventing duplicate transactions and errors. |
 | **IIN** | Issuer Identification Number. See [BIN](#b) |
 | **inquiry** | A single instance of an identity verification check. |
 | **interchange&nbsp;fees** | Fees that merchants must pay when accepting customers’ credit and debit cards for transactions. Credit card companies determine the interchange fee rates for their cards, and merchants pay the fee to the bank that issued the customer’s card. |
@@ -109,11 +109,11 @@
 | ----- | ----------- |
 | **LFI** | Large Financial Institution (LFI) is the largest type of bank, based on the size of its assets (examples: Chase, Citi). <br/> LFIs typically have their own engineering workforce and build their own BaaS capabilities in-house. They may work with FIS for ledgering and program management. <br/> LFIs working with FIS use the MBP core banking system. |
 
-## M 
+## M
 
 | Term  | Description |
 | ----- | ----------- |
-| **MBP** | Modern Banking Platform <br/> Learn more: [https://www.fisglobal.com/banking/fis-modern-banking-platform](https://www.fisglobal.com/banking/fis-modern-banking-platform) |
+| **MBP** | Modern Banking Platform <br/> Learn more: [https://www.fisglobal.com/banking/fis-modern-banking-platform](https://www.fisglobal.com/banking/fis-modern-banking-platform). |
 | **merchant** | A brand that has an account under a custodial [FBO](#f) account at a sponsor bank to manage its customer funds. The FBO account is maintained by a payment facilitator. |
 | **MSFI** | Merchant Service Financial Institution (MSFI) is a financial institution that sells products or services, such as merchant accounts, to its business clients. The financial institution may refer a merchant to Worldpay, which then sells to and services the merchant, or they may sell directly to the merchant, with Worldpay providing the backend processing services. |
 | **MSP** | Member Service Provider, also known as an “ISO," is a company that resells the payment services of other parties, such as merchant accounts and payment processing, to merchants. <br/> Unlike payment facilitators, which manage the full online payments experience for merchants (including underwriting and compliance), ISOs tend to be more strictly focused on the sales aspect. MSPs may work with multiple payment processors, whereas a payment facilitator typically only works with one. |
@@ -132,7 +132,7 @@
 
 | Term  | Description |
 | ----- | ----------- |
-| **OCC** | Office of the Comptroller of the Currency (OCC) is the official US Government agency to ensure a safe and sound federal banking system for all Americans. |
+| **OCC** | Office of the Comptroller of the Currency (OCC) is the official US Government agency that ensures a safe and sound federal banking system for all Americans. |
 | **ODFI** | Originating Depository Financial Institution (ODFI) is the banking institution that acts on your behalf to initiate an ACH transfer. |
 | **OFAC** | Office of Foreign Assets Control (OFAC) is an office of the U.S. Department of the Treasury. OFAC administers and enforces economic and trade sanctions based on U.S. foreign policy and national security goals. It also provides guidance for businesses to be able to comply with the regulations. FIS is committed to complying with the letter and spirit of all sanctions and programs administered by OFAC. |
 | **on-core account** | A bank account that is opened directly on a bank’s core, or backend system. These accounts offer banks greater visibility into account activity for regulatory/compliance needs. However, they do not provide the same flexibility as an [FBO](#f) account, as they are limited to core banking functionality and can be expensive to operate and maintain. |
@@ -162,7 +162,7 @@
 | **receiver** | The person or institution who receives money from another person or institution. |
 | **RTP** | Real-Time Payments (RTP) is an electronic payment network that coordinates money transfers between financial institutions in the US. Unlike [ACH](#a) , it operates in real time, at any time. However, it is a newer technology, and fewer banks support it at this time compared to ACH or wire transfers. |
 
-## S 
+## S
 
 | Term  | Description |
 | ----- | ----------- |
@@ -180,7 +180,7 @@
 | **tokenization** | The replacement of sensitive cardholder data with a unique identifier (a token), used to process a transaction. This creates greater security and reduces a merchant's PCI DSS obligations surrounding the storage of customer data, because the merchant only stores tokens, not actual card data. |
 | **transaction** | A record of any money that moves in or out of a bank account. Types of transactions include cash withdrawals (debits) or deposits (credits), debit card payments, loan payments, online payments, and wire transfers. |
 
-## V 
+## V
 
 | Term  | Description |
 | ----- | ----------- |

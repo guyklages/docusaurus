@@ -6,11 +6,11 @@ To be sent an event notification, you need to [subscribe](https://docs.atelio.co
 
 For example, subscribing to `kyc.verification.success` enables you to receive the successful result of a customer KYC verification request once it has finished being processed.
 
-## Event types 
+## Event types
 
 The following tables list the events that you can subscribe to.
 
-### Account 
+### Account
 
 | Event enum values | Description |
 | --- | --- |
@@ -23,7 +23,7 @@ The following tables list the events that you can subscribe to.
 | `account.statements.late_payment` | Embedded app user has missed an on-time card payment, and the outstanding balance has been deducted from the security deposit account. |
 | `account.statements.ready` | Monthly statement for a credit or deposit account is now [ready](https://docs.atelio.com/embedded/reference/get-statements-yyyy-mm). |
 
-### Card 
+### Card
 
 | Event enum values | Description |
 | --- | --- |
@@ -55,7 +55,7 @@ The following tables list the events that you can subscribe to.
 | `credit.application.submitted` | Consumer credit application has been submitted. |
 | `credit.application.approved` | Consumer credit application has been approved. |
 | `credit.application.adverse_action` | Consumer credit application adverse action has been generated. |
-| `credit.application.resubmit_required` | Consumer credit application resubmit has failed KYC or timed out. The application needs to be resubmitted with the same `application_id`. |
+| `credit.application.resubmit_required` | Consumer credit application resubmittal has failed KYC or timed out. The application needs to be resubmitted again with the same `application_id`. |
 
 ### Customer  
 
@@ -63,13 +63,13 @@ The following tables list the events that you can subscribe to.
 | --- | --- |
 | `customer.updated` | A customer has updated their personal information. |
 
-### Develop 
+### Develop
 
 | Event enum values | Description |
 | --- | --- |
 | `develop.api_key.created` | A new API key has been created. |
 
-### Fraud Operations 
+### Fraud Operations
 
 | Event enum values | Description |
 | --- | --- |
@@ -94,7 +94,7 @@ For more details on fraud operations events, see [Fraud Operations Webhook Event
 | `kyb.verification.rejected` | KYB failed due to low confidence in identity validation. |
 | `kyb.verification.warning` | Run KYB again. |
 
-### KYC 
+### KYC
 
 | Event enum values | Description |
 | --- | --- |
@@ -118,7 +118,7 @@ For more details on fraud operations events, see [Fraud Operations Webhook Event
 | --- | --- |
 | `transactions` | Sent on every new transaction or transaction update. |
 
-## Webhook Configuration Example 
+## Webhook Configuration Example
 
 cURL
 
@@ -144,7 +144,7 @@ curl --request POST \
 '
 ```
 
-> 📘 **Note** 
+> 📘 **Note**
 >
 > You can also use wildcards when managing webhooks. For example, to refer to all **card** webhooks, use `card*`.
 
@@ -194,7 +194,7 @@ For a complete specification and interactive examples, see [Managing subscriptio
 
 ## Transaction event example
 
-The transaction event example shown below sends notifications of every transaction type across card transactions, in addition to the ACH, and RDC transactions to the call-back URL provided.
+The transaction event example shown below sends notifications of every transaction type across card transactions, in addition to the ACH and RDC transactions to the call-back URL provided.
 
 JSON
 

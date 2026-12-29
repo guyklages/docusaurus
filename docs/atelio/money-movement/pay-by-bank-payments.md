@@ -41,7 +41,7 @@ To start the integration, request an `access_token` and a `refresh_token` using 
 
 Note: The `business_id` is the unique identifier of your business in your system.
 
-#### Request in Sandbox: 
+#### Request in Sandbox
 
 ```curl title="cURL"
 curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/auth/' \
@@ -52,7 +52,7 @@ curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/auth/' \
 }'
 ```
 
-#### Expected Response:
+#### Expected Response
 
 ```json title="JSON"
 {
@@ -67,7 +67,7 @@ If you haven't opened an account yet, follow the required steps of our [commerci
 
 The _funding account_ in the code below is a Pay by Bank deposit account, where Pay by Bank payments are deposited. The request must be authorized using the `access_token` you obtained when integrating Pay by Bank.
 
-#### Request in Sandbox:
+#### Request in Sandbox
 
 ```curl title="cURL"
 curl --location --request POST 'https://api-sandbox.lending.embedded.atelio.com/api/v0/accounts/funding_account' \
@@ -75,7 +75,7 @@ curl --location --request POST 'https://api-sandbox.lending.embedded.atelio.com/
 --data ''
 ```
 
-#### Expected Response:
+#### Expected Response
 
 ```json title="JSON"
 {
@@ -143,7 +143,7 @@ For payment risk assessment and anti-fraud screening, it's recommended that you 
 | `account_transaction_first_date` | Date of first payment transaction (`YYYY-MM-DD` format) |
 | `account_type`                   | Type of account: `GUEST` or `MEMBER` |
 
-#### Request in Sandbox:
+#### Request in Sandbox
 
 ```curl title="cURL"
 curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/pbb/user' \
@@ -175,7 +175,7 @@ curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/pbb/user
 }'
 ```
 
-#### Expected Response:
+#### Expected Response
 
 ```json title="JSON"
 {
@@ -204,7 +204,7 @@ To process a payment for a Pay by Bank user, pass the following parameters:
 | `payee_name`  | Your business' name. |
 | `pbb_user_id` | Created in the previous step. |
 
-#### Example Request:
+#### Example Request
 
 ```curl title="cURL"
 curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/pbb/payments' \
@@ -218,7 +218,7 @@ curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/pbb/paym
 }'
 ```
 
-#### Expected Response:
+#### Expected Response
 
 ```json title="JSON"
 {
@@ -244,7 +244,7 @@ Request a user-scoped access token using your brand’s API key.
 
 A refresh token will also be returned with your access token.
 
-#### Example Request:
+#### Example Request
 
 ```curl title="cURL"
 curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/auth/' \
@@ -255,7 +255,7 @@ curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/auth/' \
 }'
 ```
 
-#### Expected Response:
+#### Expected Response
 
 ```json title="JSON"
 {
@@ -268,7 +268,7 @@ curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/auth/' \
 
 Use the two [PBB user-scoped tokens](https://docs.atelio.com/embedded/docs/pay-by-bank-payments#5-obtain-pbb-user-scoped-tokens) along with your `pbb_user_id` and `payment_id` to mount the Pay by Bank UI widget in an iframe.
 
-#### Example mount:
+#### Example mount
 
 ```curl title="cURL"
 https://pay-by-bank.embedded.atelio.com?access_token=${tokens.accessToken}&refresh_token=${tokens.refreshToken}&payment_id={payment_id}&pbb_user_id={pbb_user_id}
@@ -278,7 +278,7 @@ https://pay-by-bank.embedded.atelio.com?access_token=${tokens.accessToken}&refre
 
 Allow Pay by Bank users to manage their saved account in their [Settings](https://docs.atelio.com/embedded/docs/pay-by-bank-payments#settings-widget) pages. You can embed this widget in your User profile or Payments Settings (Wallet) pages in your system. Here’s how you mount the Pay by Bank Settings UI.
 
-#### Example mount:
+#### Example mount
 
 ```curl title="cURL"
 https://pay-by-bank.embedded.atelio.com/setting-preferences?access_token=${tokens.accessToken}&refresh_token=${tokens.refreshToken}&pbb_user_id={pbb_user_id}
@@ -287,7 +287,7 @@ https://pay-by-bank.embedded.atelio.com/setting-preferences?access_token=${token
 
 ## iframe integration steps
 
-To embed the Pay by Bank UI within an Iframe and set up transaction webhook events for real-time payment updates, perform the following steps:
+To embed the Pay by Bank UI within an iframe and set up transaction webhook events for real-time payment updates, perform the following steps:
 
 1. [Obtain tokens](https://docs.atelio.com/embedded/docs/pay-by-bank-payments#obtain-tokens)
 2. [Construct the UI URL](https://docs.atelio.com/embedded/docs/pay-by-bank-payments#construct-the-ui-url)
@@ -413,19 +413,19 @@ Use this API endpoint to list all refunds created on the `original_transaction_i
 refund payload{
   refunds: [
       {
-		“transaction_id”: “abc”,
-“refund_amount”: 145,
-“status”: ”pending”,
-“original_transaction_id”: ”xyz”
- },
+        “transaction_id”: “abc”,
+        “refund_amount”: 145,
+        “status”: ”pending”,
+        “original_transaction_id”: ”xyz”
+      },
       {
-		“transaction_id”: “bcd”,
-“original_transaction_id”:”xyz”,
-...
- },
- ...
-  ]
+        “transaction_id”: “bcd”,
+        “original_transaction_id”:”xyz”,
+        ...
+      },
+     ...
+   ]
 }
 ```
 
-## == Beta == 
+## === Beta ===

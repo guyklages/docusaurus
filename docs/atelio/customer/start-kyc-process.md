@@ -10,8 +10,8 @@ Starting the KYC process involves validating your customer's identity and docume
 
 ## Before you start
 
-- **You need a program ID**: Start by retrieving your program ID from the Atelio Portal under the Developers tab. For more information on what a program ID represents, please see Card program ID.
-- **Create a customer or retrieve an existing customer**: First, use the Customer API [to retrieve an existing customer](https://docs.atelio.com/embedded/reference/get_customers_id) or [create a new one](https://docs.atelio.com/embedded/reference/post_customers), then obtain their `customer_id` endpoint to get the `customer_id` using their `brand_person_id`.
+- **You need a program ID**: Start by retrieving your program ID from the Atelio Portal under the Developers tab. For more information on what a program ID represents, see Card program ID.
+- **Create a customer or retrieve an existing customer**: Use the Customer API [to retrieve an existing customer](https://docs.atelio.com/embedded/reference/get_customers_id) or [create a new customer](https://docs.atelio.com/embedded/reference/post_customers), then obtain their `customer_id` endpoint to get the `customer_id` using their `brand_person_id`.
 - **Register webhooks**: We use [webhooks](https://docs.atelio.com/embedded/docs/webhook) to signal asynchronously that work has been done in response to certain API requests. These webhooks are for convenience and any information provided asynchronously by the webhooks can also be queried using synchronous API requests. For this guide, we are interested in webhooks, specifically for the KYC process.
 
 
@@ -19,7 +19,7 @@ Starting the KYC process involves validating your customer's identity and docume
 
 1. **Start KYC process**: Initiate the KYC process on a customer by calling the [StartKYC](https://docs.atelio.com/embedded/reference/post_verification_kyc) endpoint. For a [secured charge card program](https://docs.atelio.com/embedded/docs/secured-charge-card-overview), you'll use the [SubmitCreditApplication](https://docs.atelio.com/embedded/reference/credit-applications-submit) API to submit the credit application, which enables Atelio to automatically start the KYC process.
 2. **Get KYC status**: Retrieve the KYC status using the [GetKYCStatus](https://docs.atelio.com/embedded/reference/get_verification_kyc) endpoint.
-3. After a KYC is successfully initialized, it will reach Atelio's automatic evaluation process. If the customer information provided is sufficient to fulfill KYC obligations, and the customer will be eligible for Atelio's financial products. Learn more about Atelio's evaluation process below.
+3. After a KYC is successfully initialized, it will reach Atelio's automatic evaluation process. If the customer information provided is sufficient to fulfill KYC obligations, and then the customer will be eligible for Atelio's financial products. Learn more about Atelio's evaluation process below.
 
 ### Initiate KYC
 
@@ -36,7 +36,7 @@ To initiate a KYC request, call [StartKYC](https://docs.atelio.com/embedded/refe
 | `phone` | string | Numeric or numeric/dashes, for example `555-111-2222`. |
 | `phone_country_code` | string | Numeric, between 1 and 3 digits, for example `325`. |
 | `email` | string | Valid email address, for example `nick.smith@goldfinger.com` |
-| `ip`\ **conditionally required based on program configuration** | string | Valid IPV4 dot-separated address, for example `192.168.1.139`. <br/> Can be conditionally required based on `program_id`. |
+| `ip`\ **conditionally required based on program configuration** | string | Valid IPv4 dot-separated address, for example `192.168.1.139`. <br/> Can be conditionally required based on `program_id`. |
 
 The combination of `customer_id` and `program_id` in the request indicates that Atelio will do a verification check on a particular customer on behalf of a particular bank partnered with the brand.
 
@@ -217,7 +217,7 @@ We provide a `kyc.verification.status` `passed`/`failed` response to the `callba
 | `.failure` | KYC failed due to low confidence in identity validation |
 | `.reenter_information` | This is optional and will be sent at the same time as `kyc.verification.document_required` <br/> Customer might have entered information incorrectly, and can potentially resolve the exception by reentering their information. This includes an 'incorrect\_information' field that indicates the specific piece of information that should be checked by the customer. |
 | `.success` | KYC passed |
-| `.timeout` | KYC failed to complete due to connection timeout to the KYC vendor (Persona). <br/> Send a `POST /customer/{customer_id}/verification-kyc` request to retry. <br/> If the customer does not upload documents within 28 days, the customer's KYC attempt expires and a `kyc.verification.timeout` webhook is sent to any subscribed listeners. A new KYC must be initialized for customers when this happens. <br/> You can differentiate between the two webhook cases by checking if the `kyc.verification.document_required` webhook was sent and/or by tracking completed KYC process steps using a flag or timestamp on your backend. |
+| `.timeout` | KYC failed to complete due to connection timeout to the KYC vendor (Persona). <br/> Send a `POST /customer/{customer_id}/verification-kyc` request to retry. <br/> If the customer does not upload documents within 14 days, the customer's KYC attempt expires and a `kyc.verification.timeout` webhook is sent to any subscribed listeners. A new KYC must be initialized for customers when this happens. <br/> You can differentiate between the two webhook cases by checking if the `kyc.verification.document_required` webhook was sent and/or by tracking completed KYC process steps using a flag or timestamp on your backend. |
 | `.under_review` | KYC documents have been submitted and are under review. |
 
 > 📘 **`kyc.verification.timeout` events**

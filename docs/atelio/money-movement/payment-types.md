@@ -59,7 +59,7 @@ The following table describes the `details` attributes for a card transaction.
 | `exchange_rate`        | Exchange rate, if applicable. |
 | `fraud_rule_triggered` | Identifies the fraud rule, if any, for this transaction. |
 | `mcc`                  | Numeric value for the merchant category code. <br/> For details, see [MCC Codes and Descriptions](https://docs.atelio.com/embedded/docs/mcc-codes-and-descriptions). |
-| `mcc_description`      | Descriptions for the merchant category code. <br/> For details, see [MCC Codes and Descriptions](https://docs.atelio.com/embedded/docs/mcc-codes-and-descriptions). |
+| `mcc_description`      | Description for the merchant category code. <br/> For details, see [MCC Codes and Descriptions](https://docs.atelio.com/embedded/docs/mcc-codes-and-descriptions). |
 | `merchant_amount`      | The original value of the transaction before any currency conversions. |
 | `merchant_city`        | City the merchant resides in. |
 | `merchant_country`     | Country the merchant resides in. |

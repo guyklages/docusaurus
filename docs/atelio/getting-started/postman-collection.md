@@ -47,7 +47,7 @@ After you've forked your copy, you can enter your API identity and authorization
 
 ### Set API keys
 
-You will need to set your auth keys as variables in the environment you forked. You can set the variables in the headers in the environment tab within the postman collection
+You will need to set your authentication keys as variables in the environment you forked. You can set the variables in the headers in the environment tab within the Postman collection
 
 ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_Postman-sandbox-variables.png)
 

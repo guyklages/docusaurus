@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Identity from Atelio will provide a future proof way to verify customers at every sensitive touchpoint. This includes:
+Identity from Atelio will provide a future-proof way to verify customers at every sensitive touchpoint. This includes:
 
 - onboarding into new accounts
 - moving money
@@ -10,9 +10,9 @@ Identity from Atelio will provide a future proof way to verify customers at ever
 
 By tracking customer behavioral patterns through a single fraud platform, clients can better understand their customers across all channels and prevent account takeover.
 
-Extending outside of a single customer, Atelio is able to protect clients by understanding a customer footprint across the Atelio network and prevent fraud in a way no other solution can.
+Extending outside of a single customer, Atelio is able to protect clients by understanding a customer's footprint across the Atelio network and prevent fraud in a way no other solution can.
 
-Identity from Atelio has the main goal to unify siloed data into a centralized system to provide consistency across channels.
+Identity from Atelio has the main goal of unifying siloed data into a centralized system to provide consistency across channels.
 
 ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_identity-introduction-customer-channels-use-cases.png)
 
@@ -21,7 +21,7 @@ Identity from Atelio has the main goal to unify siloed data into a centralized s
 
 | Identity differentiators | Description |
 | --- | --- |
-| **Accuracy** | Leverage multiple data points including our proprietary transactional data; and customer records data to accurately identify your users and detect fraud. |
+| **Accuracy** | Leverage multiple data points including our proprietary transactional data and customer records data to accurately identify your users and detect fraud. |
 | **Higher conversion** | Reduce friction in customer onboarding with pre-configured, adaptive identity verification journeys leading to faster approvals. |
 | **Continuous optimization** | Rulesets and models are optimized for the highest automation and accuracy without fraud while maximizing conversion rates with minimal friction for low-risk customers. |
 | **Outcome driven** | Unify user data for a transparent onboarding experience that builds trust and efficiency. |

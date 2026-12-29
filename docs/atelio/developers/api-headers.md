@@ -39,7 +39,7 @@ The following table describes the headers that you will encounter the most.
 
 | Header | Description |
 | --- | --- |
-| `Accept-Charset` | Tells the server about which character sets are acceptable by the client. |
+| `Accept-Charset` | Tells the server about which character sets are acceptable to the client. |
 | `Authorization`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Carries the API key credentials containing the authentication information of the client for the resource being requested. |
 | `Cache-Control` | The cache policy defined by the server for this response. A cached response can be stored by the client and re-used until the time defined by the Cache-Control header. |
 | `Content-Type` | Indicates the media type (text/html or text/JSON) of the response sent to the client by the server. This helps the client to process the response body correctly. |

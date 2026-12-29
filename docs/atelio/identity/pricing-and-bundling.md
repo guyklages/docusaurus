@@ -20,13 +20,13 @@ The platform comes out of the box with everything needed to verify your customer
 
 We don’t charge for these foundational capabilities and we want to give you the flexibility on how you consume experiences, whether you want to build your own UI or use our APIs.
 
-The way we price our solution is based on the use case and the depth of verification that is required to support that use case. We currently offer the following bundles each designed for a distinct point in the customer lifecycle:
+The way we price our solution is based on the use case and the depth of verification that is required to support that use case. We currently offer the following bundles, each designed for a distinct point in the customer lifecycle:
 
 ### Bundle descriptions
 
 | Bundle Name | Availability | Description | Common Use Cases |
 | --- | --- | --- | --- |
-| **Standard customer verification** | ✅ | Used to do a full verification to confirm the identity of individuals through digital or in-person channels and includes both an API or hosted experience. | In-branch verification, digital account opening, loan offer acceptance, gambling/crypto withdrawal |
+| **Standard customer verification** | ✅ | Used to do a full verification to confirm the identity of individuals through digital or in-person channels and includes both an API and a hosted experience. | In-branch verification, digital account opening, loan offer acceptance, gambling/crypto withdrawal |
 | **Standard customer verification (without documents)** | ✅ | Used when you want to verify a customer passively without prompting them for ID scan, selfie or supporting documents. | Pre-qualification flows, instant account offers, gig worker signups, gambling/crypto deposits. |
 | **Existing customer step-up** | 🔜 | Used in support channels (call center, in-branch, online) when the identity of a known existing customer needs to be confirmed with additional certainty. | Verify customers on the phone in a call center, re-verifying customers during money movement or login when a new device is detected. |
 | **Customer data updates** | 🔜 | Used when a customer updates their address via online or assisted channels. This is used to mitigate the behavior of a bad actor updating account information on file such as the phone number to perform account takeover | Phone, email, name, or address updates online, in branch, or call center. |
@@ -48,7 +48,7 @@ Our bundles cover the following steps:
 | Scenario              | Standard customer verification | Standard customer verification (without Docs) | Description |
 | --------------------- | --- | --- | --- |
 | Global&nbsp;Blocklist | 🔜 | 🔜 | Flags known fraudulent customers, devices, government ID documents, and selfies across the Atelio network of clients. |
-| Client Blocklist      | ✅ | ✅ | Blocks client identified IP address, SSN, email and phone numbers. |
+| Client Blocklist      | ✅ | ✅ | Blocks client-identified IP address, SSN, email and phone numbers. |
 
 #### Device and behavior
 
@@ -68,7 +68,7 @@ Our bundles cover the following steps:
 | Scenario | Standard customer verification | Standard customer verification (without Docs) | Description |
 | --- | --- | --- | --- |
 | Email | ✅ | ✅ | Looks for signs the email is created from an untrusted domain or newly created for the purposes of committing fraud. |
-| Phone | ✅ | ✅ | Searches carrier and other authoritative records to determine the phone number supplied matches the person being verified. Also checks for signs the phone number was recently moved to a new device (SIM Swap) or person (Port forwarding), which are high |
+| Phone | ✅ | ✅ | Searches carrier and other authoritative records to determine the phone number supplied matches the person being verified. Also checks for signs the phone number was recently moved to a new device (SIM Swap) or person (Port forwarding), which are high risk. |
 | Synthetic | 🔜 | 🔜 | Searches authoritative data sources to find patterns that indicate an identity has been created using a combination of real and fake information. |
 
 #### Identification

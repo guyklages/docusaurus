@@ -2,7 +2,7 @@
 
 ## Benefits
 
-Compared to fossil-fuel alternative, electric appliances have many benefits:
+Compared to fossil-fuel alternatives, electric appliances have many benefits:
 
 ### Financial benefits
 
@@ -37,7 +37,7 @@ Compared to fossil-fuel alternative, electric appliances have many benefits:
 - We had to replace our 10-gauge wire with 8-gauge to support the added load.
 - Our 30-gallon heater is enough for 3 adults + 1 child, but we will get a 40-gallon tank next time since those are more efficient and cheaper to operate.
 
-## Inductive stove
+## Induction stove
 
 - Ours heats up instantly and cools down very fast when we’re done.
 - Low heat dissipates in a few seconds while high heat dissipates in 1-2 minutes.

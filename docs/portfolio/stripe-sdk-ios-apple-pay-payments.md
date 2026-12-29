@@ -26,13 +26,13 @@ Accepting payments in your app involves 3 steps:
 
 We recommend using CocoaPods to install the [Stripe iOS library](https://github.com/stripe/stripe-ios) since it makes it easy to keep your app’s dependencies up-to-date.
 
-If you have not set up CocoaPods before, we recommend following the installation instructions on the [CocoaPods site](https://cocoapods.org/), then add `pod ‘Stripe’` to your Podfile, and run `pod install`.
+If you have not set up CocoaPods before, we recommend following the installation instructions on the [CocoaPods site](https://cocoapods.org/), then add `pod 'Stripe'` to your Podfile, and run `pod install`.
 
 **Note**: <br/> Use the `.xcworkspace` file to open your project in Xcode instead of the `.xcodeproj` file.
 
 #### Using Carthage
 
-To use [Carthage](https://github.com/Carthage/Carthage), simply add `github “stripe/stripe-ios”` to your `Cartfile` and follow the [Carthage Installation instructions](https://github.com/Carthage/Carthage#adding-frameworks-to-an-application).
+To use [Carthage](https://github.com/Carthage/Carthage), simply add `github "stripe/stripe-ios"` to your `Cartfile` and follow the [Carthage Installation instructions](https://github.com/Carthage/Carthage#adding-frameworks-to-an-application).
  
 #### Using manual installation
 

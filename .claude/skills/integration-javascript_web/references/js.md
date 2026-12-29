@@ -338,7 +338,7 @@ posthog.project2.capture('other_event')
 
 ## Development
 
-For instructions on how to run `posthog-js` locally and setup your development environment, please checkout the README on the [posthog-js](https://github.com/PostHog/posthog-js#README) repository.
+For instructions on how to run `posthog-js` locally and setup your development environment, see the README on the [posthog-js](https://github.com/PostHog/posthog-js#README) repository.
 
 ### Still have questions?
 

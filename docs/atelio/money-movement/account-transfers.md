@@ -16,4 +16,4 @@ The Transfers API supports fund transfers between various account types, includi
 
 ## ACH Transfers
 
-ACH is a method of transferring money electronically between banks without the need for paper checks, cards, or wire transfers. Common examples of ACH transfers include payroll systems which issue ACH credit transactions to pay employees by direct deposits, or utility providers which issue ACH debit transactions to request direct payments from the consumer's bank account.
+ACH is a method of transferring money electronically between banks without the need for paper checks, cards, or wire transfers. Common examples of ACH transfers include payroll systems which issue ACH credit transactions to pay employees by direct deposit, or utility providers which issue ACH debit transactions to request direct payments from the consumer's bank account.

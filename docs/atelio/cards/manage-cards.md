@@ -356,7 +356,7 @@ Upon success, Atelio returns a `200` status with the card restriction details.
 
 To retrieve a specific restriction on a card, use the [GetCardRestriction](https://docs.atelio.com/embedded/reference/get_cards_restrictions_id) endpoint.
 
-#### Example request to get a card transaction
+#### Example request to get a card restriction
 
 ```curl title="cURL"
 curl --request GET \

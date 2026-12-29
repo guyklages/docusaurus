@@ -97,7 +97,7 @@ This is the default option and requires the following:
 
 This option lets you create your own branding experience and requires the following:
 
-1. following the instructions in the **Create a branding** section. Note that you can also create the workflow in advance, and later change the branding to your own at a later date.
+1. Follow the instructions in the **Create a branding** section. Note that you can also create the workflow in advance, and later change the branding to your own at a later date.
 2. Select your [Default Settings](https://docs.atelio.com/embedded/docs/identity-integration-guide#default-settings) .
 
 #### Default settings
@@ -129,7 +129,7 @@ You can start a hosted verification by using the Identity Portal UI as follows:
 
 ### Via API / Postman
 
-You can use Postman by manually entering the shared Postman request with the postman link.
+You can use Postman by manually entering the shared Postman request with the Postman link.
 
 | Step| Screenshot |
 | --- | ---------- |

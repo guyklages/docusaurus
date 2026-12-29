@@ -10,7 +10,7 @@ The linking external accounts SDK provided by Bond allows you to create an appli
 
 The [v0 accounts](https://docs.bond.tech/v0/docs/account) API allows you to link a customer's Bond card to their verified external bank account. The customer can then transfer funds back and forth between their card account and the linked external account. Transfers to and from linked external accounts will also work with deposit accounts in API v0.1. Once the link is established, we use the `linked_account_id` identifier to represent the customer's external account.
 
-The linking external account SDK provided by Bond is a JavaScript wrapper that uses [Promises](https://web.dev/promises/) which makes it easy for you to handle the asynchronous, external account requests made to our API. See the full documentation [here](https://github.com/bond-tech/bond-sdk-web#bond-external-accounts-javascript-sdk).
+The linking external account SDK provided by Bond is a JavaScript wrapper that uses [Promises](https://web.dev/promises/) which makes it easy for you to handle the asynchronous, external account requests made to our API. For details, see [the full documentation](https://github.com/bond-tech/bond-sdk-web#bond-external-accounts-javascript-sdk).
 
 The SDK provides a `BondExternalAccounts` class that contains several methods that map to the calls and parameters described in the [Linking accounts API documentation](https://docs.atelio.com/embedded/reference/accounts-1).
 
@@ -96,11 +96,9 @@ Account linking starts a flow to connect an external account through online iden
 
 > 🚧 **Bond SDK OAuth account linking**
 >
-> Please note that implementing an OAuth flow via the Bond SDK requires pre-registering a redirectUri with the Bond Support team and requires localStorage access within the user's browser.
+> Note that implementing an OAuth flow via the Bond SDK requires pre-registering a `redirectUri` with the Bond Support team and requires localStorage access within the user's browser. When using the Bond SDK, Bond provides the Plaid instance for complete external account linking through Plaid's API. For more details on this `redirectUri` configuration, see [Plaid OAuth](https://plaid.com/docs/link/oauth/).
 
 Linking external accounts can be done via OAuth with a two-step process.
-
-Please note that implementing an OAuth flow via the Bond SDK requires pre-registering a redirectUri with the Bond Support team and requires localStorage access within the user's browser. When using the Bond SDK, Bond provides the Plaid instance for complete external account linking through Plaid's API. For more details on this redirectUri configuration, see [here](https://plaid.com/docs/link/oauth/).
 
 Initiate the Bond SDK flow in your app with:
 

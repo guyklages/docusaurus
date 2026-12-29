@@ -10,7 +10,7 @@ Before buying anything, the following checklist will help you decide what is bes
 
 1. Learn from [our mistakes](./mistakes.md).
 
-1. [Ask many questions](#ask-many-questions) of as many solar panel providers you can.
+1. [Ask many questions](#ask-many-questions) of as many solar panel providers as you can.
 
 1. [Get price quotes](#get-price-quotes) from at least three different solar panel providers.
 
@@ -52,7 +52,7 @@ Solar installers calculate your needed number of rooftop panels based on the kWh
 
 | Method                                   | Calculation                                            | Example                                 |
 |------------------------------------------|--------------------------------------------------------|----------------------------------------:|
-| **12 months' of kWh used**               | (__ kWh) / (400-watt panels) = Panels                  | 8000 / 400 = **20 panels** (8.0 kW)     |
+| **12 months of kWh used**                | (__ kWh) / (400-watt panels) = Panels                  | 8000 / 400 = **20 panels** (8.0 kW)     |
 | **Highest month's kWh x 12**&nbsp;&nbsp; | (__ kWh) / (400-watt panels) * 12 = Panels&nbsp;&nbsp; | 800 / 400 * 12 = **24 panels** (9.6 kW) |
 
 **Note:** This example uses our numbers, and we wish we had installed 24 panels instead of only 20. We're stuck with 20 since no installer wants to bother with a tiny $600 job ($200 profit) of installing 4 panels compared to installing $18,000 systems.
@@ -107,7 +107,7 @@ Since the free-install plug-in solar panels have become legal in most states, ma
 - Are you installing the Enphase consumption monitor that was included in the box?  Or at least leaving it on site for me?  
 - How many installations have you done?
 - Do you perform your own maintenance if equipment fails? How long from failure to fixed normally?
-- Get a battery installed too, and ask them how many have they done?
+- Get a battery installed too, and ask them how many they have done?
   - If you plan to use the battery for backup power and not just load shifting, ask if they have experience setting that up too.
   - Ask if consumption monitoring is included and make sure they include that in the contract.
 - Consumption monitors (CTs) are nice and usually come with your gateway, are they part of the install?

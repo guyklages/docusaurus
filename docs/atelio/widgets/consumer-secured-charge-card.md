@@ -57,7 +57,7 @@ JSON
 }
 ```
 
-When logging out a user, the `refresh_token`can be invalidated.
+When logging out a user, the `refresh_token` can be invalidated.
 
 cURL
 

@@ -16,7 +16,7 @@
 
 ## Nium
 
-### 70% more + 70% less
+### 70% more + 70% fewer
 
 #### Nium (San Francisco) –– <mark> 70% more customers onboarded while 70% fewer helpdesk issues </mark>
 

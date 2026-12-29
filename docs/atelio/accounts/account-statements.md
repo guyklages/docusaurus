@@ -27,11 +27,6 @@ To create a statement, you'll need:
 - The `account_id` for the account you want to create it for.
 - The [GetAccounts](https://docs.atelio.com/embedded/reference/get-accounts) endpoint to retrieve the `account_id`.
 
-To create a credit application, you'll need:
-
-- The customer ID of the customer you want to create it for.
-- The [RetrieveCustomer](https://docs.atelio.com/embedded/reference/get_customers_id) endpoint to get the `customer_id` using their `brand_person_id`.
-
 ### Integration flow
 
 To create statements for your users, do the following steps:

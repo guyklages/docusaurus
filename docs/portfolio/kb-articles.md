@@ -263,7 +263,7 @@ You need to follow these steps to import the group writable entry from the other
 
 **Important**:  Do not forget to perform this import operation after all writables are created!
 
-**Note**:  Each writable must have as many records as the number of vCenters
+**Note**:  Each writable must have as many records as the number of vCenters.
 
 ---
 
@@ -273,8 +273,8 @@ You need to follow these steps to import the group writable entry from the other
 
 After running an AppStack rescan, you experience one of these symptoms:
 
-- AppStacks appears as turned off
-- AppStacks appears as unprovisioned in the manager UI
+- AppStacks appear as turned off
+- AppStacks appear as unprovisioned in the manager UI
 
 #### Cause
 

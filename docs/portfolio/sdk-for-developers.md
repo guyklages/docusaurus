@@ -478,7 +478,7 @@ Since Apple Pay supports only certain credit cards on the latest iOS devices, we
 
 #### Using Apple Pay
 
-With Apple Pay, you are able to access payment information stored on your customer' iOS devices.
+With Apple Pay, you are able to access payment information stored on your customers' iOS devices.
 
 :::important
 Before starting, to use Apple Pay, you need to add the Apple Pay capability to your app in Xcode. This requires creating a merchant ID with Apple first, as explained in the "Getting Started with Apple Pay" documentation.

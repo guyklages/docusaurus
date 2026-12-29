@@ -107,7 +107,7 @@ Atelio has defined a set of error codes to help you understand the cause of an e
 
 The following two examples of the `create_transfer_schema` error code are both for missing fields, but each has a different **Message** text.
 
-**Amount error example**
+### Amount error example
 
 JSON
 
@@ -121,7 +121,7 @@ POST /api/v0.1/core/transfer
 }
 ```
 
-**Card ID error example**
+### Card ID error example
 
 JSON
 
@@ -144,7 +144,7 @@ When discussing errors on the forums or with support, it's important to use all 
 | [A](https://docs.atelio.com/embedded/docs/errors#a) | [B](https://docs.atelio.com/embedded/docs/errors#b) | [C](https://docs.atelio.com/embedded/docs/errors#c) | [D](https://docs.atelio.com/embedded/docs/errors#d) | [E](https://docs.atelio.com/embedded/docs/errors#e) | [G](https://docs.atelio.com/embedded/docs/errors#g) | [I](https://docs.atelio.com/embedded/docs/errors#i) | [K](https://docs.atelio.com/embedded/docs/errors#k) | [L](https://docs.atelio.com/embedded/docs/errors#l) | [M](https://docs.atelio.com/embedded/docs/errors#m) | [N](https://docs.atelio.com/embedded/docs/errors#n) | [P](https://docs.atelio.com/embedded/docs/errors#p) | [Q](https://docs.atelio.com/embedded/docs/errors#q) | [R](https://docs.atelio.com/embedded/docs/errors#r) | [S](https://docs.atelio.com/embedded/docs/errors#s) | [T](https://docs.atelio.com/embedded/docs/errors#t) | [U](https://docs.atelio.com/embedded/docs/errors#u) | [W](https://docs.atelio.com/embedded/docs/errors#w) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-#### A 
+#### A
 
 | Error code | Description |
 | --- | --- |
@@ -190,7 +190,7 @@ When discussing errors on the forums or with support, it's important to use all 
 | `create_transfer_data` | Problem writing data associated with the transfer being created. This may result in the transfer being created, but not yet recorded in the system. |
 | `create_transfer_schema` | Schema on the create transfer route is malformed. |
 | `customer_bsa` | BSA does not exist for this customer. |
-| `customer_dne` | Customer that does not exist in the Atelio system. |
+| `customer_dne` | Customer does not exist in the Atelio system. |
 | `customer_invalid_uuid4` | Invalid uuid for customer service. |
 
 #### D
@@ -258,7 +258,7 @@ When discussing errors on the forums or with support, it's important to use all 
 | `kyc_retries` | Excessive KYC retries attempted. |
 | `kyc_webhook_schema` | Schema in the KYC webhook route is malformed. |
 
-#### L 
+#### L
 
 | Error code | Description |
 | --- | --- |
@@ -360,7 +360,7 @@ When discussing errors on the forums or with support, it's important to use all 
 | `unknown_kyc_get` | Unknown error when retrieving KYC results. |
 | `unknown_kyc_webhook` | Unknown error on the KYC webhook route. |
 | `unknown_query_card_profile` | Unknown error on the get card profile route. |
-| `unknown_rdc` | Unknown error and could not deposit check. |
+| `unknown_rdc` | Unknown error and could not deposit the check. |
 | `unknown_reissue_card` | Unknown error on the re-issue card route. |
 | `unknown_reset_card_pin` | Could not reset card pin. |
 | `unknown_set_card_restr` | Unknown error on the set card restrictions route. |

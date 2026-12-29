@@ -88,7 +88,7 @@ Sometimes a customer's information contains discrepancies or ambiguities and nee
 
 > 🚧 **KYC timeout**
 >
-> If the customer does not provide the relevant information within 30 days, the customer's KYC attempt expires and a `kyc.verification.timeout` webhook is sent to any subscribed listeners. A new KYC must be initialized for customers when this happens.
+> If the customer does not provide the relevant information within 14 days, the customer's KYC attempt expires and a `kyc.verification.timeout` webhook is sent to any subscribed listeners. A new KYC must be initialized for customers when this happens.
 
 ### Review required
 

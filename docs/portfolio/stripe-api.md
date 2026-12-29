@@ -11,7 +11,7 @@ The Stripe APIs are organized around [REST](https://en.wikipedia.org/wiki/REST).
 
 To make the API as explorable as possible, accounts have test mode and live mode API keys. Since nothing switches between modes, use the appropriate key to perform a live or test transaction. Requests made with test mode credentials never hit the banking networks and incur no cost.
 
-##  &nbsp;
+## &nbsp;
 
 ## Customers API
 
@@ -402,7 +402,7 @@ The following are the _optional_ arguments in this feature.
 | Argument          | Description |
 |-------------------|-------------|
 | `account_balance` | An integer amount in cents that represents the account balance for your customer. Account balances only affect invoices. A negative amount represents a credit that decreases the amount due on an invoice; a positive amount increases the amount due on an invoice. |
-| `busines_vat_id`  | The customer’s VAT identification number. |
+| `business_vat_id` | The customer’s VAT identification number. |
 | `coupon`          | If you provide a coupon code, the customer will have a discount applied on all recurring charges. Charges you create through the API will not have the discount. |
   `default_source`   | ID of source to make the customer’s new default for invoice payments |
 | `description`     | An arbitrary string that you can attach to a customer object. The dashboard displays it alongside the customer. This will be unset if you POST an empty value. You can unset this by updating the value to `Null` and then saving. |
@@ -690,7 +690,7 @@ The following are the _optional_ arguments in this feature.
 
 #### `list-created`
 
-The following are the `list-created` object's _optional_ timestamp child arguments. 
+The following are the `list-created` object's _optional_ timestamp child arguments.
 
 | Argument | Description |
 |----------|-------------| 
@@ -799,7 +799,7 @@ The following table lists the attributes in the `charge` object.
 |-------------------|--------|------------|
 | `id`              | string | The unique ID |
 | `object`          | string | The value is `charge` |
-| `amount`          | positive integer or zero | Amount charged in cents | 
+| `amount`          | positive integer or zero | Amount charged in cents |
 | `amount_refunded` | positive integer or zero | Amount in cents refunded (can be less than the amount attributes on the charge if a partial refund was issued) |
 | `application_fee` | string | The application fee (if any) for the charge |
 | `balance_transaction` | string | ID of the balance transaction that describes the impact of this charge on your account balance (not including refunds or disputes) |
@@ -820,7 +820,7 @@ The following table lists the attributes in the `charge` object.
 | `paid`            | boolean   | `true` if the charge succeeded, or was successfully authorized for later capture |
 | `receipt_email`   | string    | The email address that receives this charge's receipt |
 | `receipt_number`  | string    | The transaction number that appears on email receipts sent for this charge |
-| `refunded`        | boolean   | `true` if the charge was fully refunded; `false` if the charge was partially or not refunded | 
+| `refunded`        | boolean   | `true` if the charge was fully refunded; `false` if the charge was partially or not refunded |
 | [`refunds`](#refunds) | list  | A list of charge refunds |
 | [`shipping`](#shipping) | hash | Shipping information for the charge |
 | `source`          | hash      | For most Stripe users, the source of every charge is a credit or debit card. This hash is then the card object describing that card. |
@@ -831,16 +831,16 @@ The following table lists the attributes in the `charge` object.
 
 #### `refunds`
 
-The following are the `refunds` object child attributes. 
+The following are the `refunds` object child attributes.
 
 | Attribute         | Type   | Definition |
 |-------------------|--------|------------|
-| `object`          | string | The value is `list` | 
+| `object`          | string | The value is `list` |
 | `data`            | string | |
 
 #### `shipping`
 
-The following are the `shipping` object child attributes. 
+The following are the `shipping` object child attributes.
 
 | Attribute             | Type   | Definition |
 |-----------------------|--------|------------|
@@ -857,7 +857,7 @@ The following are the `address` object child attributes.
 | `line1`           | string | Address line 1 (Street address / PO Box / Company name) |
 | `line2`           | string | Address line 2 (Apartment / Suite / Unit / Building)    |
 | `postal_code`     | string | Zip / Postal Code |
-| `state`           | string | State / Province / County | 
+| `state`           | string | State / Province / County |
 
 
 ### Create a charge 
@@ -882,7 +882,7 @@ The following are the arguments of this feature.
 
 #### `create-source`
 
-The following are the `create-source` object child attributes. 
+The following are the `create-source` object child attributes.
 
 | Attribute   | Condition | Definition |
 |-------------|-----------|------------| 
@@ -896,7 +896,7 @@ The following are the `create-source` object child attributes.
 | `address_line1`   | Optional | The create source address' street |
 | `address_line2`   | Optional | The create source address' suite / apartment / company name |
 
-The following is an example request: 
+The following is an example request:
 
 ```json
 Stripe.apiKey = "test_BQokikJOvBiI2HlWgH4olfQ2"; 
@@ -1012,9 +1012,9 @@ com.stripe.model.Charge JSON: {
 
 ### Retrieve a charge
 
-Retrieves the details of a charge that has previously been created. Supply the unique charge ID that was returned from your previous request, and Stripe will return the corresponding charge information. The same information is returned when creating or refunding the charge. 
+Retrieves the details of a charge that has previously been created. Supply the unique charge ID that was returned from your previous request, and Stripe will return the corresponding charge information. The same information is returned when creating or refunding the charge.
 
-The following is an example request: 
+The following is an example request:
 
 ```json
 Stripe.apiKey = "test_BQokikJOvBiI2HlWgH4olfQ2"; 
@@ -1024,9 +1024,9 @@ Charge.retrieve("ch_182Shs2eZvKYlo2Ca1bLfus3");
 
 #### Returns a retrieve
 
-Returns a charge if a valid identifier was provided, and throws an error otherwise. 
+Returns a charge if a valid identifier was provided, and throws an error otherwise.
 
-The following is an example response: 
+The following is an example response:
 
 ```json
 com.stripe.model.Charge JSON: { 
@@ -1093,11 +1093,11 @@ com.stripe.model.Charge JSON: {
 } 
 ```
 
-### Update a charge 
+### Update a charge
 
-Updates the specified charge by setting the values of the parameters passed. Any parameters not provided will be left unchanged. 
+Updates the specified charge by setting the values of the parameters passed. Any parameters not provided will be left unchanged.
 
-This request accepts only the `description`, `metadata`, `receipt_email`, `fraud_details`, and `shipping` as arguments. 
+This request accepts only the `description`, `metadata`, `receipt_email`, `fraud_details`, and `shipping` as arguments.
 
 To do so, add:
 
@@ -1109,7 +1109,7 @@ updateParams.put("description", {NEW_DESCRIPTION});
 ch.update(updateParams); 
 ```
 
-The following are the _optional_ arguments of this feature. 
+The following are the _optional_ arguments of this feature.
 
 | Attribute      | Definition |
 |----------------|------------|
@@ -1122,7 +1122,7 @@ The following are the _optional_ arguments of this feature.
 
 #### Returns update
 
-Returns the charge object if the update succeeded. This call will raise an error if update parameters are invalid. 
+Returns the charge object if the update succeeded. This call will raise an error if update parameters are invalid.
 
 The following is an example response:
 
@@ -1205,17 +1205,17 @@ ch = Charge.retrieve({CHARGE_ID});
 ch.capture();
 ```
 
-The following are the arguments in this feature. 
+The following are the arguments in this feature.
 
 | Argument          | Condition | Definition |
-|-------------------|-----------|------------| 
+|-------------------|-----------|------------|
 | `charge`          | Required  |            |
 | `amount`          | Optional  | The amount to capture, which must be less than or equal to the original amount. Any additional amount will be automatically refunded. |
 | `application_fee` | Optional  | An application fee to add on to this charge. Can only be used with Stripe Connect. |
 | `receipt_email`   | Optional  | The email address to send this charge’s receipt to. This will override the previously-specified email address for this charge, if one was set. Receipts will not be sent in test mode. |
 | `statement_descriptor` | Optional | An arbitrary string to be displayed on your customer’s credit card statement. This may be up to 22 characters. As an example, if your website is `RunClub` and the item you’re charging for is a race ticket, you may want to specify a `statement_descriptor` of `RunClub 5K race ticket`. The statement descriptor may not include `< > " '` characters, and will appear on your customer’s statement in capital letters. Non-ASCII characters are automatically stripped. Updating this value will overwrite the previous statement descriptor of this charge. While most banks display this information consistently, some may display it incorrectly or not at all. |
 
-The following is an example request: 
+The following is an example request:
 
 ```json
 Stripe.apiKey = "test_BQokikJOvBiI2HlWgH4olfQ2";
@@ -1225,7 +1225,7 @@ ch.capture();
 
 ### Returns capture
 
-Returns the charge object, with an updated captured property (set to `true`). Capturing a charge will always succeed, unless the charge is already refunded, expired, captured, or an invalid capture amount is specified, in which case this method will throw an error. 
+Returns the charge object, with an updated captured property (set to `true`). Capturing a charge will always succeed, unless the charge is already refunded, expired, captured, or an invalid capture amount is specified, in which case this method will throw an error.
 
 The following is an example response:
 
@@ -1322,7 +1322,7 @@ The following are the `list-created` object's _optional_ timestamp child argumen
 
 #### `list-source`
 
-The following is the `list-source` object's _optional_ child argument. 
+The following is the `list-source` object's _optional_ child argument.
 
 | Argument | Definition |
 |----------|------------|
@@ -1335,7 +1335,7 @@ A dictionary with a `data` property that contains an array of up to `limit` char
 
 You can optionally request that the response include the total count of all charges that match your filters. To do so, specify `include[]=total_count` in your request.
 
-The following is an example response: 
+The following is an example response:
 
 ```json
 #<com.stripe.model.ChargeCollection id=#> JSON: { 
@@ -1442,8 +1442,8 @@ The following table shows an HTTP status code summary:
 | `200` - OK  | Everything worked as expected. |
 | `400` - Bad Request    | The request was unacceptable, often due to missing a required parameter. |
 | `401` - Unauthorized   | No valid API key provided. |
-| `402` - Request Failed | The parameters were valid but the request failed. | 
-| `404` - Not Found      | The requested resource does not exist. 
+| `402` - Request Failed | The parameters were valid but the request failed. |
+| `404` - Not Found      | The requested resource does not exist. |
 | `409` - Conflict       | The request conflicts with another request, perhaps due to using the same idempotent key. |
 | `429` - Too Many Requests | Too many requests hit the API too quickly. |
 | `500`, `502`, `503`, `504` - Server Errors | Something went wrong on Stripe’s end. (These are rare.) |
@@ -1459,11 +1459,11 @@ The following table shows the error types that you might come across:
 | `authentication_error`  | Failure to properly authenticate yourself in the request. |
 | `card_error`            | Card errors are the most common type of error you should expect to handle. They result when the user enters a card that cannot be charged for some reason. |
 | `invalid_request_error` | Invalid request errors arise when your request has invalid parameters. |
-| `rate_limit_error`      | Too many requests hit the API too quickly. 
+| `rate_limit_error`      | Too many requests hit the API too quickly.
 
 #### Card errors
 
-The following table shows the kind of card error that might occur: 
+The following table shows the kind of card error that might occur:
 
 | Card Error | Meaning |
 |------------|---------|
@@ -1474,17 +1474,17 @@ The following table shows the kind of card error that might occur:
 | `incorrect_number`     | The card number is incorrect. |
 | `expired_card`         | The card has expired. |
 | `incorrect_cvc`        | The card’s security code is incorrect. |
-| `incorrect_zip`        | The card’s zip code failed validation. |
+| `incorrect_zip`        | The card’s ZIP code failed validation. |
 | `card_declined`        | The card was declined. |
 | `missing`              | The charged customer doesn't have a card. |
 | `processing_error`     | An error occurred while processing the card. |
 
-**Note**: CVC validation and zip validation can be enabled/disabled in your setting. 
+**Note**: CVC validation and zip validation can be enabled/disabled in your settings.
 
-### Handling errors 
+### Handling errors
 
 Our API libraries raise exceptions for many reasons, such as failed charges, invalid parameters, authentication errors, and network
-unavailability. We recommend writing code that gracefully handles all possible API exceptions as shown in the following example. 
+unavailability. We recommend writing code that gracefully handles all possible API exceptions as shown in the following example.
 
 ```json
 try { 
@@ -1637,7 +1637,7 @@ The following details some common metadata use cases that you might come across:
 
 | Use case            | Description |
 |---------------------|-------------|
-| Link IDs            | Attach your system’s unique IDs to a Stripe object for easy lookups. Add your order number to a charge, your user ID to a customer or recipient, or a unique recipient, or a unique receipt number to a transfer. |
+| Link IDs            | Attach your system’s unique IDs to a Stripe object for easy lookups. Add your order number to a charge, your user ID to a customer or recipient, or a unique receipt number to a transfer. |
 | Refund paper trails | Store information about why a refund was created, and by whom. |
 | Customer details    | Annotate a customer by storing the customer’s phone number for your later use. |
 
@@ -1939,7 +1939,7 @@ Balance.retrieve();
 
 #### Returns retrieve
 
-Returns a balance object for the account authenticated as.
+Returns a balance object for the account you authenticated with.
 
 The following is an example response:
 

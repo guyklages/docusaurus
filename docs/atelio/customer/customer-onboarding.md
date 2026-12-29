@@ -53,13 +53,11 @@ The `addresses` array within the Customer object has the following structure.
 | `street2`      |          | string | Freeform name maximum 40 characters. |
 | `city`         | Yes      | string | City name, freeform between 2 and 40 characters. |
 | `state`        | Yes      | string | Two-character US state code. Non-US state code maximum 20 characters. |
-| `zip_code`     | Yes      | string | Five-digit or nine-digit U.S. zip code in the `#####-####` format. <br/> Non-U.S. zip code between 2 and 20 characters. |
+| `zip_code`     | Yes      | string | Five-digit or nine-digit U.S. ZIP code in the `#####-####` format. <br/> Non-U.S. postal code between 2 and 20 characters. |
 | `country`      | Yes      | string | ISO 3166-1 alpha-2 country code, maximum two characters. |
 | `is_primary`   | Yes      | boolean | Is this the primary address; either `true` or `false`. |
 
-An example of a request to create a customer is shown below.
-
-**Example request**
+##### Example request to create a customer
 
 CreateCustomer
 
@@ -190,7 +188,7 @@ To update a customer that has not yet passed KYC, use the [Update Customer](http
 | `email`       |          | string | User's email address. |
 | `addresses`   | At least one primary address | array | Array of object(s) detailing the physical or mailing addresses (see `address` Object table below). |
 
-The `addresses` array within `customer_id` has the following structure.
+The `addresses` array within the Customer object has the following structure:
 
 | Parameter      | Required | Type   | Description |
 | -------------- | -------- | ------ | ----------- |
@@ -199,7 +197,7 @@ The `addresses` array within `customer_id` has the following structure.
 | `street2`      |          | string | Freeform name maximum 40 characters. |
 | `city`         | Yes      | string | City name, freeform between 2 and 40 characters. |
 | `state`        | Yes      | string | Two-character US state code. Non-US state code maximum 20 characters. |
-| `zip_code`     | Yes      | string | Five-digit or nine-digit U.S. zip code in the `#####-####` format. <br/> Non-U.S. state code between 2 and 20 characters. |
+| `zip_code`     | Yes      | string | Five-digit or nine-digit U.S. ZIP code in the `#####-####` format. <br/> Non-U.S. state code between 2 and 20 characters. |
 | `country`      | Yes      | string | ISO 3166-1 alpha-2 country code, maximum two characters. |
 | `is_primary`   | Yes      | boolean | Is this the primary address; either `true` or `false`. |
 

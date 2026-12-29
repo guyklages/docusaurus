@@ -119,9 +119,7 @@ Initialize a field in a form to submit for card manipulation.
 
 ### bondCards.submit
 
-`bondCards.submit(cardId, identity, authorization, newPin, confirmPin, callback, callback)` ⇒ Promise
-
-Show appropriate card data.
+`bondCards.submit(cardId, identity, authorization, newPin, confirmPin, callback, callback)` ⇒ Promise Show appropriate card data.
 
 **Kind**: instance method of [`BondCards`](#bondcards)
 
@@ -186,19 +184,19 @@ For a complete specification and interactive examples, see [Linking external acc
 - [new BondExternalAccounts](#new-bondexternalaccounts)
 - [bondExternalAccounts.linkAccount](#bondexternalaccountslinkaccount)
 - [bondExternalAccounts.microDeposit](#bondexternalaccountsmicrodeposit)
-- [bondExternalAccounts.deleteAccount](#bondexternalaccountsdeleteexternalaccount)
+- [bondExternalAccounts.deleteExternalAccount](#bondexternalaccountsdeleteexternalaccount)
 
 ### new BondExternalAccounts
 
 `new BondExternalAccounts({ live: false })`
 
-Create a BondExternalAccounts instance.
+Create a `BondExternalAccounts` instance.
 
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| `live` | boolean | `false` | Sets the Bond environment, `true` to work with live, `false` for sandbox. |
+| Parameter | Type    | Default | Description |
+|-----------|---------|---------|-------------|
+| `live`    | boolean | `false` | Sets the Bond environment, `true` to work with live, `false` for sandbox. |
 
-### bondExternalAccounts.linkAccount 
+### bondExternalAccounts.linkAccount
 
 `bondExternalAccounts.linkAccount({ customerId | businessId, identity, authorization })` ⇒ Promise
 
@@ -206,37 +204,33 @@ Connect external account.
 
 **Kind**: instance method of `BondExternalAccounts`.
 
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| `[customerId]` | string |  | Customer to link an account for (supply only one of `customerId` or `businessId`) |
-| `[businessId]` | string |  | Business to link an account for (supply only one of `customerId` or `businessId`) |
-| `identity` | string |  | Temporary identity token allowing the call |
-| `authorization` | string |  | Temporary Authorization token |
+| Parameter       | Type   | Default | Description |
+|-----------------|--------|---------|-------------|
+| `[customerId]`  | string |         | Customer to link an account for (supply only one of `customerId` or `businessId`) |
+| `[businessId]`  | string |         | Business to link an account for (supply only one of `customerId` or `businessId`) |
+| `identity`      | string |         | Temporary identity token allowing the call |
+| `authorization` | string |         | Temporary Authorization token |
 
 ### bondExternalAccounts.microDeposit
 
-`bondExternalAccounts.microDeposit({ linkedAccountId, identity, authorization })` ⇒ Promise
-
-Micro deposit.
+`bondExternalAccounts.microDeposit({ linkedAccountId, identity, authorization })` ⇒ Promise Micro deposit.
 
 **Kind**: instance method of `BondExternalAccounts`
 
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| `linkedAccountId` | string |  | Linked account ID requiring a microdeposit |
-| `identity` | string |  | Temporary identity token allowing the call |
-| `authorization` | string |  | Temporary Authorization token |
+| Parameter         | Type   | Default | Description |
+|-------------------|--------|---------|-------------|
+| `linkedAccountId` | string |         | Linked account ID requiring a microdeposit |
+| `identity`        | string |         | Temporary identity token allowing the call |
+| `authorization`   | string |         | Temporary Authorization token |
 
 ### bondExternalAccounts.deleteExternalAccount
 
-`bondExternalAccounts.deleteExternalAccount({ linkedAccountId, identity, authorization })` ⇒ Promise
-
-Micro deposit.
+`bondExternalAccounts.deleteExternalAccount({ linkedAccountId, identity, authorization })` ⇒ Promise Micro deposit.
 
 **Kind**: instance method of `BondExternalAccounts`
 
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| `linkedAccountId` | string |  | Linked account to delete |
-| `identity` | string |  | Temporary identity token allowing the call |
-| `authorization` | string |  | Temporary Authorization token |
+| Parameter         | Type   | Default | Description |
+|-------------------|--------|---------|-------------|
+| `linkedAccountId` | string |         | Linked account to delete |
+| `identity`        | string |         | Temporary identity token allowing the call |
+| `authorization`   | string |         | Temporary Authorization token |

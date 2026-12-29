@@ -5,7 +5,7 @@ import TabItem from '@theme/TabItem';
 
 ## Overview
 
-Atelio's platform's API allows you to link a verified external bank account of a customer or business to an Atelio card account. Your customer or business can then transfer funds back and forth between their Atelio and external accounts. Once the link is established, the customer's external account is represented by an `account` object with an `account_id` identifier.
+The Atelio platform's API allows you to link a verified external bank account of a customer or business to an Atelio card account. Your customer or business can then transfer funds back and forth between their Atelio and external accounts. Once the link is established, the customer's external account is represented by an `account` object with an `account_id` identifier.
 
 To list and remove external accounts, see [Managing external accounts](https://docs.atelio.com/embedded/docs/link-an-external-account#manage-external-accounts).
 

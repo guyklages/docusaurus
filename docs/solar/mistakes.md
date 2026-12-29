@@ -71,7 +71,7 @@ Below is a graph of our utility bills before, during, and after solar panel inst
 
 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |------|------|------|------|------|
-| Sep: solar installed <br/> <br/> Dec: solar approved | Jan: insulated walls <br/> <br/> July-Aug: 4 weeks Powerwall offline | July: installed second Powerwall <br/> <br/> Nov: installed heat pump |  Aug: 2 weeks to reroof <br/> <br/> moved 6 panels from NW to SE side | Dec: adjusted thermostat from 68º to 67º <br/> <br/> |
+| Sep: solar ordered <br/> <br/> Dec: solar approved | Jan: insulated walls <br/> <br/> July-Aug: 4 weeks Powerwall offline | July: installed second Powerwall <br/> <br/> Nov: installed heat pump |  Aug: 2 weeks to reroof <br/> <br/> moved 6 panels from NW to SE side | Dec: adjusted thermostat from 68º to 67º <br/> <br/> |
 
 
 ## Before installer leaves
@@ -120,4 +120,4 @@ Utility companies are almost always correct, so don't wait another month to call
 
 | [Netzero](https://www.netzero.energy/) | Netzero Dashboard |
 |----------------------------------------|-------------------|
-| The Tesla app gives a good overview of your solar panel system, but people like me who geek out on the many underlying settings and automations that can be built, will enjoy downloading the [Netzero](https://www.netzero.energy/) app. <br/> <br/> Netzero uses the Tesla app data displayed over time with many more features than the Tesla app, such as: <br/> <br/> - Ability to view four (of five) aspects at a single time <br/> - Automating your Powerwall <br/> - Dynamic tariff integration <br/> - Monitor Powerwall health <br/> - AI connectors to Claude and ChatGPT | ![Netzero Dashboard](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Netzero-dashboard.jpg) |
+| The Tesla app gives a good overview of your solar panel system, but people like me who geek out on the many underlying settings and automations that can be built will enjoy downloading the [Netzero](https://www.netzero.energy/) app. <br/> <br/> Netzero uses the Tesla app data displayed over time with many more features than the Tesla app, such as: <br/> <br/> - Ability to view four (of five) aspects at a single time <br/> - Automating your Powerwall <br/> - Dynamic tariff integration <br/> - Monitor Powerwall health <br/> - AI connectors to Claude and ChatGPT | ![Netzero Dashboard](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Netzero-dashboard.jpg) |

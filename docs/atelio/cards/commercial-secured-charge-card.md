@@ -2,7 +2,7 @@
 
 ## Overview
 
-Atelio's secured commercial charge card program pairs a security deposit account (SDA) with charge cards issued to a business. 
+Atelio's secured commercial charge card program pairs a security deposit account (SDA) with charge cards issued to a business.
 
 The balance in the SDA is effectively the total credit limit across all of its linked charge cards, and repayments on the charge card can be made from either the SDA or another bank account. This guide covers the issuing of a commercial secured charge card.
 
@@ -50,7 +50,7 @@ To issue a commercial secured charge card you need to do the following steps:
 
 Brand calls the [Create a business](https://docs.atelio.com/embedded/reference/post_businesses) endpoint. Only a business name is required, but any information submitted as part of this request will be used to pre-populate the Persona verification widget. Any information initially submitted to this endpoint may be overwritten by verified data as a result of the KYB process.
 
-#### Example request to create a business:
+#### Example request to create a business
 
 ```curl title="cURL"
 curl --request POST \
@@ -73,7 +73,7 @@ curl --request POST \
 EOF
 ```
 
-#### Example response:
+#### Example response
 
 ```json title="JSON"
 {
@@ -153,7 +153,7 @@ Upon success, Atelio returns a `200` response with the business details.
 
 To create a commercial credit application, send a `POST` request to the `api/v0.1/commercial_credit/applications` endpoint.
 
-#### Example request:
+#### Example request
 
 ```curl title="cURL"
 {
@@ -164,7 +164,7 @@ To create a commercial credit application, send a `POST` request to the `api/v0.
 }
 ```
 
-#### Example response:
+#### Example response
 
 ```json title="JSON"
 {
@@ -293,7 +293,7 @@ To create a commercial credit application, send a `POST` request to the `api/v0.
 
 To submit your commercial credit application, send an empty body `POST` request to the `api/v0.1/commercial_credit/applications/{application_id}/submit` endpoint.
 
-#### Example response:
+#### Example response
 
 ```json title="JSON"
 {
@@ -313,7 +313,7 @@ Brand initiates KYB by copying and pasting the `persona_kyb_url` into their brow
 
 Brand can get the application status by sending an empty body `GET` request to the `/api/v0.1/commercial_credit/applications/{application_id}` endpoint.
 
-#### Example response to start KYB:
+#### Example response to start KYB
 
 ```json title="JSON"
 {
@@ -463,7 +463,7 @@ Idempotency is a Web API design principle that prevents you from running the sam
 
 Providing the idempotency key string in the header is optional.
 
-#### Example request:
+#### Example request
 
 ```json title="JSON"
 {
@@ -481,7 +481,7 @@ Once the business has been approved for KYB, a security deposit account may be i
 >
 > After a business receives KYB approval, the following steps are automatically taken.
 
-#### Example request of an SDA creation request:
+#### Example request of an SDA creation request
 
 ```curl title="cURL"
 curl --request POST
@@ -499,7 +499,7 @@ curl --request POST
 '
 ```
 
-#### Example response:
+#### Example response
 
 ```json title="JSON"
 {
@@ -546,7 +546,7 @@ Then link your account as instructed on the [Link an external account](https://d
 
 Once an SDA is successfully created, you may start to create charge cards which each use the SDA to determine their overall credit limit. Note that each individual card may have its own individual limit - the card can spend until its own balance hits its individual limit, or until the sum of all cards' balances hits the SDA balance. Secured charge cards are issued using our [CreateCard](https://docs.atelio.com/embedded/reference/post_cards) API, passing in the SDA's `account_id`. Creation of a card not only creates the card, but also creates an associated credit account.
 
-#### Example request to create a secured charge card:
+#### Example request to create a secured charge card
 
 ```curl title="cURL"
 curl --request POST
@@ -563,7 +563,7 @@ curl --request POST
 '
 ```
 
-#### Example response:
+#### Example response
 
 The response will contain an `account_id`, which will identify the credit account associated with the card. You'll want to note that ID as it'll be used later for repaying the card.
 
@@ -592,9 +592,9 @@ Note that if you'd like the card to be shipped to a different address than the o
 
 Since the credit limit on the cards is driven by the balance of the SDA, the business will need to fund their SDA before they can start using their cards. Our SDAs have numerous funds-in options using account and routing numbers, but for this guide we'll focus on funding via an ACH transfer initiated on-platform.
 
-The first step is to link an external account. We'll focus on a quick Sandbox use case, but for full options for how to link external accounts, please [see our guide](https://docs.atelio.com/embedded/docs/link-an-external-account). Please see below for an example request to link an external account without the Atelio SDK.
+The first step is to link an external account. We'll focus on a quick Sandbox use case, but for full options for how to link external accounts, see [Link an external account](https://docs.atelio.com/embedded/docs/link-an-external-account). See below for an example request to link an external account without the Atelio SDK.
 
-#### Example request to link an external account:
+#### Example request to link an external account
 
 ```curl title="cURL"
 curl --request POST
@@ -607,7 +607,7 @@ curl --request POST
   "business_id": "BUSINESS-ID",
   "type": "migrate_account",
   "link_type": "plaid",
-	"account_number": "1111222233331111",
+  "account_number": "1111222233331111",
   "routing_number": "021000021",
   "bank_account_type": "checking",
   "bank_name": "My Bank"
@@ -618,7 +618,7 @@ The response will include the newly-linked external account's `account_id`. You'
 
 Once an external account is linked, you can initiate an [ACH transfer from that external account](https://docs.atelio.com/embedded/docs/account-fund-transfers#ach-external-transfers) to the SDA using the create transfer endpoint. Please see below for an example request to create a transfer.
 
-#### Example request to transfer from external account:
+#### Example request to transfer from external account
 
 ```curl title="cURL"
 curl --request POST
@@ -654,7 +654,7 @@ If the business chooses to repay using their external account, you'll first want
 
 Please find an example request to [create that transfer](https://docs.atelio.com/embedded/reference/post-transfer) shown below. In this example, the total balance to be repaid across all cards is $14,101.50.
 
-#### Example request to create an ACH transfer to repay:
+#### Example request to create an ACH transfer to repay
 
 ```curl title="cURL"
 curl --request POST
@@ -680,7 +680,7 @@ To pay off each individual card, you'll initiate an [account-to-account](https:/
 
 Building on the prior example, where the total balance was $14,101.50, the following example assumes the individual card has a prior statement balance of $3,501.25 and the other cards have a total prior statement balance of $10,600.25. You'll repeat this request for each other card until the entire balance is paid off.
 
-#### Example request to create a transfer to pay off an individual card:
+#### Example request to create a transfer to pay off an individual card
 
 ```curl title="cURL"
 curl --request POST

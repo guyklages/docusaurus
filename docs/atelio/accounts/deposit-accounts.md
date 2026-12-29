@@ -34,7 +34,7 @@ On Atelio's platform, every one of your consumers that is issued a financial pro
 
 ### Consumer prerequisites
 
-**Find your program ID**: Start by retrieving your program ID from the Atelio Portal. A program ID is a UUID value that represents a relationship between you and a bank and is often associated one-to-one with a financial product. In this guide, our program ID will be affiliated with consumer debit accounts. You can find your program ID in the Atelio Portal under the `Developers` tab. For more information on what a program ID represents, please see [Card program ID](https://docs.atelio.com/embedded/docs/card-program-id).
+**Find your program ID**: Start by retrieving your program ID from the Atelio Portal. A program ID is a UUID value that represents a relationship between you and a bank and is often associated one-to-one with a financial product. In this guide, our program ID will be affiliated with consumer debit accounts. You can find your program ID in the Atelio Portal under the `Developers` tab. For more information on what a program ID represents, see [Card program ID](https://docs.atelio.com/embedded/docs/card-program-id).
 
 To create a consumer deposit account, do the following steps:
 
@@ -165,7 +165,7 @@ curl --request POST 'https://api.atelio.com/api/v0.1/accounts' \
 }'
 ```
 
-#### Example response 
+#### Example response
 
 Upon success, Atelio returns a `200` status in a JSON file with the details of the consumer deposit account including the following:
 
@@ -204,7 +204,7 @@ This guide will walk you through the onboarding process of an imaginary business
 
 ### Commercial prerequisites
 
-**You need a program ID**: Start by retrieving your program ID from the Atelio Portal. A program ID is a UUID value that represents a relationship between you and a bank and is often associated one-to-one with a financial product. In this guide, our program ID will be affiliated with commercial debit accounts. You can find your program ID in the Atelio Portal under the `Developers` tab. For more information on what a program ID represents, please see [Card program ID](https://docs.atelio.com/embedded/docs/card-program-id).
+**You need a program ID**: Start by retrieving your program ID from the Atelio Portal. A program ID is a UUID value that represents a relationship between you and a bank and is often associated one-to-one with a financial product. In this guide, our program ID will be affiliated with commercial debit accounts. You can find your program ID in the Atelio Portal under the `Developers` tab. For more information on what a program ID represents, see [Card program ID](https://docs.atelio.com/embedded/docs/card-program-id).
 
 Then you can do the following steps:
 
@@ -385,7 +385,7 @@ Upon success the KYB service returns a 200 status with an `initiated` JSON messa
 
 The results of the KYB are sent via a [webhook](https://docs.atelio.com/embedded/docs/webhook). You can also call [GetKYBStatus](https://docs.atelio.com/embedded/reference/get_business) to get the KYB status.
 
-#### Example request
+#### Example request to retrieve KYB status
 
 ```curl
 curl --request GET \
@@ -415,7 +415,7 @@ The following example includes a JSON response if you're using a webhook subscri
 }
 ```
 
-If the business fails the KYB check and they can't pass a manual check, you cannot issue them a deposit account. The response will include a reason code indicating the reason why KYB was rejected and the details. Refer to our [How KYB works](https://docs.atelio.com/embedded/docs/know-your-business) guide for more information about KYB.
+If the business fails the KYB check and they can't pass a manual check, you cannot issue them a deposit account. The response will include a reason code indicating why KYB was rejected and the details. Refer to our [How KYB works](https://docs.atelio.com/embedded/docs/know-your-business) guide for more information about KYB.
 
 ### Create a commercial deposit account
 

@@ -9,7 +9,7 @@ Some API calls require the extra security of using an HMAC signature.
 
 ## Setting the Authorization Header
 
-Notate your Brand ID, which you can find in the [Developers tab in the portal](https://identity.atelio.com/).
+Note your Brand ID, which you can find in the [Developers tab in the portal](https://identity.atelio.com/).
 
 Create an API key, as detailed in the [Quickstart](https://docs.atelio.com/embedded/docs/quickstart)
 
@@ -35,14 +35,14 @@ Create the HMAC signature. This signature must be created for every Identity API
 }
 ```
 
-3. Create a base64 Hash using the concatenated request URI and body.
-4. Create the hmacSHA by signing the base64 Hash, using your API Authorization secret retrieved from the portal and using the [HmacSha256](https://datatracker.ietf.org/doc/html/rfc4868) algorithm. The following are common libraries to sign the secret:
+1. Create a base64 Hash using the concatenated request URI and body.
+1. Create the hmacSHA by signing the base64 Hash, using your API Authorization secret retrieved from the portal and using the [HmacSha256](https://datatracker.ietf.org/doc/html/rfc4868) algorithm. The following are common libraries to sign the secret:
     1. `JavaScript` \- crypto-js
     2. `Java` \- [javax.crypto](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/javax/crypto/package-summary.html) base library
-5. Prefix the hmacSHA with additional details: `FIS {brandId}:{Identity}:v1:{timestamp}:{hmacSHA}`.
+1. Prefix the hmacSHA with additional details: `FIS {brandId}:{Identity}:v1:{timestamp}:{hmacSHA}`.
     1. `brandId` \- The brand ID as retrieved from the portal.
     2. `Identity` \- The API Key Identity as created in the portal.
     3. `Timestamp` \- The Unix timestamp.
-6. Add an HTTP header to the request, with the following:
+1. Add an HTTP header to the request, with the following:
     1. HTTP Header key `Authorization`
     2. HTTP Header value using the prefixed HmacSHA as created in the previous step; for example, `FIS 09544237-fa3b-4a93-bf2e-f8c46b550a4d:4f3ef0f0-ed19-4f88-9a04-22ce4e663e99:v1:1745601066920:9nSvwsFp7iv7JTnS9uYbW4XnG/9Aq5wpsuTaIcW46pA=`

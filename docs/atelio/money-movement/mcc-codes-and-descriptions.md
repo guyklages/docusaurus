@@ -12,7 +12,7 @@ You can take advantage of the MCC information to customize card accounts, for ex
 
 The MCC codes that the Atelio platform supports are shown below, with a description of each code.
 
-### `0001 - 1499`: Agricultural 
+### `0001 - 1499`: Agricultural
 
 | MCC | Description |
 | --- | ----------- |
@@ -83,7 +83,7 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 | `5045` | Computers, Peripherals, & Software |
 | `5046` | Misc Commercial Equipment |
 | `5047` | Dental, Medical, Ophthalmic, Lab, & Hospital Equipment |
-| `5051` | Metal Service & Offices |
+| `5051` | Metal Service Centers & Offices |
 | `5065` | Electrical Parts & Equipment |
 | `5072` | Hardware Equipment & Supply |
 | `5074` | Plumbing & Heating Equipment |
@@ -137,10 +137,10 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 
 | MCC | Description |
 | --- | ----------- |
-| `5611` | Men's & Boy's Clothing & Accessory Stores |
-| `5621` | Women's Shoes - Ready To Wear |
+| `5611` | Men's & Boys' Clothing & Accessory Stores |
+| `5621` | Women's ready-to-wear Stores |
 | `5631` | Women's Accessory & Specialty Stores |
-| `5641` | Children's & Infant's Clothing Stores |
+| `5641` | Children's & Infants' Clothing Stores |
 | `5651` | Family Clothing Stores |
 | `5655` | Sports Apparel Stores |
 | `5661` | Shoe Stores |
@@ -150,7 +150,7 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 | `5698` | Wig & Toupee Shops |
 | `5699` | Misc Clothing & Accessory Stores |
 
-### `5700 - 7299`: Misc Stores 
+### `5700 - 7299`: Misc Stores
 
 | MCC | Description |
 | --- | ----------- |

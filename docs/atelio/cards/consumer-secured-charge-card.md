@@ -26,7 +26,7 @@ To issue a consumer secured charge card, you need to do the following steps:
 
 | Step | Description |
 | ---- | --- |
-| 1\. [Create a customer](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#create-a-customer) | Use the Customer API [to retrieve an existing customer](https://docs.atelio.com/embedded/reference/get_customers_id) or [create a new one](https://docs.atelio.com/embedded/reference/post_customers) , then obtain their `customer_id` endpoint to get the `customer_id` using their `brand_person_id`. |
+| 1\. [Select a customer](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#create-a-customer) | Use the Customer API [to retrieve an existing customer](https://docs.atelio.com/embedded/reference/get_customers_id) or [create a new customer](https://docs.atelio.com/embedded/reference/post_customers), then obtain their `customer_id` endpoint to get the `customer_id` using their `brand_person_id`. |
 | 2\. [Create an application](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#create-an-application) | With the `customer_id`, use the [CreateCreditApplication](https://docs.atelio.com/embedded/reference/post-credit-applications) endpoint to create a new credit application and input details about the applicant, such as employment status and annual income. |
 | 3.&nbsp;[Submit&nbsp;the&nbsp;application](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#submit-the-application) | With the `application_id` obtained from the [CreateCreditApplication](https://docs.atelio.com/embedded/reference/post-credit-applications) response, call [SubmitCreditApplication](https://docs.atelio.com/embedded/reference/credit-applications-submit) to submit the credit application. |
 | 4\. [Start KYC process](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#start-kyc-process) | Atelio initiates the regulatory KYC checks on the customer. |
@@ -109,7 +109,7 @@ Upon success, Atelio returns a `201` status with the customer's details, includi
 
 ### Create a credit application
 
-In order to determine whether your user is eligible for a charge card, you need to create and submit a credit application on their behalf which contains personal details of the user. The following example of a call to [CreateCreditApplication](https://docs.atelio.com/embedded/reference/post-credit-applications) and with Eline's `customer_id` and other details, such as employment status and annual income.
+To determine whether your user is eligible for a charge card, you need to create and submit a credit application on their behalf which contains personal details of that user. The following is an example of a call to [CreateCreditApplication](https://docs.atelio.com/embedded/reference/post-credit-applications) and with Eline's `customer_id` and other details, such as employment status and annual income.
 
 #### Example request
 
@@ -406,8 +406,8 @@ You can fund your security deposit account via ACH transfer or direct deposit. A
 
 3. Move funds into the Funding Account by either:
 
-    - Using the [GetAccount](https://docs.atelio.com/embedded/reference/get-accounts-by-id) endpoint to retrieve the account and routing numbers and initiate a transfer from your commercial bank portal.
-    - Linking your commercial bank account via the [CreateAccount](https://docs.atelio.com/embedded/reference/post-accounts) endpoint, and initiate a transfer from the linked account to the Funding Account.
+    - Use the [GetAccount](https://docs.atelio.com/embedded/reference/get-accounts-by-id) endpoint to retrieve the account and routing numbers to initiate a transfer from your commercial bank portal.
+    - Link your commercial bank account via the [CreateAccount](https://docs.atelio.com/embedded/reference/post-accounts) endpoint, and initiate a transfer from the linked account to the Funding Account.
 
 
 ### Funding via an ACH Transfer

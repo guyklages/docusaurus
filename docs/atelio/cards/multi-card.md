@@ -76,18 +76,18 @@ To onboard a:
 
 ### Parent-Child
 
-The Parent-Child relationship between card account is a key concept in Multi-Card experiences:
+The Parent-Child relationship between card accounts is a key concept in Multi-Card experiences:
 
 | Account type | Description |
 | --- | --- |
 | Parent&nbsp;card&nbsp;account | - These accounts hold the overall spend limits and are responsible for repayments. <br/> - These accounts cannot perform POS or e-commerce transactions themselves. <br/> - These accounts serve as the financial backbone for Child cards. <br/> - These accounts may only be issued to Primaries. |
-| Child card account | - These accounts are issued to Primaries or Secondaries and can perform transactions. <br/> - Each child card may have its own card controls, such as an independent spend limit. <br/> - These cards draw on the spend limit of its associated Parent card account. <br/> - These accounts can't spend more than their Parent's limit, even if the Child card's limit is set higher than the Parent. <br/> - These accounts cannot receive repayments directly; all repayments are made to the Parent card account. <br/> - These accounts may be issued to Primaries or Secondaries. |
+| Child card account | - These accounts are issued to Primaries or Secondaries and can perform transactions. <br/> - Each child card may have its own card controls, such as an independent spend limit. <br/> - These cards draw on the spend limit of their associated Parent card account. <br/> - These accounts can't spend more than their Parent's limit, even if the Child card's limit is set higher than the Parent. <br/> - These accounts cannot receive repayments directly; all repayments are made to the Parent card account. <br/> - These accounts may be issued to Primaries or Secondaries. |
 
 In a typical expense management use case, a Parent card account is issued to the Primary business, and then Child card accounts are issued to employees who are onboarded as Secondary customers.
 
-To create a Parent card, pass `is_parent` as `true` and pass the Primary business or customer ID to the `customer_id` or `business_id` parameter in the [create card](https://docs.atelio.com/embedded/reference/post_cards) endpoint. 
+To create a Parent card, pass `is_parent` as `true` and pass the Primary business or customer ID to the `customer_id` or `business_id` parameter in the [create card](https://docs.atelio.com/embedded/reference/post_cards) endpoint.
 
-To create a Child card, pass `is_primary` as `false`, pass the Parent's card account id to the `parent_card_account_id` parameter, and pass the Secondary business or customer ID to the `customer_id` or `business_id` parameter in the [create card](https://docs.atelio.com/embedded/reference/post_cards) endpoint. 
+To create a Child card, pass `is_parent` as `false`, pass the Parent's card account ID to the `parent_card_account_id` parameter, and pass the Secondary business or customer ID to the `customer_id` or `business_id` parameter in the [create card](https://docs.atelio.com/embedded/reference/post_cards) endpoint.
 
 A card account will automatically be created upon creation of the card.
 

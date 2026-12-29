@@ -209,7 +209,7 @@ Use the operations shown below to manage webhook subscriptions:
 
 ### Retrieving all subscriptions
 
-To retrieve a list of all webhook subscriptions, use the `GET /webhooks`.
+To retrieve a list of all webhook subscriptions, use the `GET /webhooks` endpoint.
 
 The following is an example of a request to retrieve a list of all subscriptions.
 

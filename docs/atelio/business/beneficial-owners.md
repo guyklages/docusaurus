@@ -1,11 +1,10 @@
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem'; 
-
 # Beneficial owners (BO)
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
 > 📘 **Note**
 > A business must have one or more Beneficial Owners (BO).
-
 
 ## Manage beneficial owners
 
@@ -20,7 +19,7 @@ Use the following to manage Beneficial Owners:
 
 To add a Beneficial Owner (BO) to a business, use the [CreateBeneficialOwner](https://docs.atelio.com/embedded/reference/post_beneficial_owners) endpoint and provide parameters as shown in the following tables.
 
-| Parameter.    | Required | Type.  | Description |
+| Parameter     | Required | Type   | Description |
 | ------------- |----------| ------ | ----------- |
 | `dob`         | Yes      | string | Beneficial owner's date of birth in `YYYY-MM-DD` format. |
 | `first_name`  | Yes      | string | Beneficial owner's first name, between 1 and 20 characters. Must start with a letter and can only contain letters, spaces, and apostrophes. |
@@ -39,7 +38,7 @@ The `addresses` array contains the following parameters.
 | `street2`      |          | string  | Second line for the business' address; must be between 3 and 20 characters. |
 | `city`         | Yes      | string  | Business' city; maximum of 20 characters. |
 | `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States) <br/> For non-U.S.: maximum of 20 characters. |
-| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code. <br/> For non-US: must be between 2 and 20 characters. |
+| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit ZIP code. <br/> For non-US: must be between 2 and 20 characters. |
 | `country`      | Yes      | string  | Business' country code in [ISO 3166-1 alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format. |
 | `is_primary`   | Yes      | boolean | Is this the business' primary address; either `true` or `false`. |
 
@@ -334,7 +333,7 @@ To create a beneficial owner's address, use the [CreateBeneficialOwnerAddress](h
 | `street2`      |          | string  | Second line for the business' address; must be between 3 and 20 characters. |
 | `city`         | Yes      | string  | Business' city; maximum of 20 characters. |
 | `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States) <br/> For non-U.S.: maximum of 20 characters. |
-| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code. <br/> For non-US: must be between 2 and 20 characters. |
+| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit ZIP code. <br/> For non-US: must be between 2 and 20 characters. |
 | `country`      | Yes      | string  | Business' country code in [ISO 3166-1 alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format. |
 | `is_primary`   | Yes      | boolean | Is this the business' primary address; either `true` or `false`. |
 
@@ -383,7 +382,7 @@ curl --request GET \
 
 #### Example response
 
-The following JSON is an example of a response to a successful request to retrieve all business addresses associated with a beneficial owner.
+The following JSON is an example of a response to a successful request to retrieve all beneficial owner addresses.
 
 ```json
 {
@@ -425,7 +424,7 @@ The following JSON is an example of a response to a successful request to retrie
 
 ### Get a beneficial owner's address
 
-To retrieve a single business address associated with a beneficial owner, use the [GetBeneficialOwnerAddresses](https://docs.atelio.com/embedded/reference/get_beneficial_owner_address) endpoint, as in the following example.
+To retrieve a single beneficial owner's address, use the [GetBeneficialOwnerAddresses](https://docs.atelio.com/embedded/reference/get_beneficial_owner_address) endpoint, as in the following example.
 
 #### Example request
 
@@ -450,7 +449,7 @@ To update a beneficial owner's address, use the [UpdateBeneficialOwnerAddress](h
 | `street2`      |          | string  | Second line for the business' address; must be between 3 and 20 characters. |
 | `city`         | Yes      | string  | Business' city; maximum of 20 characters. |
 | `state`        | Yes      | string  | For U.S. states: must use the [2-letter state code](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States) <br/> For non-U.S.: maximum of 20 characters. |
-| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit zip code. <br/> For non-US: must be between 2 and 20 characters. |
+| `zip_code`     | Yes      | string  | For U.S.: must be a 5-digit or hyphenated 9-digit ZIP code. <br/> For non-US: must be between 2 and 20 characters. |
 | `country`      | Yes      | string  | Business' country code in [ISO 3166-1 alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format. |
 | `is_primary`   | Yes      | boolean | Is this the business' primary address; either `true` or `false`. |
 
@@ -482,7 +481,7 @@ The following JSON is an example of a response to a successful request to update
 }
 ```
 
-### Delete a beneficial owner's address 
+### Delete a beneficial owner's address
 
 To delete a Beneficial Owner's address, use the [DeleteBeneficialOwnerAddress](https://docs.atelio.com/embedded/reference/delete_beneficial_owner_address) endpoint, as shown in the following example.
 
@@ -522,7 +521,7 @@ Before a business is fully verified, you also need to authenticate and verify al
 
 Atelio supports KYC verification for both U.S. and foreign beneficial owners, with different validation requirements based on the beneficial owner's address.
 
-### Start a KYC process 
+### Start a KYC process
 
 > 📘 **Note**
 >
@@ -539,7 +538,7 @@ To initiate KYC on a beneficial owner, use the [StartBeneficialOwnerKYC](ref:htt
 | `phone`      | Required for U.S. BO. <br/> Optional for foreign BO. | string | Beneficial owner's phone number, in the `#########` or `###-###-####` format. |
 | `phone_country_code` |  | string | Beneficial owner's phone number's country code, as specified by the [ISO dialing number](https://www.bws.net/toolbox/country-codes). |
 | `email`      | Required for U.S. BO. <br/> Optional for foreign BO. | string | Beneficial owner's email address. |
-| `ip`         | Conditionally required based on the program ID. <br/> Required for U.S. BO. <br/> Optional for foreign BO. | string | Valid IPV4 dot-separated address, for example `192.168.1.139` |
+| `ip`         | Conditionally required based on the program ID. <br/> Required for U.S. BO. <br/> Optional for foreign BO. | string | Valid IPv4 dot-separated address, for example `192.168.1.139` |
 
 The combination of `beneficial_owner_id` and `program_id` in the request indicates that Atelio will do a verification check on a particular beneficial owner on behalf of a particular bank partnered with the brand.
 
@@ -565,7 +564,7 @@ curl --request POST \
 }
 ```
 
-The results of the KYC will be sent via [webhook events](https://docs.atelio.com/embedded/docs/kyc#kyc-webhook-events). 
+The results of the KYC will be sent via [webhook events](https://docs.atelio.com/embedded/docs/kyc#kyc-webhook-events).
 
 For information on subscribing to Atelio webhook events, see [Event subscriptions](https://docs.atelio.com/embedded/docs/event-subscriptions) and [Accepting webhook requests](https://docs.atelio.com/embedded/docs/signatures).
 
@@ -801,7 +800,7 @@ After the beneficial owner has submitted _all_ of the required documents request
 }
 ```
 
-After the necessary checks on the submitted documents have been completed, a `kyc.verification.success` or `kyc.verification.failed` webhook event is sent.
+After the necessary checks on the submitted documents have been completed, a `kyc.verification.success` or `kyc.verification.failure` webhook event is sent.
 
 | File types | Document types |
 | ---------- | -------------- |

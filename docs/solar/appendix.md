@@ -6,7 +6,7 @@ If you buy Tesla panels, use our code [ts.la/guy75624](https://ts.la/guy75624) t
 
 ## Find an electrician
 
-Enter your zip code in [Tesla's list of certified electricians](https://www.tesla.com/support/find-electrician) to find one near you.
+Enter your ZIP code in [Tesla's list of certified electricians](https://www.tesla.com/support/find-electrician) to find one near you.
 
 ## Time to install
 
@@ -139,7 +139,7 @@ And utility companies want to charge a tax on top of that _free_ electricity (mo
 | Lowers/removes electric bills    | Bills will be $0/mo if you buy 2 Powerwall batteries to store excess energy. |
 | Improves home value <sup>1</sup> | A [2024 SolarReviews study](https://www.solarmelon.com/articles/will-solar-panels-impact-property-value/) found that homes with solar panels sold for 4% more than homes without solar panels. |
 | Sells home faster <sup>1</sup>   | Homes with solar panels sell 20% faster. |
-| Blackout protection              | 1 battery lasts 1 rainy day (lasts all sunny days); [2 batteries last 3-4 rainy days](./what-we-learned.md#soc-of-1-vs-2-powerwalls). |
+| Blackout protection              | 1 battery lasts 1 rainy non-winter day (lasts all sunny non-winter days); [2 batteries last 3-4 rainy non-winter days](./what-we-learned.md#soc-of-1-vs-2-powerwalls). |
 | Charge EV during the day         | Solar reduces or eliminates your electric bill, so afternoon charging is free. |
 
 <sup>1</sup> The impact varies by location, system condition, and other factors.

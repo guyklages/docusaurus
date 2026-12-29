@@ -21,7 +21,7 @@ Our focus here is on leveraging the Pay by Bank product to enable users to make 
 | **Faster ACH**      | Same-day ACH processing. Atelio can also provide faster next-day ACH settlement with risk reserve and controls for trusted use cases. |
 | **Anti-fraud tools**  | Anti-fraud tools include entity and transactions screening and monitoring. |
 | **Account switching** | Customers can choose at any time to switch which bank account to pay from. |
-| **API support**       | Customers can use their Refunds API for processing cancelled payments and related refunds as well as the Transactions API for payment status updates. |
+| **API support**       | Customers can use our Refunds API for processing cancelled payments and related refunds as well as the Transactions API for payment status updates. |
 | **Event monitoring**  | Customers can use Event Monitoring to enable a wide array of analytics. |
 | **UX&nbsp;design&nbsp;templates** | Customers can tailor payment communications and QR code driven experiences with our design templates. |
 | **Robust help**       | Customers receive Tier-2 user support as well as access to self-serve documentation and sandbox widgets. |
@@ -43,7 +43,7 @@ Pay by Bank transactions are safer, more secure, and more private than physicall
 
 | User | Description |
 | --- | --- |
-| Consumer | Paying large dollar transactions, such as: <br/> • rent <br/> • utility bills <br/> • phone bills <br/> • internet and wi-fi bills <br/> • real-estate payments, such as closing costs and down payments <br/> • any other large purchase |
+| Consumer | Paying large-dollar transactions, such as: <br/> • rent <br/> • utility bills <br/> • phone bills <br/> • internet and Wi-Fi bills <br/> • real-estate payments, such as closing costs and down payments <br/> • any other large purchase |
 | Merchant | Billers, Brands, Payment facilitators, and Property Management companies promote Pay by Bank to: <br/> • save on interchange costs associated with card payments <br/> • increase payment stickiness <br/> • reduce payment disruptions due to card expiration <br/> • get an opportunity to study the customer’s cash flow patterns <br/> • avoid the risk and security complications of storing the payer’s payment credentials |
 
 ## Payment flow
@@ -171,7 +171,7 @@ If you've used Pay by Bank before and saved your account earlier, then you have 
 
 The _Settings widget_ is also called _Pay by Bank Wallet_ since it contains your linked and saved bank accounts.
 
-You can link an account in your Pay by Bank wallet or setting page at any time, even before your first Pay by Bank payment.
+You can link an account in your Pay by Bank wallet or settings page at any time, even before your first Pay by Bank payment.
 
 <table class="fixedFourColumn">
   <thead>

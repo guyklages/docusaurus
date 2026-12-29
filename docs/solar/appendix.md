@@ -207,7 +207,7 @@ The following table summarizes [Bob Vila's article](https://www.bobvila.com/arti
 
 [Download the 2-page PDF](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/East_Bay_Green@Home_Tour_FAQs.pdf)
 
-### Solar panels
+<h3 id="solar-panels">Solar panels</h3>
 
 | <div style={{ width: '500px' }}> </div> |                        |
 |-----------------------------------------|------------------------|
@@ -251,7 +251,7 @@ The following table summarizes [Bob Vila's article](https://www.bobvila.com/arti
 - If you don't have a battery, you immediately lose all power to your house--for safety.
 - If you do have a battery, your power is continuous, and you won't know there's an outage.
 
-### HVAC system
+<h3 id="hvac-system">HVAC system</h3>
 
 #### How does an HVAC System work? How does it do both heating and cooling?
 
@@ -264,7 +264,7 @@ The following table summarizes [Bob Vila's article](https://www.bobvila.com/arti
 
 - No. The heat pump is outside (usually backyard), and the air handler is in the attic.
 
-### Battery
+<h3 id="battery">Battery</h3>
 
 #### Can you survive without a battery in an outage?
 
@@ -298,7 +298,7 @@ The following table summarizes [Bob Vila's article](https://www.bobvila.com/arti
 
 - No, EVs produce 50-70% fewer lifetime greenhouse gas emissions than ICE vehicles.
 
-### General
+<h3 id="general">General</h3>
 
 #### How do I know my home's total amperage?
 
@@ -309,7 +309,7 @@ The following table summarizes [Bob Vila's article](https://www.bobvila.com/arti
 
 - Nothing should happen, but a surge protector on expensive computers and appliances is suggested.
 
-### Electrify order
+<h3 id="electrify-order">Electrify order</h3>
 
 #### It's expensive to convert everything to electric, what's the cheapest order it can be done?
 

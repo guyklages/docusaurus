@@ -11,13 +11,13 @@
 | Diagrams          | Figma, Mermaid, Visio                                        |
 | IDE               | VS Code, Xcode                                               |
 | Version Control   | Git, GitHub, GitLab (pipelines and feature flags)            |
-| Operating Systems | MacOS, Windows, Bash, Unix                                   |
+| Operating Systems | macOS, Windows, Bash, Unix                                   |
 
 ## Also proficient in
 
 | Type            | Tool                                                                                           |
 |-----------------|------------------------------------------------------------------------------------------------|
-| Authoring       | AsciiDoc, Docs-as-code, GovCloud, LaTeX, Lingo, MacTex, Mintlify, MkDocs, Redocly, RST, Sphinx, Texts, XMetaL |
+| Authoring       | AsciiDoc, Docs-as-code, GovCloud, LaTeX, Lingo, MacTeX, Mintlify, MkDocs, Redocly, RST, Sphinx, Texts, XMetaL |
 | CI/CD           | CircleCI, Jekyll, Jenkins, Kubernetes, Screwdriver                                             |
 | Languages       | C, C++, Java, MVC, NPM, OOP, VB                                                                |
 | Diagrams        | ArchiMate, Autodesk, LucidChart, OmniGraffle, PaintShop Pro, Sketch, UML                       |

@@ -71,7 +71,7 @@ Apple's developer guides for the robots assembling iPads (left side) needed clar
 
 | Before  | After  |
 |---------|--------|
-| PROBLEM: <br/> English and Chinese were intermixed and hard-to-read. | MY SOLUTION: <br/> I moved the two languages into separate columns for easy scanning. |
+| PROBLEM: <br/> English and Chinese were intermixed and hard to read. | MY SOLUTION: <br/> I moved the two languages into separate columns for easy scanning. |
 | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/BEFORE-and-AFTER/Apple_sys-admin-Chinese-tool-set_BEFORE.png) | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/BEFORE-and-AFTER/Apple_sys-admin-Chinese-tool-set_AFTER.png) |
 
 

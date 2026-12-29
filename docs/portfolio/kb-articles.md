@@ -145,7 +145,7 @@ To create a Log Fileshare, go to `http://localhost/log_fileshares/new` and input
 
 | Field              | Description |
 |--------------------|-------------|
-| Host name          | This is host and folder name for your Log Fileshare. <br/> For example, `\\10.33.99.231\uem\logs` <br/> Make sure your path ends with a `logs` folder. |
+| Host name          | This is the host and folder name for your Log Fileshare. <br/> For example, `\\10.33.99.231\uem\logs` <br/> Make sure your path ends with a `logs` folder. |
 | Username           | Username of the Log Fileshare |
 | Password           | Password of the Log Fileshare |
 | Domain             | Domain of the Log Fileshare   |
@@ -176,7 +176,7 @@ After the Agent gets these details, the Agent will run the log collector periodi
 
 ### Manager log collection
 
-The Manager has a ruby job running called `collect_logs` which will periodically call the `support.bat` file with the required parameters.
+The Manager has a Ruby job running called `collect_logs` which will periodically call the `support.bat` file with the required parameters.
 
 To configure the time for the manager to collect logs, change the duration in the `clock.yml` file. The Manager logs are collected every 12 hours.
 
@@ -186,7 +186,7 @@ You can deactivate log collection by unchecking the **Is active** checkbox in th
 
 ### Running batch scripts
 
-To run batch scripts on Agents and Managers in Windows, no setup is required. The `.bat` script is shipped with the Agent and Manager images. In order to collect Agent logs, make sure https is enabled; otherwise, this feature will be turned off in the Agent.
+To run batch scripts on Agents and Managers in Windows, no setup is required. The `.bat` script is shipped with the Agent and Manager images. In order to collect Agent logs, make sure HTTPS is enabled; otherwise, this feature will be turned off in the Agent.
 
 **Note**: The `.bat` script needs administration privileges to run.
 

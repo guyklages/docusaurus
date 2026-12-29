@@ -8,7 +8,7 @@
 | Databases         | Airtable, MySQL, NoSQL, PostgreSQL, SQL, SQL Server, T-SQL   |
 | IDE               | PyCharm, VS Code, IntelliJ, Xcode, Eclipse                   |
 | Version Control   | Git, GitHub, GitLab (pipelines and feature flags)            |
-| Operating Systems | MacOS, Windows, Bash, Unix                                   |
+| Operating Systems | macOS, Windows, Bash, Unix                                   |
 
 ## Also proficient in
 

@@ -12,17 +12,17 @@ This documentation provides knowledge in developing Stripe mobile payment inside
 
 Stripe has created a Java library for Android, allowing you to submit payments from an Android app. Our library eliminates the need to send card data directly to your server. Instead, it sends the card data directly to our servers, where we can convert them to tokens.
 
-Your app will receive the token back, and will then be able to send the token to an endpoint on your server, where it can process a payment, establish recurring billing, or merely saved for later use.
+Your app will receive the token back, and will then be able to send the token to an endpoint on your server, where it can process a payment, establish recurring billing, or merely save it for later use.
 
 Stripe supports Android back to version 4 (Ice Cream Sandwich), and the library has no external dependencies.
 
 ## Installation
 
-Installing the Stripe Android library differs on whether you use [Android Studio or Eclipse](https://developer.android.com/studio/intro).
+Installing the Stripe Android library depends on whether you use [Android Studio or Eclipse](https://developer.android.com/studio/intro).
 
 For Android Studio, add the following code to your app's `build.gradle` file, inside the dependencies section:
 
-```
+```bash
 compile 'com.stripe:stripe-android:+'
 ```
 

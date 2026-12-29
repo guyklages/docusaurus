@@ -71,7 +71,7 @@ Websites that I read:
 
 | Community                                          | Years      | Description                                                 |
 |----------------------------------------------------|------------|-------------------------------------------------------------|
-| [DEV Community](https://dev.to)                    | 2025 - now | Dev publish articles and discus DevRel practices            |
+| [DEV Community](https://dev.to)                    | 2025 - now | Devs publish articles and discuss DevRel practices            |
 | [DevRel Academy](https://devrelacademy.com/)       | 2025 - now | Learning hub with resources, podcasts, community lists      |
 | [DevRel Collective](https://devrelcollective.fun/) | 2025 - now | Slack group for DevRel people to connect and share advice   |
 | [DevRel Foundation](https://dev-rel.org/)          | 2025 - now | Open-source standards, resources, and DevRel working groups |

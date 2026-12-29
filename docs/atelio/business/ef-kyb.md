@@ -7,7 +7,7 @@ import TabItem from '@theme/TabItem';
 
 KYB focuses on businesses. This process includes validating the identity of a business and its beneficial owners after the necessary information has been submitted. Verifying business documentation and information ensures adherence to federal regulations and establishes a trustworthy business environment.
 
-After your business has provided the information necessary to create a business resource and you have added any beneficial owners, you need to authenticate and verify that information. Using the `Business` object, you can perform a number of checks and screenings to ensure compliance. This process is controlled by the Atelio platforms's KYB service.
+After your business has provided the information necessary to create a business resource and you have added any beneficial owners, you need to authenticate and verify that information. Using the `Business` object, you can perform a number of checks and screenings to ensure compliance. This process is controlled by the Atelio platform's KYB service.
 
 ### Sandbox scenarios
 
@@ -15,7 +15,7 @@ In general, running a KYB in the sandbox results in a manual approval needed. Ho
 
 | Trigger EIN | Result |
 | --- | --- |
-| `11-1111111` | Auto-pass after filling out the Persona inquiry. <br/> - \*Note:\*\* Auto-pass will occur about five minutes after completing the Persona inquiry. |
+| `11-1111111` | Auto-pass after filling out the Persona inquiry. <br/> **Note:** Auto-pass will occur about five minutes after completing the Persona inquiry. |
 | `22-2222222` | Auto-reject after filling out the Persona inquiry |
 | Any other EIN | KYB will be sent for manual approval |
 

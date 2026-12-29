@@ -38,7 +38,7 @@ To use [Carthage](https://github.com/Carthage/Carthage), simply add github "stri
 
 We publish our SDK as a static framework that you can copy directly into your app without any additional tools. To manually install the library, do the following:
 
-1. Head to our releases page and downloads the framework that is right for you.
+1. Head to our Releases page and download the framework that is right for you.
 2. Unzip the file you downloaded.
 3. In Xcode, with your project open, click **File > Add files**.
 4. Select Stripe.framework in the directory you just unzipped.
@@ -103,7 +103,7 @@ Since Apple Pay supports only certain credit cards on the latest iOS devices, we
 
 ### Using Apple Pay
 
-With Apple Pay, you are able to access payment information stored on your customer' iOS devices.
+With Apple Pay, you are able to access payment information stored on your customers' iOS devices.
 
 ### Important note before starting
 
@@ -135,7 +135,7 @@ if (Stripe.canSubmitPaymentRequest(request)) {
 }
 ```
 
-#### Example in Objective-C create and display the payment request
+#### Example in Objective-C to create and display the payment request
 
 ```objectivec
 // ViewController.m
@@ -211,11 +211,11 @@ This is how the PKPaymentAuthorizationViewController knows when and how to updat
 }
 ```
 
-To implement optional PKPaymentAuthorizationViewControllerDelegate methods for customer events (such as, to recalculate shipping costs based on user selection, see the [PKPaymentAuthorizationViewController documentation](https://developer.apple.com/documentation/passkit/pkpaymentauthorizationviewcontroller).
+To implement optional PKPaymentAuthorizationViewControllerDelegate methods for customer events (such as, to recalculate shipping costs based on user selection), see the [PKPaymentAuthorizationViewController documentation](https://developer.apple.com/documentation/passkit/pkpaymentauthorizationviewcontroller).
 
 **Important**: Before doing the next step, make sure the controller has returned with a PKPayment.
 
-### Using STPPPaymentCardTextField
+### Using STPPaymentCardTextField
 
 To use our pre-built form component, you need to create a view controller called `PaymentViewController` and add an `STPPaymentCardTextField` property to it.
 
@@ -256,7 +256,7 @@ override func viewDidLoad() {
 }
 ```
 
-#### Example in Objective-C add it to your view
+#### Example in Objective-C to add it to your view
 
 ```objectivec
 // PaymentViewController.m
@@ -293,11 +293,11 @@ func paymentCardTextFieldDidChange(textField: STPPaymentCardTextField) {
 
 ### Building your own form
 
-To build your own form, make sure you will at least be able to collect your customer's card numbers and expiration dates. We recommend you to also collect the CVC to prevent fraudulent. The user's name and billing address are optional and would benefit you in terms of fraud protection.
+To build your own form, make sure you will at least be able to collect your customer's card numbers and expiration dates. We recommend you to also collect the CVC to prevent fraud. The user's name and billing address are optional and would benefit you in terms of fraud protection.
 
 ## Creating tokens
 
-Our libraries shoulder the burden of PCI compliance by helping you avoid the need to send card data directly to your server. Instead, our libraries send credit card directly to our servers where we can then convert them to tokens. You can charge these tokens later in your server-side code.
+Our libraries shoulder the burden of PCI compliance by helping you avoid the need to send card data directly to your server. Instead, our libraries send credit card data directly to our servers where we can then convert them to tokens. You can charge these tokens later in your server-side code.
 
 ### Using PKPayment (Apple Pay)
 
@@ -349,7 +349,7 @@ func handlePaymentAuthorizationWithPayment(payment: PKPayment, completion: PKPay
 
 ### Using `STPCardParams`
 
-If you choose to use `STPPaymentCardTextField` or your own form, you can assemble the data into an `STPCardParams` object. After you have collected the card number, expiration dates, and CVC, package them up in an `STPCardParams` object and invoke the `createTokenWithCard` method on the `STPAIClient` class, instructing the library to send off the credit card data to Stripe and return a token.
+If you choose to use `STPPaymentCardTextField` or your own form, you can assemble the data into an `STPCardParams` object. After you have collected the card number, expiration dates, and CVC, package them up in an `STPCardParams` object and invoke the `createTokenWithCard` method on the `STPAPIClient` class, instructing the library to send off the credit card data to Stripe and return a token.
 
 To do so, add the below code to your program.
 
@@ -390,7 +390,7 @@ To do so, add the below code to your program.
 ```
 
 :::important
-In the example above, the `createTokenWithCard` is called when a save button is tapped. It is important that the `createToken` is not called before user has finished entering their card details.
+In the example above, the `createTokenWithCard` is called when a save button is tapped. It is important that the `createToken` is not called before the user has finished entering their card details.
 :::
 
 It is up to you to handle error messages and show activity indicators while creating the token.

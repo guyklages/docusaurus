@@ -14,14 +14,14 @@ I wrote the following SDKs for fintech developers:
 ## Android SDK for payments
 
 :::note
-This guide describes the Stripe-based integration we built at ROAM Data in 2016。
+This guide describes the Stripe-based integration we built at ROAM Data in 2016.
 :::
 
 This documentation provides knowledge in developing Stripe mobile payment inside any Android app.
 
 Stripe has created a Java library for Android, allowing you to easily submit payments from an Android app. Our library eliminates the need to send card data directly to your server. Instead, it sends the card data directly to our servers, where we can convert them to tokens.
 
-Your app will receive the token back, and will then be able to send the token to an endpoint on your server, where it can be used to process a payment, establish recurring billing, or merely saved for later use.
+Your app will receive the token back, and will then be able to send the token to an endpoint on your server, where it can be used to process a payment, establish recurring billing, or merely save it for later use.
 
 Stripe supports Android back to version 4 (Ice Cream Sandwich), and the library has no external dependencies.
 
@@ -289,7 +289,7 @@ To test your Android Pay flow, use your live Stripe API key, not your test key, 
 
 In test mode, fullWallet.getPaymentMethodToken().getToken() will return the string "TEST_GATEWAY_TOKEN" in place of a JSON string representing a token.
 
-If you want to test your application on a physical device, make sure the device supports NFC. You will also need to add a support credit card to your Android Pay account.
+If you want to test your application on a physical device, make sure the device supports NFC. You will also need to add a supported credit card to your Android Pay account.
 
 When you are ready, you can get production access to Android Pay by submitting your APK to Google for review.
 
@@ -413,7 +413,7 @@ To use [Carthage](https://github.com/Carthage/Carthage), simply add `github "str
 
 We publish our SDK as a static framework that you can copy directly into your app without any additional tools. To manually install the library, do the following:
 
-1. Head to our releases page and downloads the framework that is right for you.
+1. Head to our Releases page and download the framework that is right for you.
 2. Unzip the file you downloaded.
 3. In Xcode, with your project open, click **File > Add files**.
 4. Select Stripe.framework in the directory you just unzipped.
@@ -588,7 +588,7 @@ This is how the PKPaymentAuthorizationViewController knows when and how to updat
 }
 ```
 
-To implement optional `PKPaymentAuthorizationViewControllerDelegate` methods for customer events (such as, to recalculate shipping costs based on user selection, see the [PKPaymentAuthorizationViewController documentation](https://developer.apple.com/documentation/passkit/pkpaymentauthorizationviewcontroller).
+To implement optional `PKPaymentAuthorizationViewControllerDelegate` methods for customer events (such as, to recalculate shipping costs based on user selection), see the [PKPaymentAuthorizationViewController documentation](https://developer.apple.com/documentation/passkit/pkpaymentauthorizationviewcontroller).
 
 :::important
 Before doing the next step, make sure the controller has returned with a `PKPayment`.
@@ -635,7 +635,7 @@ override func viewDidLoad() {
 }
 ```
 
-##### Example in Objective-C** to instantiate and add to your view
+##### Example in Objective-C to instantiate and add to your view
 
 ```objectivec
 // PaymentViewController.m
@@ -672,11 +672,11 @@ func paymentCardTextFieldDidChange(textField: STPPaymentCardTextField) {
 
 #### Building your own form
 
-To build your own form, make sure you will at least be able to collect your customer's card numbers and expiration dates. We recommend you to also collect the CVC to prevent fraudulent. The user's name and billing address are optional and would benefit you in terms of fraud protection.
+To build your own form, make sure you will at least be able to collect your customer's card numbers and expiration dates. We recommend you to also collect the CVC to prevent fraud. The user's name and billing address are optional and would benefit you in terms of fraud protection.
 
 ### Creating tokens
 
-Our libraries shoulder the burden of PCI compliance by helping you avoid the need to send card data directly to your server. Instead, our libraries send credit card directly to our servers where we can then convert them to tokens. You can charge these tokens later in your server-side code.
+Our libraries shoulder the burden of PCI compliance by helping you avoid the need to send card data directly to your server. Instead, our libraries send credit card data directly to our servers where we can then convert them to tokens. You can charge these tokens later in your server-side code.
 
 #### Using PKPayment (Apple Pay)
 
@@ -728,7 +728,7 @@ func handlePaymentAuthorizationWithPayment(payment: PKPayment, completion: PKPay
 
 #### Using STPCardParams
 
-If you choose to use `STPPaymentCardTextField` or your own form, you can assemble the data into an `STPCardParams` object. After you have collected the card number, expiration dates, and CVC, package them up in an `STPCardParams` object and invoke the `createTokenWithCard` method on the `STPAIClient` class, instructing the library to send off the credit card data to Stripe and return a token.
+If you choose to use `STPPaymentCardTextField` or your own form, you can assemble the data into an `STPCardParams` object. After you have collected the card number, expiration dates, and CVC, package them up in an `STPCardParams` object and invoke the `createTokenWithCard` method on the `STPAPIClient` class, instructing the library to send off the credit card data to Stripe and return a token.
 
 To do so, add the below code to your program.
 
@@ -769,7 +769,7 @@ To do so, add the below code to your program.
 ```
 
 :::note
-In the example above, the `createTokenWithCard` is called when a save button is tapped. It is important that the `createToken` is not called before user has finished entering their card details.
+In the example above, the `createTokenWithCard` is called when a save button is tapped. It is important that the `createToken` is not called before the user has finished entering their card details.
 :::
 
 It is up to you to handle error messages and show activity indicators while creating the token.

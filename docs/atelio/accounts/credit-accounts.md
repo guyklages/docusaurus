@@ -15,7 +15,7 @@ After creating the application, you need to submit it. Submitting a credit appli
 
 Once the customer has passed the KYC checks, a secured charge card can be issued but the limit on the card is $0 until funds are deposited in the security account. Creation of a card not only creates the card, but also creates an associated credit account.
 
-If the KYC process fails, you can retrieve the failure reason using the the reason for the failure can be retrieved using the using the [GetAdverseActions](https://docs.atelio.com/embedded/reference/get-adverse-actions) endpoint.
+If the KYC process fails, you can retrieve the failure reason with the [GetAdverseActions](https://docs.atelio.com/embedded/reference/get-adverse-actions) endpoint.
 
 ## Supported operations
 

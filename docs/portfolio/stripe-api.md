@@ -15,7 +15,7 @@ To make the API as explorable as possible, accounts have test mode and live mode
 
 ## Customers API
 
-Customer objects allow you to perform recurring charges and track multiple charges from the same customer. The API allows you to create, delete, and update your customers. You can retrieve individual customers as well as list of all your customers.
+Customer objects allow you to perform recurring charges and track multiple charges from the same customer. The API allows you to create, delete, and update your customers. You can retrieve individual customers as well as a list of all your customers.
 
 ### The `customer` object
 
@@ -24,7 +24,7 @@ The following are the attributes in this feature.
 | Attribute         | Type      | Description             |
 |-------------------|-----------|-------------------------|
 | `id`              | string    | The unique record ID    |
-| `object`          | string    | The value is `customer` | 
+| `object`          | string    | The value is `customer` |
 | `account_balance` | integer   | Current balance, if any, is stored in the customer’s account. If negative, the customer has credit to apply to the next invoice. If positive, the customer has an amount owed that will be added to the next invoice. The balance does not refer to any unpaid invoices; it solely takes into account amounts that have yet to be successfully applied to any invoice. This balance is only taken into account for recurring billing purposes (that is, subscriptions, invoices, invoice items). |
 | `business_vat_id` | string    | The customer’s VAT identification number |
 | `created`         | timestamp | The record creation date and time |
@@ -34,7 +34,7 @@ The following are the attributes in this feature.
 | `description`     | string    | Remarks about the record |
 | `discount`        | hash      | Describes the current discount active on the customer, if there is one. |
 | `email`           | string    |  |
-| `livemode`        | boolean   | The value is `true` if `livemode` is on. | 
+| `livemode`        | boolean   | The value is `true` if `livemode` is on. |
 | `metadata`        | string    | A set of key/value pairs that you can attach to a customer object. It can be useful for storing additional information about the customer in a structured format. |
 | [`shipping`](#customer-shipping) | hash | Shipping information associated with the customer |
 | [`sources`](#customer-sources)   | list | The customer’s payment sources, if any |
@@ -42,7 +42,7 @@ The following are the attributes in this feature.
 
 #### `customer-shipping`
 
-The following is the `customer-shipping` object's child attribute. 
+The following is the `customer-shipping` object's child attribute.
 
 | Attribute             | Type  | Description               |
 |-----------------------|-------|---------------------------|
@@ -57,13 +57,13 @@ The following are the `customer-shipping-address` object's attributes.
 | `city`        | string    | The shipping address' city / suburb / town / village |
 | `country`     | string    | Two-letter country code of the shipping address      |
 | `line1`       | string    | The shipping address' street / PO Box / company name |
-| `line2`       | string    | The shipping address' apartment / suite / unit / building | 
-| `postal_code` | string    | The shipping address' zip / postal code | 
+| `line2`       | string    | The shipping address' apartment / suite / unit / building |
+| `postal_code` | string    | The shipping address' zip / postal code |
 | `state`       | string    | The shipping address' state / province / county |
 
 #### `customer-sources`
 
-The following are the `customer-sources` object's child attributes. 
+The following are the `customer-sources` object's child attributes.
 
 | Attribute     | Type      | Description             |
 |---------------|-----------|-------------------------|
@@ -75,7 +75,7 @@ The following are the `customer-sources` object's child attributes.
 
 #### `customer-subscriptions`
 
-The following are the `customer-subscriptions` object's child attributes. 
+The following are the `customer-subscriptions` object's child attributes.
 
 | Attribute     | Type      | Description             |
 |---------------|-----------|-------------------------|
@@ -85,7 +85,7 @@ The following are the `customer-subscriptions` object's child attributes.
 | `total_count` | positive integer or zero | The total number of items available. This value is not included by default, but you can request it by specifying `?include[]=total_count`. |
 | `url`         | string    | The URL where you can access this list. |
 
-The following is an example response: 
+The following is an example response:
 
 ```json
 com.stripe.model.Customer JSON: {
@@ -182,7 +182,7 @@ com.stripe.model.Customer JSON: {
 
 Creates a new customer object. To do so, add `Customer.create();` to your program.
 
-The following are the _optional_ arguments in this feature. 
+The following are the _optional_ arguments in this feature.
 
 | Argument          | Description |
 |-------------------|-------------|
@@ -194,14 +194,14 @@ The following are the _optional_ arguments in this feature.
 | `metadata` | A set of key/value pairs that you can attach to a customer object. It can be useful for storing additional information about the customer in a structured format. This will be unset if you POST an empty value. This can be unset by updating the value to `Null` and then saving. 
 | `plan` | The identifier of the plan to subscribe the customer to. If provided, the returned customer object will have a list of subscriptions that the customer is currently subscribed to. If you subscribe a customer to a plan without a free trial, the customer must have a valid card as well. |
 | `quantity` | The quantity you’d like to apply to the subscription you’re creating (if you pass in a `plan`). For example, if your plan is 10 cents/user/month, and your customer has 5 users, you could pass 5 as the quantity to have the customer charged 50 cents (5 x 10 cents) monthly. Defaults to `1` if not set. Only applies when the `plan` parameter is also provided. |
-| [`shipping`](#create-shipping) | The shipping address | 
+| [`shipping`](#create-shipping) | The shipping address |
 | [`source`](#create-source) | The source can either be a token, like the ones returned by our Stripe.js, or a dictionary containing a user’s credit card details. |
 | `tax_percent` | A positive decimal (with at most two decimal places) between 1 and 100. This represents the percentage of the subscription invoice subtotal that will be calculated and added as tax to the final amount each billing period. For example, a plan which charges $10/month with a `tax_percent` of 20.0 will charge $12 per invoice. You can use this only if you provide a plan. |
 | `trial_end` | Unix timestamp representing the end of the trial period before the customer is charged. If set, `trial_end` will override the default trial period of the customer's subscribed plan. This field applies only when the `plan` parameter is also provided. |
 
 #### `create-shipping`
 
-The following are the `shipping` object's child arguments. 
+The following are the `shipping` object's child arguments.
 
 | Argument  | Condition | Description |
 |-----------|-----------|-------------|
@@ -224,7 +224,7 @@ The following are the `create-shipping-address` object's child arguments.
 
 #### `create-source`
 
-The following are the `create-source` object's child arguments. 
+The following are the `create-source` object's child arguments.
 
 | Argument    | Condition | Description |
 |-------------|-----------|-------------|
@@ -238,8 +238,8 @@ The following are the `create-source` object's child arguments.
 | `address_line2`   | Optional | The source's building / company name |
 | `address_state`   | Optional | The source's state |
 | `address_zip`     | Optional | The source's zip / postal code |
-| `currency`        | Managed Accounts Only | Required when adding a card to an account (not applicable to a customers or recipients). You can use a debit card as a transfer destination for funds in this currency. The only supported currency for debit card transfers is `usd`. | 
-| `cvc`   | Required | Card security code. Banks require a `cvc` unless you registered your account in Australia, Canada, or the United States. We highly recommend to always include this value. |
+| `currency`        | Managed Accounts Only | Required when adding a card to an account (not applicable to customers or recipients). You can use a debit card as a transfer destination for funds in this currency. The only supported currency for debit card transfers is `usd`. | 
+| `cvc`   | Required | Card security code. Banks require a `cvc` unless you registered your account in Australia, Canada, or the United States. We highly recommend always including this value. |
 | `default_for_currency` | Managed Accounts Only | Only applicable to accounts, not customers or recipients. If you set this to `true` (or if this is the first external account added in this currency), this card becomes the default external account for its currency. |
 | `metadata` | Optional | A set of key/value pairs that you can attach to a card object. It can be useful for storing additional information about the card in a structured format. |
 | `name` | Optional | Cardholder’s full name |
@@ -304,7 +304,7 @@ Retrieves the details of an existing customer. You need only supply the unique c
 
 The following is an example request:
 
-```
+```bash
 Stripe.apiKey = "test_BQokikJOvBiI2HlWgH4olfQ2"; 
 
 Customer.retrieve("cus_8JNO6XkCpsjc7s"); 
@@ -402,18 +402,18 @@ The following are the _optional_ arguments in this feature.
 | Argument          | Description |
 |-------------------|-------------|
 | `account_balance` | An integer amount in cents that represents the account balance for your customer. Account balances only affect invoices. A negative amount represents a credit that decreases the amount due on an invoice; a positive amount increases the amount due on an invoice. |
-| `busines_vat_id`  | The customer’s VAT identification number.
+| `busines_vat_id`  | The customer’s VAT identification number. |
 | `coupon`          | If you provide a coupon code, the customer will have a discount applied on all recurring charges. Charges you create through the API will not have the discount. |
- `default_source`   | ID of source to make the customer’s new default for invoice payments |
+  `default_source`   | ID of source to make the customer’s new default for invoice payments |
 | `description`     | An arbitrary string that you can attach to a customer object. The dashboard displays it alongside the customer. This will be unset if you POST an empty value. You can unset this by updating the value to `Null` and then saving. |
 | `email`           | Customer’s email address. It’s displayed alongside the customer in your dashboard and can be useful for searching and tracking. This will be unset if you POST an empty value. This can be unset by updating the value to `Null` and then saving. |
- `metadata`         | A set of key/value pairs that you can attach to a customer object. It can be useful for storing additional information about the customer in a structured format. This will be unset if you POST an empty value. You can unset this by updating the value to `Null` and then saving. |
-| [`shipping`](#update-shipping) | 
+  `metadata`         | A set of key/value pairs that you can attach to a customer object. It can be useful for storing additional information about the customer in a structured format. This will be unset if you POST an empty value. You can unset this by updating the value to `Null` and then saving. |
+| [`shipping`](#update-shipping) | The shipping address |
 | [`source`](#update-source) | The source can either be a token, like the ones returned by our Stripe.js, or a dictionary containing a user’s credit card details (with the options shown below). Passing source will create a new source object, make it the new customer default source, and delete the old customer default if one exists. If you want to add additional sources instead of replacing the existing default, use the card creation API. Whenever you attach a card to a customer, Stripe will automatically validate the card. |
 
 #### `update-shipping`
 
-The following are the `update-shipping` child arguments. 
+The following are the `update-shipping` child arguments.
 
 | Argument  | Condition | Description |
 |-----------|-----------|-------------|
@@ -436,7 +436,7 @@ The following are the `update-shipping-address` object's child arguments.
 
 #### `update-source`
 
-The following are the `update-source` object's child arguments. 
+The following are the `update-source` object's child arguments.
 
 | Argument          | Condition | Description |
 |-------------------|-----------|-------------|
@@ -450,7 +450,7 @@ The following are the `update-source` object's child arguments.
 | `address_line2`   | Optional  | The update source address' building / suite / company name |
 | `address_state`   | Optional  | The update source address' state |
 | `address_zip`     | Optional  | The update source address' zip / postal code |
-| `currency`        | Managed Accounts Only | Required when adding a card to an account (not applicable to a customers or recipients). You can use the debit card as a transfer destination for funds in this currency. The only supported currency for debit card transfers is `usd`. |
+| `currency`        | Managed Accounts Only | Required when adding a card to an account (not applicable to customers or recipients). You can use the debit card as a transfer destination for funds in this currency. The only supported currency for debit card transfers is `usd`. |
 | `cvc`             | Required | Card security code. Required unless your account is registered in Australia, Canada, or the United States. Highly recommended to always include this value. |
 | `default_for_currency` | Managed Accounts Only | Only applicable on accounts (not customers or recipients). If you set this to `true` (or if this is the first external account being added in this currency) this card will become the default external account for its currency. |
 | `metadata`        | Optional | A set of key/value pairs that you can attach to a card object. It can be useful for storing additional information about the card in a structured format. |
@@ -473,7 +473,7 @@ Returns the customer object if the update succeeded. Throws an error if update p
 
 The following is an example response:
 
-```
+```json
 com.stripe.model.Customer JSON: { 
   "id": "cus_8JNceg1cXYpZwJ", 
   "object": "customer", 
@@ -868,7 +868,7 @@ The following are the arguments of this feature.
 
 | Argument   | Condition | Definition |
 |------------|-----------|------------|
-| `amount`   | Required  | A positive integer in the smallest currency unit (e.g 100 cents to charge $1.00, or 1 to charge ¥1, a 0-decimal currency) representing how much to charge the card. The minimum amount is $0.50 (or equivalent in charge currency). |
+| `amount`   | Required  | A positive integer in the smallest currency unit (e.g. 100 cents to charge $1.00, or 1 to charge ¥1, a 0-decimal currency) representing how much to charge the card. The minimum amount is $0.50 (or equivalent in charge currency). |
 | `currency` | Required  | Three-letter ISO code for currency. |
 | `application_fee` | Connect only | A fee in cents that is applied to the charge and transferred to the application owner’s Stripe account. To use an application fee, another account must make the request on behalf, using the Stripe-Account header, an OAuth key, or the `destination` parameter. 
 | `capture`  | Optional | An arbitrary string which you can attach to a charge object. The web interface displays it alongside the charge. <br/> **Note**: If you use Stripe to send automatic email receipts to your customers, your receipt emails include the `description` text of those charges. Default is `true` | 
@@ -1865,7 +1865,7 @@ The following table details all the attributes of the `balance_transaction` obje
 | `source`       | string    |The Stripe object this transaction is related to. |
 | [`sourced_transfer](#sourced_transfer) | list | The transfers (if any) for which source is a `source_transaction` |
 | `status`       | string    | If the transaction’s net funds are available in the Stripe balance yet. Valid values are `available` or `pending`. | 
-| `type`         | string | Transaction type valid values: <br/> `adjustment` <br/> `application_fee` <br/> `application_fee_refuncharge` <br/> `payment` <br/> `payment_refund` <br/> `refuntransfer` <br/> `transfer_cancel` <br/> `transfer_failure` <br/> `transfer_refund` |
+| `type`         | string | Transaction type valid values: <br/> `adjustment` <br/> `application_fee` <br/> `application_fee_refund and charge` <br/> `payment` <br/> `payment_refund` <br/> `refund and transfer` <br/> `transfer_cancel` <br/> `transfer_failure` <br/> `transfer_refund` |
 
 #### `fee_details`
 

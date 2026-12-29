@@ -24,7 +24,7 @@ Leasing:
 
 - You _don't_ own them.
 - They _won't_ add property value.
-_ They _don't_ qualify for any rebates.
+- They _don't_ qualify for any rebates.
 
 Buying:
 

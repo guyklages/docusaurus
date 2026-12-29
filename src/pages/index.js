@@ -32,7 +32,7 @@ export default function Home() {
   return (
     <Layout
       title={` ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      description="Portfolio of Guy Klages, a Bay Area technical writer and developer advocate: developer guides, API references, SDK docs, and tutorials.">
       <HomepageHeader />
       <main>
         <HomepageFeatures />

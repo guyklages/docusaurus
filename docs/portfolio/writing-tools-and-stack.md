@@ -14,13 +14,13 @@
 | Databases         | Airtable, MySQL, NoSQL, PostgreSQL, SQL, SQL Server, T-SQL   |
 | IDE               | VS Code, Xcode                                               |
 | Version Control   | Git, GitHub, GitLab (pipelines and feature flags)            |
-| Operating Systems | MacOS, Windows, Bash, Unix                                   |
+| Operating Systems | macOS, Windows, Bash, Unix                                   |
 
 ## Also proficient in
 
 | Type            | Tool                                                                                           |
 |-----------------|------------------------------------------------------------------------------------------------|
-| Authoring       | AsciiDoc, Docs-as-code, GovCloud, LaTeX, Lingo, MacTex, Mintlify, MkDocs, Redocly, RST, Sphinx, Texts, XMetaL |
+| Authoring       | AsciiDoc, Docs-as-code, GovCloud, LaTeX, Lingo, MacTeX, Mintlify, MkDocs, Redocly, RST, Sphinx, Texts, XMetaL |
 | Diagrams        | ArchiMate, Autodesk, LucidChart, OmniGraffle, PaintShop Pro, Sketch, UML                       |
 
 | Type            | Tool                                                                                           |

@@ -359,7 +359,7 @@ Upon success, Atelio returns a `201` status code and details about the new busin
 >
 > You can call the [RetrieveBusiness](https://docs.atelio.com/embedded/docs/business-onboarding-overview#retrieve-businesses) endpoint to view the `ein` and `phone` status, and the [UpdateBusiness](https://docs.atelio.com/embedded/docs/managing-businesses) to modify them if necessary.
 
-Next you'll need to validate the business customer in Atelio through the Know-Your-Business (KYB) process by calling [StartKYB](https://docs.atelio.com/atelio/reference/post_kyb_2) using the Acme ```businessI_id``b57ecb2f-659d-4bfe-a61d-ef56000226a6```.
+Next you'll need to validate the business customer in Atelio through the Know-Your-Business (KYB) process by calling [StartKYB](https://docs.atelio.com/atelio/reference/post_kyb_2) using the Acme `business_id` `b57ecb2f-659d-4bfe-a61d-ef56000226a6`.
 
 #### Example request
 

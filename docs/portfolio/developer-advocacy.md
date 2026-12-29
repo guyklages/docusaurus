@@ -4,7 +4,7 @@
 
 | Developer problem | My solution and _impact_ | Company |
 |-------------------|--------------------------|---------|
-| Developers had a hodgepodge of `skill.md` and `instruction.md` and various `.yaml` files and needed structure for their internal agent-driven workflows, server architecture, and usability. | I Created an internal framework of governance and guardrails with templates in Markdown and YAML files to make it easier for developers to build Copilot Agents. <br/> <br/> _Saved about 10-20% of developers' time._ | Microsoft |
+| Developers had a hodgepodge of `skill.md` and `instruction.md` and various `.yaml` files and needed structure for their internal agent-driven workflows, server architecture, and usability. | I created an internal framework of governance and guardrails with templates in Markdown and YAML files to make it easier for developers to build Copilot Agents. <br/> <br/> _Saved about 10-20% of developers' time._ | Microsoft |
 | Metaverse developers had trouble making 3-D objects behave the way they wanted. | I improved the Metaverse documentation with explanations and examples for faster building. <br/> <br/> _Saved about 20-30% of developers' time._ | Meta |
 | Developers created an AI/ML/LLM system to populate the Netflix home screen of titles and needed to share this technology with other Netflix departments who weren't able to install it. | I tested and created internal documentation for the complex installation and configuration of this tool  so other departments could use it. <br/> <br/> _This had been blocking many departments for 1+ years._ | Netflix |
 | Customers' developers weren't able to onboard Nium's products due to the complexity of different steps for different company types in different countries. | I made a step-by-step unified onboarding process. <br/> <br/> _**[70% more onboarded, 70% fewer helpdesk tickets](./most-impactful-tech-writing.md#70-more--70-fewer)**_. | Nium |
@@ -35,9 +35,9 @@ At Couchbase, Nium, and FIS/Atelio, I've helped the marketing department in the 
 | Category                                         | Description |
 |--------------------------------------------------|-------------|
 | Technically credible content                     | - Blog posts <br/> - Tutorials <br/> - Training videos |
-| Developer feedback loop                          | - Forums <br/> - Discord <br/> - Conference hallway conversations <br/> - Support threads (objections, confuses them, etc.) |
+| Developer feedback loop                          | - Forums <br/> - Discord <br/> - Conference hallway conversations <br/> - Support threads (objections, points of confusion, etc.) |
 | Organic reach                                    | - Conference talks <br/> - Meetups <br/> - Community presence |
-| Customer stories                                 | - Deep relationships have surfaced genuine use cases and testimonials orgnically <br/> - Helped Marketing turn those into case studies and proof points |
+| Customer stories                                 | - Deep relationships have surfaced genuine use cases and testimonials organically <br/> - Helped Marketing turn those into case studies and proof points |
 | Launch support and technical narrative           | - When shipping a new feature, I turned "what we built" into "why it matters and how to use it" <br/> - Deep-dive blog posts <br/> - Demos and workshops |
 | Event strategy by informed community knowledge   | I informed Marketing which developer-specific meetups and communities would have a good chance of reaching the target audience |
 
@@ -85,7 +85,7 @@ Nium has added more API endpoints and supported languages for fintech developers
 
 ### SQL indexes and queries
 
-While at Couchbase, there was a potential customer who wanted to buy if he could see examples of a new ANSI Index that was shipping in the latest version.
+While at Couchbase, there was a potential customer who wanted to buy it if he could see examples of a new ANSI Index that was shipping in the latest version.
 
 - The problem was that the default database that comes with Couchbase Server didn't contain enough specialized indexed fields to demonstrate the power of the new ANSI Index, and Couchbase executives didn't want to change any part of their example database.
 - So, I created the indexes needed to make a query that could use the new ANSI Index and then made sample queries that used the new ANSI Indexes with my newly made indexed fields; and then I made a script so anyone could replicate those creation steps.

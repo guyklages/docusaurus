@@ -69,14 +69,14 @@ For each of the in-person trainings below that I delivered to Trainers, Teaching
 | ELB Learning   | Lectora authoring   | 4+ |
 | Hyperion       | HyperCam, HyperSnap | 8+ |
 | Microsoft      | Word, Excel, PowerPoint, SharePoint, Visio, Access, Teams | 9+ |
-| TechSmith      | Camtasia, Snag-it   | 7+ |
+| TechSmith      | Camtasia, Snagit    | 7+ |
 
 ### By function
 
 | Function                      | Tool                            | Years |
 |-------------------------------|---------------------------------|:-----:|
 | Platforms (LMS, CMS)          | Academy (WordPress plugin), Articulate, Author-It, Blackboard, Dozuki, Moodle | 8+ |
-| Quizzes and surveys           | Kahoot!, Google Forms, Microsoft Forms, Quizzizz, Quizmaker, SurveyMonkey     | 3+ |
+| Quizzes and surveys           | Kahoot!, Google Forms, Microsoft Forms, Quizizz, Quizmaker, SurveyMonkey     | 3+ |
 | Webinars and virtual training | Zoom                            | 3+ |
 | Video recording and editing   | Camtasia, Captivate, Zoomerang  | 3+ |
 
@@ -119,7 +119,7 @@ For each of the in-person trainings below that I delivered to Trainers, Teaching
 
 |             |         |
 |-------------|---------|
-| **VA Medical Center _(Boston)_ <br/> <br/> Audience** <br/> Clinical trial PMs (non-technical) <br/> <br/> **Deliverables** <br/> Technical documents and class materials for their in-house clinical trial software <br/> <br/> **Method** <br/> Provided Instructor Led Training (ILT) and Virtual Classroom Training (VCT) on their eDC software. <br/> <br/> **Tools** <br/> MS Word, Excel, Visio, Powerpoint, Access, SQL Server, SharePoint, Captivate | ![VA](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/VA_eDC-software.png) |
+| **VA Medical Center _(Boston)_ <br/> <br/> Audience** <br/> Clinical trial PMs (non-technical) <br/> <br/> **Deliverables** <br/> Technical documents and class materials for their in-house clinical trial software <br/> <br/> **Method** <br/> Provided Instructor Led Training (ILT) and Virtual Classroom Training (VCT) on their eDC software. <br/> <br/> **Tools** <br/> MS Word, Excel, Visio, PowerPoint, Access, SQL Server, SharePoint, Captivate | ![VA](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/VA_eDC-software.png) |
 
 
 ### Payroll reporting
@@ -133,4 +133,4 @@ For each of the in-person trainings below that I delivered to Trainers, Teaching
 
 |             |         |
 |-------------|---------|
-| **Talk Group _(Shanghai)_ <br/> <br/> Audience** <br/> Recent college graduates <br/> <br/> **Deliverables** <br/> A 5GB database and website of all activities, schedules, teachers and 200+ on-line asynchronous and synchronous learning materials for each activity <br/> <br/> **Method** <br/> Provided Instructor Led Training (ILT) and Virtual Classroom Training (VCT) while training 60+ teachers in our experiential style of training (led many of the activities myself) <br/> <br/> **Tools** <br/> MS Word, Excel, Visio, Access, SQL Server | <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSqxy6YfWJ9ZZLGpLFgxmM638_yory6NPVpGCdMlyAS2kVKSRfYpPR9DAK3FwJcI69FEAUGj79Dl10c/pubhtml?widget=true&amp;headers=false" width="600" height="400"></iframe> <br/> <br/> <a href="/google-sheet-viewer.html" target="_blank" rel="noopener noreferrer"><b>Open this curriculum in a new browser tab</b></a> |
+| **Talk Group _(Shanghai)_ <br/> <br/> Audience** <br/> Recent college graduates <br/> <br/> **Deliverables** <br/> A 5GB database and website of all activities, schedules, teachers and 200+ online asynchronous and synchronous learning materials for each activity <br/> <br/> **Method** <br/> Provided Instructor Led Training (ILT) and Virtual Classroom Training (VCT) while training 60+ teachers in our experiential style of training (led many of the activities myself) <br/> <br/> **Tools** <br/> MS Word, Excel, Visio, Access, SQL Server | <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSqxy6YfWJ9ZZLGpLFgxmM638_yory6NPVpGCdMlyAS2kVKSRfYpPR9DAK3FwJcI69FEAUGj79Dl10c/pubhtml?widget=true&amp;headers=false" width="600" height="400"></iframe> <br/> <br/> <a href="/google-sheet-viewer.html" target="_blank" rel="noopener noreferrer"><b>Open this curriculum in a new browser tab</b></a> |

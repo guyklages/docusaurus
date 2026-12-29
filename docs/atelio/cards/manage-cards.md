@@ -5,7 +5,7 @@
 The Cards API provides a set of endpoints for managing cards, including:
 
 - [Retrieving the information of a single card](https://docs.atelio.com/embedded/docs/manage-cards#retrieve-a-cards-information)
-- [Retrieving the information of all the card's of a customer or a business](https://docs.atelio.com/embedded/docs/manage-cards#retrieve-all-cards-information)
+- [Retrieving the information of all the cards of a customer or a business](https://docs.atelio.com/embedded/docs/manage-cards#retrieve-all-cards-information)
 - [Activating a card](https://docs.atelio.com/embedded/docs/manage-cards#activate-a-card)
 - [Changing the status of a card](https://docs.atelio.com/embedded/docs/manage-cards#change-the-status-of-a-card)
 - [Reissuing a card](https://docs.atelio.com/embedded/docs/manage-cards#reissue-a-card)

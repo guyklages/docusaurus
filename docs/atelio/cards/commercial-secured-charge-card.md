@@ -151,7 +151,7 @@ Upon success, Atelio returns a `200` response with the business details.
 
 ### Create your application
 
-To create a commercial credit appication, send a `POST` request to the `api/v0.1/commercial_credit/applications` endpoint.
+To create a commercial credit application, send a `POST` request to the `api/v0.1/commercial_credit/applications` endpoint.
 
 #### Example request:
 

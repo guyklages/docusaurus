@@ -22,7 +22,7 @@ The SDK repo is `https://github.com/bond-tech/bond-sdk-web`.
 - [bondCards.showMultiple](#bondcardsshowmultiple)
 - [bondCards.copy](#bondcardscopy)
 - [bondCards.field](#bondcardsfield)
-- [bonCards.submit](#bondcardssubmit)
+- [bondCards.submit](#bondcardssubmit)
 - [bondCards.reset](#bondcardsreset)
 
 ### new BondCards
@@ -61,9 +61,9 @@ Display appropriate card data.
 
 Display appropriate card data.
 
-**Kind**: instance method of [`BondCards`](#BondCards)
+**Kind**: instance method of [`BondCards`](#bondcards)
 
-**Returns**: `Promise`—Returns a Promise that, when fulfilled, will either return list of iFrames with the appropriate data or an error.
+**Returns**: `Promise` — Returns a Promise that, when fulfilled, will either return a list of iFrames with the appropriate data or an error.
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -74,11 +74,11 @@ Display appropriate card data.
 
 ### bondCards.copy
 
-`bondCards.copy(iframe, htmlSelector, [css], [text], [callback])` ⇒ Promise`
+`bondCards.copy(iframe, htmlSelector, [css], [text], [callback])` ⇒ `Promise`
 
 Copy card data (one of number, expiry, cvv).
 
-**Kind**: instance method of [`BondCards`](#BondCards)
+**Kind**: instance method of [`BondCards`](#bondcards)
 
 **Returns**: `Promise`—Returns a Promise that, when fulfilled, will either return an iFrame with the appropriate data or an error.
 
@@ -88,7 +88,7 @@ Copy card data (one of number, expiry, cvv).
 | `htmlSelector` | string |  | Selector for the field/element where the iframe will be placed |
 | `[css]` | object |  | An object of CSS rules to apply to the response |
 | `[text]` | string |  | Text of button |
-| `[callback]` | function | `function() {}` | Function to call when copy handler called |
+| `[callback]` | function | `function() {}` | Function to call when the copy handler is called |
 
 ### bondCards.field
 
@@ -96,7 +96,7 @@ Copy card data (one of number, expiry, cvv).
 
 Initialize a field in a form to submit for card manipulation.
 
-**Kind**: instance method of [`BondCards`](#BondCards)
+**Kind**: instance method of [`BondCards`](#bondcards)
 
 **Returns**: `Promise`—Returns a Promise that, when fulfilled, will either initialize the field or return an error.
 
@@ -123,9 +123,9 @@ Initialize a field in a form to submit for card manipulation.
 
 Show appropriate card data.
 
-**Kind**: instance method of [`BondCards`](#BondCards)
+**Kind**: instance method of [`BondCards`](#bondcards)
 
-**Returns**: `Promise` —- Returns a Promise that, when fulfilled, will either return an iFrame with the appropriate data or an error.
+**Returns**: `Promise` — Returns a Promise that, when fulfilled, will either return an iFrame with the appropriate data or an error.
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -134,8 +134,8 @@ Show appropriate card data.
 | `authorization` | string |  | Temporary Authorization token |
 | `newPin` | string |  | New pin number |
 | `confirmPin` | string |  | Repeated new pin number |
-| `successCallback` | [successCallback](#successcallback--codefunctioncode) |  | Function that will be executed when the HTTPRequest finishes successfully |
-| `errorCallback` | [errorCallback](#errorcallback--codefunctioncode) |  | Function Error handling callback. Triggered if one of the fields has an invalid value on submission. By default, pushes the error messages to the console |
+| `successCallback` | [successCallback](#successcallback--function) |  | Function that will be executed when the HTTPRequest finishes successfully |
+| `errorCallback` | [errorCallback](#errorcallback--function) |  | Function Error handling callback. Triggered if one of the fields has an invalid value on submission. By default, pushes the error messages to the console |
 
 ### bondCards.reset()
 

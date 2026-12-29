@@ -26,9 +26,9 @@ To add a Beneficial Owner (BO) to a business, use the [CreateBeneficialOwner](ht
 | `first_name`  | Yes      | string | Beneficial owner's first name, between 1 and 20 characters. Must start with a letter and can only contain letters, spaces, and apostrophes. |
 | `middle_name` |          | string | Beneficial owner's middle name, between 1 and 20 characters. Must start with a letter and can only contain letters, spaces, and apostrophes. |
 | `last_name`   | Yes      | string | Beneficial owner's last name, between 2 and 20 characters. Must start with a letter and can only contain letters, spaces, and apostrophes. |
-| [addresses](https://docs.atelio.com/embedded/docs/beneficial-owners#addresses-array) | Yes | array | One or more of the beneficial owner's addresses. , see the Addresses object table below. |
+| [addresses](https://docs.atelio.com/embedded/docs/beneficial-owners#addresses-array) | Yes | array | One or more of the beneficial owner's addresses. |
 
-#### `addresses` array 
+#### `addresses` array
 
 The `addresses` array contains the following parameters.
 
@@ -671,7 +671,7 @@ success failure error timeout documents_required under_review_foreign_bo
     </TabItem>
 </Tabs>
 
-After a customer has been successfully vetted, further KYC attempts are not be allowed. The KYC service responds with an error and displays the timestamp of the previous successful KYC request
+After a customer has been successfully vetted, further KYC attempts are not allowed. The KYC service responds with an error and displays the timestamp of the previous successful KYC request
 
 ### KYC webhook events
 
@@ -710,7 +710,7 @@ To retrieve the KYC status for a beneficial owner, use the [GetBeneficiaryOwnerK
 | ------------ | ---------| ------ | ----------- |
 | `program_id` | Yes      | string | Unique program identifier (credit/debit, and so on) for a brand. |
 
-The following is an example of a succesful KYC status request.
+The following is an example of a successful KYC status request.
 
 ```curl
 curl --request GET \
@@ -787,7 +787,7 @@ This process allows businesses to onboard foreign beneficial owners who may not 
 
 ### Upload BO documentation
 
-As part of the KYC check, you might receive a webhook event (`kyc.verification.document_required`) asking for documents to be uploaded for validation. This might happen, for example, when a beneficial owner’s name does not match with the name in an SSN lookup. You can upload documents by using the [upload links](https://docs.atelio.com/embedded/docs/beneficial-owner-documentation-upload#document-upload-links).
+As part of the KYC check, you might receive a webhook event (`kyc.verification.document_required`) asking for documents to be uploaded for validation. This might happen, for example, when a beneficial owner’s name does not match the name in an SSN lookup. You can upload documents by using the [upload links](https://docs.atelio.com/embedded/docs/beneficial-owner-documentation-upload#document-upload-links).
 
 The KYC response may request fewer than three documents. In this case, provide the relevant body parameters for the requested document(s) and ignore the parameters for the other documents.
 

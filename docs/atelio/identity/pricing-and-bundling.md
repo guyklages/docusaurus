@@ -8,7 +8,7 @@ Each use case includes a curated set of verifications that maximize automation, 
 
 ## Pricing bundles
 
-The platform comes out of the box with everything needed to verify your customers, this includes:
+The platform comes out of the box with everything needed to verify your customers. This includes:
 
 - A customer management portal.
 - Self-service workflow configuration and branding.
@@ -26,7 +26,7 @@ The way we price our solution is based on the use case and the depth of verifica
 
 | Bundle Name | Availability | Description | Common Use Cases |
 | --- | --- | --- | --- |
-| **Standard customer verification** | ✅ | Used to do a full verification to confirm the identity of individuals through digital or in person channels and includes both an API or hosted experience. | In-branch verification, digital account opening, loan offer acceptance, gambling/crypto withdrawal |
+| **Standard customer verification** | ✅ | Used to do a full verification to confirm the identity of individuals through digital or in-person channels and includes both an API or hosted experience. | In-branch verification, digital account opening, loan offer acceptance, gambling/crypto withdrawal |
 | **Standard customer verification (without documents)** | ✅ | Used when you want to verify a customer passively without prompting them for ID scan, selfie or supporting documents. | Pre-qualification flows, instant account offers, gig worker signups, gambling/crypto deposits. |
 | **Existing customer step-up** | 🔜 | Used in support channels (call center, in-branch, online) when the identity of a known existing customer needs to be confirmed with additional certainty. | Verify customers on the phone in a call center, re-verifying customers during money movement or login when a new device is detected. |
 | **Customer data updates** | 🔜 | Used when a customer updates their address via online or assisted channels. This is used to mitigate the behavior of a bad actor updating account information on file such as the phone number to perform account takeover | Phone, email, name, or address updates online, in branch, or call center. |
@@ -54,7 +54,7 @@ Our bundles cover the following steps:
 
 | Scenario | Standard customer verification | Standard customer verification (without Docs) | Description |
 | --- | --- | --- | --- |
-| Device | ✅ | ✅ | Looks for known device blacklisting, use of proxy or VPN to misrepresent customers location, or jail broken phones. Establishes a device fingerprint which can be used to baseline the customer for future verifications. |
+| Device | ✅ | ✅ | Looks for known device blacklisting, use of proxy or VPN to misrepresent customer's location, or jailbroken phones. Establishes a device fingerprint which can be used to baseline the customer for future verifications. |
 | Behavioral | 🔜 | 🔜 | Looks for irregular patterns indicating the customer is actually a bot or AI impersonating a real human. Establishes a behavioral fingerprint which can be used to baseline the customer for future verifications. |
 
 #### Ownership
@@ -75,9 +75,9 @@ Our bundles cover the following steps:
 
 | Scenario | Standard customer verification | Standard customer verification (without Docs) | Description |
 | --- | --- | --- | --- |
-| Verified Data Sources | ✅ | ✅ | Searches authoritative data sources such as credit bureau header data, among others in order to confirm a match between SSN, Name, Date of Birth and Address. Also looks to ensure the SSN is valid and was created with a date that is consistent to the customers date of birth. |
+| Verified Data Sources | ✅ | ✅ | Searches authoritative data sources such as credit bureau header data, among others in order to confirm a match between SSN, Name, Date of Birth and Address. Also looks to ensure the SSN is valid and was created with a date that is consistent with the customers date of birth. |
 | Government&nbsp;ID&nbsp;capture | ✅ |  | Compare the Government ID provided and whether it matches the appropriate template for the ID type. This also includes verifying the bar code and ensuring there are no signs of forgery or tampering. |
-| Selfie | ✅ |  | Checks for liveliness and the presence of deep fakes, and compares the captured selfie to the picture on the government identification document for a match. For existing customers where a selfie is already collected, the system can re-verify using that selfie (Coming soon). |
+| Selfie | ✅ |  | Checks for liveness and the presence of deep fakes, and compares the captured selfie to the picture on the government identification document for a match. For existing customers where a selfie is already collected, the system can re-verify using that selfie (Coming soon). |
 | Supporting Docs | 🔜 |  | Collection of additional supporting documentation to verify proof of address when there is a mismatch between the data provided and the verified data sources and government ID. |
 
 #### Sanctions

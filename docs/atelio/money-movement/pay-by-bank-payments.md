@@ -8,7 +8,7 @@ Pay by bank allows customers to make payments directly from their bank accounts 
 
 ### Set up flow
 
-Typically, a first-time user of Pay by Bank goes through a step-by-step process to select their banking details, so that the next time they return to Pay by Bank, they see a much shorter flow. They can always re-configure their banking details in the [Settings widget](https://docs.atelio.com/embedded/docs/pay-by-bank-app-overview#settings-widget) .
+Typically, a first-time user of Pay by Bank goes through a step-by-step process to select their banking details, so that the next time they return to Pay by Bank, they see a much shorter flow. They can always re-configure their banking details in the [Settings widget](https://docs.atelio.com/embedded/docs/pay-by-bank-app-overview#settings-widget).
 
 However, you can also start your user journey with the [Settings widget](https://docs.atelio.com/embedded/docs/pay-by-bank-app-overview#settings-widget) to select and configure your banking details first. If you do that, then the first or next time you Pay by Bank, you'll see the same shorter experience.
 
@@ -65,7 +65,7 @@ curl --location 'https://api-sandbox.lending.embedded.atelio.com/api/v0/auth/' \
 
 If you haven't opened an account yet, follow the required steps of our [commercial account onboarding process](https://docs.atelio.com/embedded/docs/deposit-accounts#create-a-commercial-deposit-account) to _Create a Business_ and _Complete KYB_. Next, create a [Pay by Bank deposit account](https://docs.atelio.com/embedded/docs/deposit-accounts#create-a-pay-by-bank-deposit-account) (and not a general Commercial Deposit account) to accept your Pay by Bank payments.
 
-The _funding account_ in the code below is a Pay by Bank deposit account, where where Pay by Bank payments are deposited. The request must be authorized using the `access_token` you obtained when integrating Pay by Bank.
+The _funding account_ in the code below is a Pay by Bank deposit account, where Pay by Bank payments are deposited. The request must be authorized using the `access_token` you obtained when integrating Pay by Bank.
 
 #### Request in Sandbox:
 
@@ -362,9 +362,9 @@ Replace `<YOUR_CONSTRUCTED_URL>` with the full URL constructed in the previous s
 
 ### 4\. Set up webhook events
 
-To receive real-time transactions status updates, set up webhooks to listen for specific transaction events.
+To receive real-time transaction status updates, set up webhooks to listen for specific transaction events.
 
-Detailed information on transaction webhooks is available in the [Transaction Webhook Documentation](https://docs.atelio.com/embedded/docs/event-subscriptions#transaction-event-example) .
+Detailed information on transaction webhooks is available in the [Transaction Webhook Documentation](https://docs.atelio.com/embedded/docs/event-subscriptions#transaction-event-example).
 
 ## Pay by Bank refunds API
 
@@ -376,7 +376,7 @@ You or your user might want to cancel a previous Pay by Bank payment due to a qu
 
 Use this API endpoint to refund an amount (`refund_amount`) for a particular Pay by Bank transaction (`transaction_id`).
 
-You can obtain transaction IDs by using [webhooks](https://docs.atelio.com/embedded/reference/webhooks) or [GET transactions](https://docs.atelio.com/embedded/reference/transactions) .
+You can obtain transaction IDs by using [webhooks](https://docs.atelio.com/embedded/reference/webhooks) or [GET transactions](https://docs.atelio.com/embedded/reference/transactions).
 
 Note: You can send multiple refunds as long as the total of these transactions does not exceed the original transaction amount.
 

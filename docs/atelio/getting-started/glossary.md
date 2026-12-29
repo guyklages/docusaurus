@@ -9,8 +9,8 @@
 | **ACH&nbsp;Operator** | The entity that processes transactions through the ACH network. Currently there are two operators in the U.S. - the Federal Reserve Bank and the Electronic Payments Network (EPN). |
 | **acquirer** | See [acquiring bank](#a) |
 | **acquiring&nbsp;bank** | Also known as an “acquirer.” A bank where a merchant holds an account. When a customer makes a purchase from the merchant, the acquiring bank communicates with the payment card network and the issuing bank (the customer’s bank), and authorizes or refuses the transaction based on their responses. <br/> If the transaction is approved, funds are transferred from the customer’s account at the issuing bank to the merchant’s account at the acquiring bank at the completion of the transaction. |
-| **AML** | Anti-Money Laundering (AML) refers to the laws, regulations and procedures intended to prevent criminals from disguising illegally obtained funds as legitimate income. AML Examinations are conducted by Office of the Comptroller of the Currency (OCC). |
-| **API** | Application Programing Interface (API) is a computing interface that defines interactions between software intermediaries, enabling them to interact with each other. An API defines the kinds of calls or requests a developer can make, how to make them, the data formats to use, conventions to follow, and so on. |
+| **AML** | Anti-Money Laundering (AML) refers to the laws, regulations and procedures intended to prevent criminals from disguising illegally obtained funds as legitimate income. AML Examinations are conducted by the Office of the Comptroller of the Currency (OCC). |
+| **API** | Application Programming Interface (API) is a computing interface that defines interactions between software intermediaries, enabling them to interact with each other. An API defines the kinds of calls or requests a developer can make, how to make them, the data formats to use, conventions to follow, and so on. |
 | **API Key** | A unique identifier used to authenticate API requests associated with a developer’s project. An API key is required for every API call, but different members of the same organization can share the same key. There are different API keys for test versus live environments |
 | **APM** | Alternative Payment Method (APM) is also known as AMOP (Alternative Method of Payment). <br/> A payment method other than cash, check, or a debit or credit card offered through a traditional card network. <br/> Types of APM include prepaid cards, loyalty or rewards programs, digital wallets (PayPal, Google Pay, and Apple Pay), and all other electronic or online forms of payment such as bank transfers, electronic checks, bill payments, or cryptocurrency. |
 | **authentication** | (1) During a transaction involving a payment card, a merchant must confirm the identity of, or authenticate, the individual presenting the card to make sure they are in fact the cardholder. The merchant may require the cardholder to provide a signature, PIN, or the CVV number of their card, as well as Multi-Factor Authentication (MFA) for additional security. <br/> (2) In a more general cybersecurity sense, the process of determining that a user is actually who they say they are to grant them access to a system. Typically users must provide a user name and password as a primary means of authentication, though they may have to provide Multi-Factor Authentication (MFA) for additional security. Developers use API keys to authenticate their requests. |
@@ -68,7 +68,7 @@
 | **embedded&nbsp;finance** | The ability for non-financial institutions (brands) to offer customers integrated financial products distributed through non-bank software. BaaS provides the technological foundation and services (such as program management) that enable distribution of embedded finance products. Embedded finance still needs to leverage the charter of a financial institution. |
 | **end user** | Also known as a "customer.” Any consumer or business that is an indirect user of our products, usually through one of our clients (a direct user of our products, such as a bank, fintech, or ISV). For example, if a bank uses an FIS banking app, the bank is an FIS client and an individual with an account at that bank who uses the app for transactions would be a customer. |
 | **endpoint** | The part of an API's URL that describes or names the domain of objects or functions that can be manipulated or invoked by calling specific actions. |
-| **EPN** | Electronic Payments Network (EPN) is one of two Automated Clearing House (ACH) Operators in US. |
+| **EPN** | Electronic Payments Network (EPN) is one of two Automated Clearing House (ACH) Operators in the US. |
 
 ## F
 
@@ -132,9 +132,9 @@
 
 | Term  | Description |
 | ----- | ----------- |
-| **OCC** | Office of Comptroller of the Currency (OCC) is the official US Government agency to ensure a safe and sound federal banking system for all Americans. |
+| **OCC** | Office of the Comptroller of the Currency (OCC) is the official US Government agency to ensure a safe and sound federal banking system for all Americans. |
 | **ODFI** | Originating Depository Financial Institution (ODFI) is the banking institution that acts on your behalf to initiate an ACH transfer. |
-| **OFAC** | Office of Foreign Asset Control (OFAC) is an office of the U.S. Department of the Treasury. OFAC administers and enforces economic and trade sanctions based on U.S. foreign policy and national security goals. It also provides guidance for businesses to be able to comply with the regulations. FIS is committed to complying with the letter and spirit of all sanctions and programs administered by OFAC. |
+| **OFAC** | Office of Foreign Assets Control (OFAC) is an office of the U.S. Department of the Treasury. OFAC administers and enforces economic and trade sanctions based on U.S. foreign policy and national security goals. It also provides guidance for businesses to be able to comply with the regulations. FIS is committed to complying with the letter and spirit of all sanctions and programs administered by OFAC. |
 | **on-core account** | A bank account that is opened directly on a bank’s core, or backend system. These accounts offer banks greater visibility into account activity for regulatory/compliance needs. However, they do not provide the same flexibility as an [FBO](#f) account, as they are limited to core banking functionality and can be expensive to operate and maintain. |
 | **open banking** | A banking practice that provides third-party financial service providers with open but secure access to customer banking, transaction, and other financial data from financial and non-financial institutions through the use of APIs (Application Programming Interfaces). The financial institution data is shared only with customers’ consent. |
 | **orchestration**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | The configuration of multiple tasks into one complete, end-to-end process or job. Orchestration is an essential function in embedded finance, providing access to data and capabilities through available APIs, widgets, and low/no code components on a single platform. Developers use the platform to access embedded finance products, capabilities, data, or services that they can connect into a workflow that meets the needs of their brand’s end users. |
@@ -151,10 +151,10 @@
 | **Payrix** | A full-service payments product that specializes in serving SaaS companies, especially SMBs, who want to embed payments into their platform. FIS acquired Payrix in 2022. |
 | **PCI DSS** | Payment Card Industry Data Security Standard (PCI DSS) is the technical and operational standard with which credit card companies must comply to secure and protect cardholder data transmitted through credit and debit card transactions. |
 | **POP** | Payment Orchestration Platform (POP) is a single platform where all steps of payment transaction processing can occur, providing a more convenient experience for merchants. |
-| **POS** | Point of Sale (POS) is a machine that merchants use to process customer credit or debit card transactions. There is also POS software that operates independent of proprietary hardware terminals. |
+| **POS** | Point of Sale (POS) is a machine that merchants use to process customer credit or debit card transactions. There is also POS software that operates independently of proprietary hardware terminals. |
 | **PSP** | Payment Service Provider (PSP) is an offering that lets customers accept payments online through a secure payment gateway, passing the payment information to the acquiring bank to start the transfer of funds from a customer to a merchant. |
 
-## R 
+## R
 
 | Term  | Description |
 | ----- | ----------- |

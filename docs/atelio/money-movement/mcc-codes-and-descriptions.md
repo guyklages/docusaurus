@@ -1,6 +1,6 @@
 # MCC codes and descriptions
 
-## Overview 
+## Overview
 
 An MCC is a four-digit number that represents the type of services or goods that a business provides. For example, an MCC value of `5732` represents electronics retailers and `5942` represents book stores.
 
@@ -76,13 +76,13 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 
 | MCC | Description |
 | --- | ----------- |
-| `5013` | Motor Vehicle Suppy & Parts |
+| `5013` | Motor Vehicle Supply & Parts |
 | `5021` | Office & Commercial Furniture |
 | `5039` | Misc Construction Materials |
 | `5044` | Office, Photo, Microfilm, & Copy Equipment |
 | `5045` | Computers, Peripherals, & Software |
 | `5046` | Misc Commercial Equipment |
-| `5047` | Dental, Medical, Opthalmic, Lab, & Hospital Equipment |
+| `5047` | Dental, Medical, Ophthalmic, Lab, & Hospital Equipment |
 | `5051` | Metal Service & Offices |
 | `5065` | Electrical Parts & Equipment |
 | `5072` | Hardware Equipment & Supply |
@@ -90,11 +90,11 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 | `5085` | Misc Industrial Supply |
 | `5094` | Precious Stones & Metals, Watches, & Jewelry |
 | `5099` | Misc Durable Goods |
-| `5111` | Office Supply, Stationary, & Paper |
+| `5111` | Office Supply, Stationery, & Paper |
 | `5122` | Drugs & Drug Supply |
 | `5131` | Piece Goods, Notions, & Misc Dry Goods |
 | `5137` | Men, Women, & Children's Uniforms |
-| `5139` | Commercial Footware |
+| `5139` | Commercial Footwear |
 | `5169` | Chemicals & Misc Allied Products |
 | `5172` | Petroleum & Petroleum Products |
 | `5192` | Books, Periodicals, & Newspapers |
@@ -137,10 +137,10 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 
 | MCC | Description |
 | --- | ----------- |
-| `5611` | Men & Boy's Clothing & Accessory Stores |
+| `5611` | Men's & Boy's Clothing & Accessory Stores |
 | `5621` | Women's Shoes - Ready To Wear |
 | `5631` | Women's Accessory & Specialty Stores |
-| `5641` | Children & Infant's Clothing Stores |
+| `5641` | Children's & Infant's Clothing Stores |
 | `5651` | Family Clothing Stores |
 | `5655` | Sports Apparel Stores |
 | `5661` | Shoe Stores |
@@ -182,7 +182,7 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 | `5940` | Bicycle Shops & Service |
 | `5941` | Sporting Goods Stores |
 | `5942` | Book Stores |
-| `5943` | Office, School, & Stationary Stores & Supply |
+| `5943` | Office, School, & Stationery Stores & Supply |
 | `5944` | Clock, Jewelry, Watch, & Silverware Stores |
 | `5945` | Game, Toy, & Hobby Stores |
 | `5946` | Camera & Photo Supply |
@@ -209,7 +209,7 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 | `5976` | Orthopedic Goods - Artificial Limbs |
 | `5977` | Cosmetic Stores |
 | `5978` | Typewriters - Sales, Service, & Rental |
-| `5983` | Fuel - Coal, Fuel Oil, Liquified Petroleum, & Wood |
+| `5983` | Fuel - Coal, Fuel Oil, Liquefied Petroleum, & Wood |
 | `5992` | Florists |
 | `5993` | Cigars - Stores & Stands |
 | `5994` | News & Newsstands |
@@ -242,7 +242,7 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 | `7221` | Photo Studios |
 | `7230` | Barbers & Beauty Shops |
 | `7251` | Hat Cleaners, Shoe Repair, & Shoe Shine Shops |
-| `7261` | Funeral Service, & Crematoriums |
+| `7261` | Funeral Service & Crematoriums |
 | `7273` | Dating Services |
 | `7276` | Tax Preparation |
 | `7277` | Debt, Marriage, & Personal Counselling |

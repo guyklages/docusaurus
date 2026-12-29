@@ -12,7 +12,7 @@ Since reporting requirements and data vary between deposit account statements an
 | Statements | Endpoints |
 | --- | --- |
 | Build | [build compliant deposit account statements](https://docs.atelio.com/embedded/docs/deposit-account-statements) for your end users. |
-| Retrieve | \- [GetStatementData](https://docs.atelio.com/embedded/reference/get-statements-yyyy-mm) \- retrieve the statement data for an account by year and month. <br/> \- [GetAllStatements:](https://docs.atelio.com/embedded/reference/get-statements) \- retrieve all statements for a specific account by ID. |
+| Retrieve | \- [GetStatementData](https://docs.atelio.com/embedded/reference/get-statements-yyyy-mm) \- retrieve the statement data for an account by year and month. <br/> \- [GetAllStatements](https://docs.atelio.com/embedded/reference/get-statements) \- retrieve all statements for a specific account by ID. |
 | Regenerate | \- [Statement Regeneration](https://docs.atelio.com/embedded/docs/statement-regeneration) \- learn about scenarios where statements may need to be regenerated and how to handle them. |
 
 
@@ -453,7 +453,7 @@ Once you have a statement that's ready for your users, you can substitute values
 In addition to the data you retrieved earlier in `statement_response`, `customer_response`, and `account_response`, note that there are also the following static values common across all statements:
 
 - `customer_service_number`: The general customer service number end-users should use for your program
-- `lost_stolen_number`: The number end-users should use for for lost/stolen cards
+- `lost_stolen_number`: The number end-users should use for lost/stolen cards
 
 Below is an example of substituting data into the template and converting into a PDF.
 
@@ -660,7 +660,7 @@ The general attribute descriptions are listed in the following table:
 | `statement_start_date`                   | The beginning date for the statement period, for example `2022-01-21`. |
 | | |
 | `transactions[].amount`                  | Transaction amount in cents, for example `6599`. |
-| `transactions[].settled_date`            | Date the transaction settled. for example `2022-02-13`. |
+| `transactions[].settled_date`            | Date the transaction settled, for example `2022-02-13`. |
 | `transactions[].transaction_date`        | Date the transaction occurred, for example `2022-02-13`. |
 | `transactions[].transaction_description` | Description for the transaction, for example `atm fee`. |
 | `transactions[].transaction_id`          | UUID of the transaction, for example `cea15fcb-48dd-4c3d-a0d5-564ea360c6c9`. |

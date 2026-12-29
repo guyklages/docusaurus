@@ -1,6 +1,6 @@
 # Postman
 
-The Atelio platform APIs can be run in Postman two ways:
+The Atelio platform APIs can be run in Postman in two ways:
 
 - In a web browser
 - In a standalone application
@@ -37,7 +37,7 @@ To configure your Postman environment, do the following:
 |  |  |
 | --- | --- |
 | To fork a copy of our Sandbox environment in the Public Workspace: <br/> 1\. Right-click the collection name, such as **Atelio APIs\[v0.1\]** <br/> 2\. Select **Create a fork**. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_Postman-create-fork.png) |
-| In the _Create Fork_ tab, enter the following fields: <br/> - **Fork label** \- (defaults with your name) <br/>  <br/> - **Workspace** \- (defaults to _My Workspace_) <br/>  <br/> - **Environments to fork** \- Select **Sandbox** from the dropdown list <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>   Then click **Fork collection**. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_Postman-create-fork.png) |
+| In the _Create Fork_ tab, enter the following fields: <br/> - **Fork label** \- (defaults to your name) <br/>  <br/> - **Workspace** \- (defaults to _My Workspace_) <br/>  <br/> - **Environments to fork** \- Select **Sandbox** from the dropdown list <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>  <br/>   Then click **Fork collection**. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_Postman-create-fork.png) |
 
 After you've forked your copy, you can enter your API identity and authorization tokens in your workspace.
 
@@ -53,7 +53,7 @@ You will need to set your auth keys as variables in the environment you forked. 
 
 | Variable | Description |
 | --- | --- |
-| `identity` | An authentication identifier used by Atelio API authentication service. Primarily this is used to identify which organization a request originates from. Found in **Developers** \> **API keys** in [Atelio Portal](https://portal.atelio.com/). |
+| `identity` | An authentication identifier used by the Atelio API authentication service. Primarily this is used to identify which organization a request originates from. Found in **Developers** \> **API keys** in [Atelio Portal](https://portal.atelio.com/). |
 | `authorization` | The API key associated to the `identity`. |
 | `program_id` | Test program ID found in the **Developers** tab in [Atelio Portal](https://portal.atelio.com/). |
 

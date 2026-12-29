@@ -31,7 +31,7 @@ To issue a consumer secured charge card, you need to do the following steps:
 | 3.&nbsp;[Submit&nbsp;the&nbsp;application](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#submit-the-application) | With the `application_id` obtained from the [CreateCreditApplication](https://docs.atelio.com/embedded/reference/post-credit-applications) response, call [SubmitCreditApplication](https://docs.atelio.com/embedded/reference/credit-applications-submit) to submit the credit application. |
 | 4\. [Start KYC process](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#start-kyc-process) | Atelio initiates the regulatory KYC checks on the customer. |
 | 5.  [Get application status](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#get-application-status) | Retrieve the application status via the `credit.application.approved` webhook event or the [GetCreditApplication](https://docs.atelio.com/embedded/reference/get-credit-applications-id) endpoint. |
-| 6\. [Issue :card](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#issue-card) | Call the [CreateCard](https://docs.atelio.com/embedded/reference/post_cards) endpoint to issue a secured charge card to the customer. |
+| 6\. [Issue card](https://docs.atelio.com/embedded/docs/consumer-secured-charge-cards#issue-card) | Call the [CreateCard](https://docs.atelio.com/embedded/reference/post_cards) endpoint to issue a secured charge card to the customer. |
 
 ### Create a customer
 
@@ -109,7 +109,7 @@ Upon success, Atelio returns a `201` status with the customer's details, includi
 
 ### Create a credit application
 
-In order to determine whether your user is eligible for a charge card, you need to create and submit a credit application on their behalf which contains personal details of the user. The following example of a calls [CreateCreditApplication](https://docs.atelio.com/embedded/reference/post-credit-applications) and with Eline's `customer_id` and other details, such as employment status and annual income.
+In order to determine whether your user is eligible for a charge card, you need to create and submit a credit application on their behalf which contains personal details of the user. The following example of a call to [CreateCreditApplication](https://docs.atelio.com/embedded/reference/post-credit-applications) and with Eline's `customer_id` and other details, such as employment status and annual income.
 
 #### Example request
 

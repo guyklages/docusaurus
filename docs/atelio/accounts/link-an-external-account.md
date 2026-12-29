@@ -27,7 +27,7 @@ Atelio uses processor tokens for external account linking. This requires first g
 The following steps will largely use Python for code examples. Examples in other languages can be found on Plaid's [token flow](https://plaid.com/docs/api/token) and [processor token](https://plaid.com/docs/api/processors/#processor-token-endpoints) API documentation.
 
 1. [Create](https://docs.atelio.com/embedded/docs/link-an-external-account#create-a-link-token) a Plaid `link_token`.
-2. [Launch](https://docs.atelio.com/embedded/docs/link-an-external-account#launch-the-link-plaid-flow) the link Plaid flow on the front end and receive a `public_token` and `account_id`.
+2. [Launch](https://docs.atelio.com/embedded/docs/link-an-external-account#launch-the-link-plaid-flow) the Plaid Link flow on the front end and receive a `public_token` and `account_id`.
 3. [Exchange](https://docs.atelio.com/embedded/docs/link-an-external-account#exchange-the-public-token-for-an-access-token) the `public_token` for an `access_token`.
 4. [Send](https://docs.atelio.com/embedded/docs/link-an-external-account#send-a-final-request-to-plaid) a final request to Plaid.
 5. [Send](https://docs.atelio.com/embedded/docs/link-an-external-account#send-the-processor-token-to-atelio) the processor token to Atelio.
@@ -57,7 +57,7 @@ client = plaid_api.PlaidApi(api_client)
 
 ### Create a link token
 
-Generate a Plaid `link_token` For more details, see [Plaid's documentation](https://plaid.com/docs/api/tokens/#linktokencreate).
+Generate a Plaid `link_token`. For more details, see [Plaid's documentation](https://plaid.com/docs/api/tokens/#linktokencreate).
 
 When creating a link token, you must specify one of the following owner types:
 
@@ -101,7 +101,7 @@ response = client.link_token_create(request).
 link_token = response['link_token']
 ```
 
-### Launch the link Plaid flow
+### Launch the Plaid Link flow
 
 Use the `link_token` to launch the frontend Plaid flow for connecting an account. After the Plaid flow is completed, Plaid returns a `public_token`. More details can be found on [Plaid’s website](https://plaid.com/docs/api/tokens/#itempublic_tokenexchange), including example callback functions. However, in the most basic sense, the code may look like:
 
@@ -222,7 +222,7 @@ You'll also need to provide the `linked_account_id` of the account that needs to
 >
 > To link external accounts, you need to use the v0 APIs.
 
-You can use the Atelio API to effectively manage external accounts, including linking and removing these accounts. .
+You can use the Atelio API to effectively manage external accounts, including linking and removing these accounts.
 
 ### Listing linked accounts
 
@@ -379,7 +379,7 @@ To revoke an `access_token`, call DeleteExternalAccount and provide the body par
 
 #### Example request
 
-An example of a request to to remove an external account is shown below.
+An example of a request to remove an external account is shown below.
 
 cURL Ruby JavaScript Python C# Java
 

@@ -27,7 +27,7 @@ Create the HMAC signature. This signature must be created for every Identity API
 
 2. If the request contains a body or payload, concatenate it to the request URI details generated above.
 
-#### Example:
+#### Example
 
 ```curl title="cURL"
 1745609221667POSTidentity/v0.1/post-endpoint{
@@ -37,7 +37,7 @@ Create the HMAC signature. This signature must be created for every Identity API
 
 3. Create a base64 Hash using the concatenated request URI and body.
 4. Create the hmacSHA by signing the base64 Hash, using your API Authorization secret retrieved from the portal and using the [HmacSha256](https://datatracker.ietf.org/doc/html/rfc4868) algorithm. The following are common libraries to sign the secret:
-    1. `Javascript` \- crypto-js
+    1. `JavaScript` \- crypto-js
     2. `Java` \- [javax.crypto](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/javax/crypto/package-summary.html) base library
 5. Prefix the hmacSHA with additional details: `FIS {brandId}:{Identity}:v1:{timestamp}:{hmacSHA}`.
     1. `brandId` \- The brand ID as retrieved from the portal.

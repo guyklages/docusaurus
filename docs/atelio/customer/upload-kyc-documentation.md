@@ -3,18 +3,18 @@
 
 ## Introduction
 
-As part of the KYC check, you might receive a webhook event (`kyc.verification.document_required`) asking for documents to be uploaded for validation. This might happen, for example, when a customer’s name does not match with the name in an SSN lookup. You can upload documents using the [upload links](https://docs.atelio.com/embedded/docs/kyc-documentation#document-upload-links).
+As part of the KYC check, you might receive a webhook event (`kyc.verification.document_required`) asking for documents to be uploaded for validation. This might happen, for example, when a customer’s name does not match the name in an SSN lookup. You can upload documents using the [upload links](https://docs.atelio.com/embedded/docs/kyc-documentation#document-upload-links).
 
 ### Documents submission process
 
 The basic document process is as follows:
 
-1. Upload the requested docs using either the links provided. The KYC response may request fewer than three documents. In this case, provide the relevant body parameters for the requested document(s) and ignore the parameters for the other documents.
+1. Upload the requested docs using the links provided. The KYC response may request fewer than three documents. In this case, provide the relevant body parameters for the requested document(s) and ignore the parameters for the other documents.
 2. Following the upload, you'll receive a message similar to the following:
 
 JSON
 
-```
+```json
 {
     "customer_id": "a5bcf5a8-c4e0-4025-8183-5346176ee3db",
     "num_documents_submitted": 2
@@ -25,7 +25,7 @@ JSON
 
 JSON
 
-```
+```json
 {
     "event": "kyc.verification.under_review",
     "customer_id": "a5bcf5a8-c4e0-4025-8183-5346176ee3db",
@@ -49,7 +49,7 @@ Atelio provides a fully hosted solution for uploading KYC documentation so that 
 
 The specific documents needed to verify an identity are indicated in the `kyc.verification.documents_required` webhook event. Each required document contains a secure link indicated by `upload_link`. The documents must be uploaded as base64-encoded strings. Each document also contains a `status`, which can be either `submitted` or `required` and indicates if a document has been uploaded or not.
 
-#### Example respnse
+#### Example response
 
 The following JSON is an example of a `kyc.verification.documents_required` webhook event.
 

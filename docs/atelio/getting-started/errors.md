@@ -135,11 +135,11 @@ POST /api/v0.1/core/transfer
 }
 ```
 
-As shown above, the resolution of both errors are different, but the reason for their error codes is the same.
+As shown above, the resolution of both errors is different, but the reason for their error codes is the same.
 
 When discussing errors on the forums or with support, it's important to use all of the error fields.
 
-## Error code dictionary 
+## Error code dictionary
 
 | [A](https://docs.atelio.com/embedded/docs/errors#a) | [B](https://docs.atelio.com/embedded/docs/errors#b) | [C](https://docs.atelio.com/embedded/docs/errors#c) | [D](https://docs.atelio.com/embedded/docs/errors#d) | [E](https://docs.atelio.com/embedded/docs/errors#e) | [G](https://docs.atelio.com/embedded/docs/errors#g) | [I](https://docs.atelio.com/embedded/docs/errors#i) | [K](https://docs.atelio.com/embedded/docs/errors#k) | [L](https://docs.atelio.com/embedded/docs/errors#l) | [M](https://docs.atelio.com/embedded/docs/errors#m) | [N](https://docs.atelio.com/embedded/docs/errors#n) | [P](https://docs.atelio.com/embedded/docs/errors#p) | [Q](https://docs.atelio.com/embedded/docs/errors#q) | [R](https://docs.atelio.com/embedded/docs/errors#r) | [S](https://docs.atelio.com/embedded/docs/errors#s) | [T](https://docs.atelio.com/embedded/docs/errors#t) | [U](https://docs.atelio.com/embedded/docs/errors#u) | [W](https://docs.atelio.com/embedded/docs/errors#w) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -289,7 +289,7 @@ When discussing errors on the forums or with support, it's important to use all 
 | --- | --- |
 | `person_id_dup` | A person with this ID already exists. |
 | `preactive_card` | Card has not yet been activated. |
-| `processor_error` | Failed perform action with processor. |
+| `processor_error` | Failed to perform action with processor. |
 | `program_not_configured` | Parent/Child card creation not supported by program\_id. |
 | `program_mismatch` | Program ID must match parent card's program ID |
 | `process_connection` | i2c connection timed out. |
@@ -360,7 +360,7 @@ When discussing errors on the forums or with support, it's important to use all 
 | `unknown_kyc_get` | Unknown error when retrieving KYC results. |
 | `unknown_kyc_webhook` | Unknown error on the KYC webhook route. |
 | `unknown_query_card_profile` | Unknown error on the get card profile route. |
-| `unknown_rdc` | Unknown error on check deposit could not deposit check. |
+| `unknown_rdc` | Unknown error and could not deposit check. |
 | `unknown_reissue_card` | Unknown error on the re-issue card route. |
 | `unknown_reset_card_pin` | Could not reset card pin. |
 | `unknown_set_card_restr` | Unknown error on the set card restrictions route. |
@@ -399,7 +399,7 @@ The following are statuses within a 2xx response:
 
 ### 4xx Responses
 
-A 4xx status indicates the failure of a request. Usually this indicates an issue with the client's request or something to do with the communication between the client and server. When related to a client request which we refer to as a Request Error, there may be an issue with a malformed schema or a reference to non existent resources as well as other possible reasons.
+A 4xx status indicates the failure of a request. Usually this indicates an issue with the client's request or something to do with the communication between the client and server. When related to a client request which we refer to as a Request Error, there may be an issue with a malformed schema or a reference to nonexistent resources as well as other possible reasons.
 
 The following are statuses within a 4xx response:
 
@@ -408,7 +408,7 @@ The following are statuses within a 4xx response:
 | `400` | Failure - Bad Request. The request is malformed in some way. Typically, these are problems with the schema. |
 | `403` | Failure - Forbidden. You are not authorized to access the resource that you are attempting to access. |
 | `404` | Failure - Resource nonexistent. The resource currently being edited or deleted does not exist. Try to reference a different resource. |
-| `424` | Failure - Resource reference. The inter-service resource reference has failed. This may be due to data inconsistencies or service liveliness. Contact support. |
+| `424` | Failure - Resource reference. The inter-service resource reference has failed. This may be due to data inconsistencies or service liveness. Contact support. |
 
 ### 5xx Responses
 

@@ -3,8 +3,6 @@ import TabItem from '@theme/TabItem';
 
 # Quickstart
 
-
-
 ## Overview
 
 Regardless of which Atelio product you want to set up, you'll need to create an API key first.
@@ -26,7 +24,7 @@ Depending on your product, either log in or create an account:
 | Accounts, Cards, Pay by Bank | [Log in](https://atelio.com/) or [create an account](https://signup.atelio.com/) . |
 | Identity - COMING SOON | Log in or create an account. |
 
-Once you login, navigate to the **Developers** page. Select the **Create API key** button and name your key.
+Once you log in, navigate to the **Developers** page. Select the **Create API key** button and name your key.
 
 > 📘 **Naming restrictions**
 >
@@ -56,7 +54,7 @@ You can view and deactivate your keys from the following pages:
 
 ### Verify an API Key
 
-You can verify your API key, by using the `GET auth/key/IDENTITY` endpoint.
+You can verify your API key by using the `GET auth/key/IDENTITY` endpoint.
 
 Include your identity and authorization information in the request header.
 

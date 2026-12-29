@@ -46,9 +46,9 @@ You can use the Business API endpoints to perform the following operations to cr
 <details>
     <summary>Beneficial owners</summary>
     - [CreateBeneficialOwner](https://docs.atelio.com/embedded/reference/post_beneficial_owners) - Creates a beneficial owner for a business
-    - [UpdateBeneficialOwner](https://docs.atelio.com/embedded/reference/patch_beneficial_owner) - Updates a beneficial for a business
+    - [UpdateBeneficialOwner](https://docs.atelio.com/embedded/reference/patch_beneficial_owner) - Updates a beneficial owner for a business
     - [DeleteBeneficialOwner](https://docs.atelio.com/embedded/reference/delete_beneficial_owner) - Deletes a beneficial owner associated with a business
-    - [StartBeneficialOwnerKYC](https://docs.atelio.com/embedded/reference/post_beneficial_owner_kyc) - Started the KYC process for a beneficial owner
+    - [StartBeneficialOwnerKYC](https://docs.atelio.com/embedded/reference/post_beneficial_owner_kyc) - Starts the KYC process for a beneficial owner
     - ---
     - [GetAllBeneficialOwners](https://docs.atelio.com/embedded/reference/get_beneficial_owners) - Retrieves all beneficial owners associated with a business
     - [GetBeneficialOwner](https://docs.atelio.com/embedded/reference/get_beneficial_owner) - Retrieves a beneficial owner associated with a business
@@ -445,7 +445,7 @@ Valid values for `kyb_status` are:
 | `error`        | Returns businesses that contain an error in their KYB verification. |
 | `initiated`    | Returns businesses where KYB verification has been started. |
 | `rejected`     | Returns businesses that have failed KYB verification. |
-| `under+review` | Returns businesses that require manual review. |
+| `under_review` | Returns businesses that require manual review. |
 | `warning`      | Returns businesses that have a warning in their verification. |
 
 The KYB status filter works with both Persona and Middesk KYB verification providers.
@@ -828,7 +828,7 @@ curl --request PATCH \
 
 **Example response**
 
-The follosing JSON is an example of a response to a successful request to update a business address.
+The following JSON is an example of a response to a successful request to update a business address.
 
 ```json
 {

@@ -2,7 +2,7 @@
 
 > 📘 **Note**
 >
-> Currently, only transfers in USD currency are supported.
+> Currently, transfers support only USD currency.
 
 The [Transfers API](https://docs.atelio.com/embedded/reference/post-transfer) manages all fund transfers in and out of accounts. When performing a transfer, the direction of the flow of funds is dictated by the `origination_account_id` (from which funds are extracted), and the `destination_account_id` (to which funds are deposited). Each transfer is represented by a unique `transfer_id`.
 
@@ -11,7 +11,7 @@ The Transfers API supports fund transfers between various account types, includi
 - Linked external bank account to a security deposit account
 - Security deposit account to a linked external bank account
 - Security deposit account to a credit card account
-- Credit card account to security a deposit account
+- Credit card account to a security deposit account
 - Credit card account to/from a linked external bank account
 
 ## ACH Transfers

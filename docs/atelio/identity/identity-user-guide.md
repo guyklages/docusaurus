@@ -20,11 +20,11 @@ For a team member to reach out to you about a particular product, don't hesitate
 >
 > In order for people from the same company to be under the same brandID, they need to invite other users through the portal. The proper workflow is:
 >
-> 1. Each person from a company uses the signup page..
+> 1. Each person from a company uses the signup page.
 >
 > 2. They then invite additional users from within the portal.
 >
-> Otherwise, everyone who uses the sign up page gets registered in separate brands.To ensure all team members within your company are part of the same brand, invite additional colleagues through the portal by navigating to the Users left-nav menu and then clicking the Invite Users button.
+> Otherwise, everyone who uses the sign up page gets registered in separate brands. To ensure all team members within your company are part of the same brand, invite additional colleagues through the portal by navigating to the Users left-nav menu and then clicking the Invite Users button.
 
 ## Create a workflow
 
@@ -56,7 +56,7 @@ The hosted verification allows you to see the outcomes that an individual would 
 | Step | Screenshot |
 | ---- | ---------- |
 | Open the workflow just created, then on the _Overview_ page, click **Launch Workflow**. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_workflow-funnel-launch-workflow.png) |
-| The sandbox environment allows you to simulate different verification outcomes using predefined signals, allowing you to test and explore the full range of possible scenarios. <br/> Select your desired outcome: <br/> - Application denied <br/> - Application approved <br/> - Application manual reviewed <br/> Then click **Continue**. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_customer-flow-outcome-dropdown.png) |
+| The sandbox environment allows you to simulate different verification outcomes using predefined signals, allowing you to test and explore the full range of possible scenarios. <br/> Select your desired outcome: <br/> - Application denied <br/> - Application approved <br/> - Application manually reviewed <br/> Then click **Continue**. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_customer-flow-outcome-dropdown.png) |
 | Mock Bank is the name of the bank simulating the verification. <br/> To start, enter your email address and North American phone number. <br/> Then click **Continue**. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_customer-flow-outcome-dropdown.png) |
 | Enter any six-digit number. <br/> Note: Two-factor authentication (OTP SMS) is turned off in the sandbox environment. <br/> Click **Confirm** and then **Confirm** again. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_two-factor-authentication.png) |
 | On the _Provide your information_ page, enter sample data in the following fields: <br/> - Given name <br/> - Family name <br/> - Date of birth <br/> - Social Security Number <br/> Then click **Continue**. | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/Images/Atelio_provide-your-info.png) |
@@ -126,7 +126,7 @@ Clicking on a single case opens that case's details page:
 
 The following table lists all forms of ID accepted in the United States.
 
-Also, our Implemention team can configure for IDs that your organization allows.
+Also, our Implementation team can configure for IDs that your organization allows.
 
 | Issuing entity           | Acceptable forms of ID |
 | ------------------------ | ---------------------- |

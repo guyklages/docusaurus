@@ -26,7 +26,7 @@ For details, see [Card configurations](doc:card-program-id#card-configurations) 
 
 ## Card reissuing
 
-### Due to expiring
+### Due to expiration
 
 <details>
     <summary>**When will my replacement card arrive?**</summary>

@@ -23,7 +23,7 @@ The table below shows the predefined SSNs and what each of them triggers.
 
 ## Manually overriding KYC status
 
-Atelio gives you the ability to manually override the KYC status of a customer or Beneficial Owner in the sandbox to either `passed` or `failed`, and sending a corresponding webhook event. Doing so can assist you in testing your apps that require a customer or Beneficial Owner to have a specific KYC status.
+Atelio gives you the ability to manually override the KYC status of a customer or Beneficial Owner in the sandbox to either `passed` or `failed`, and send a corresponding webhook event. Doing so can assist you in testing your apps that require a customer or Beneficial Owner to have a specific KYC status.
 
 To trigger KYC pass/failure, use the [SimulateKYCPass](https://docs.atelio.com/embedded/reference/post_simulate_kyc_pass) or [SimulateKYCFail](https://docs.atelio.com/embedded/reference/post_simulate_kyc_fail) operations and provide the `customer_id` and `program_id`.
 

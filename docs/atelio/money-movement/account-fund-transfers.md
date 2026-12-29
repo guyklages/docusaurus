@@ -1,6 +1,6 @@
 # Create a transfer
 
-# Overview
+## Overview
 
 To execute a transfer, use the [CreateTransfer](https://docs.atelio.com/embedded/reference/post-transfer) operation and provide the body parameters as shown in the table below.
 
@@ -28,7 +28,7 @@ The `ach` object has the structure shown in the table below.
 
 Idempotency is a Web API design principle that prevents you from running the same operation multiple times. Because a certain amount of intermittent failure is to be expected, you need a way to reconcile failed requests with a server, and idempotency provides a mechanism for that. Including an idempotency key makes POST requests idempotent, which prompts the API to do the record keeping required to prevent duplicate operations. You can safely retry requests that include an idempotency key as long as the second request occurs within 24 hours from when you first receive the key (keys expire after 24 hours).
 
-Providing the idempotency key string in the header is optional and example is shown below.
+Providing the idempotency key string in the header is optional and an example is shown below.
 
 ```json title="JSON"
 {
@@ -145,7 +145,7 @@ If repaying from the Linked Account to the Credit Card Account, the _Linked Acco
 }
 ```
 
-To move funds out of the Credit Card Account to the Linked Account, simply swap the `origination_account_id` and the `account_id`:
+To move funds out of the Credit Card Account to the Linked Account, simply swap the `origination_account_id` and the `destination_account_id`:
 
 ```json title="JSON"
 {

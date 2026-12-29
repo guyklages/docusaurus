@@ -143,13 +143,13 @@ Upon success, the KYC service returns a `201` status with the `kyc_status` in a 
 }
 ```
 
-The `submitted` state indicates that Atelio's platform has successfully received the KYC request. After processing the KYC request, the status of the KYC will automatically update. You can request the new by calling [RetrieveKYCStatus](https://docs.atelio.com/atelio/reference/get_verification_kyc) or via a [Webhooks](https://docs.atelio.com/embedded/docs/webhook) subscription.
+The `submitted` state indicates that Atelio's platform has successfully received the KYC request. After processing the KYC request, the status of the KYC will automatically update. You can request the new status by calling [RetrieveKYCStatus](https://docs.atelio.com/atelio/reference/get_verification_kyc) or via a [Webhooks](https://docs.atelio.com/embedded/docs/webhook) subscription.
 
-Once the customer's KYC status reaches `passed,` you can proceed to create a deposit account.
+Once the customer's KYC status reaches `passed`, you can proceed to create a deposit account.
 
 ### Create a consumer deposit account
 
-After executing the appropriate follow-up steps when running the KYC, the customer object is now prepared fpr creating a deposit account. Call [CreateAccount](https://docs.atelio.com/embedded/reference/post-accounts) to create a deposit account. An example of a deposit account creation request is provided below. The example request below creates an account by specifying the `customer_id` in the request body.
+After executing the appropriate follow-up steps when running the KYC, the customer object is now prepared for creating a deposit account. Call [CreateAccount](https://docs.atelio.com/embedded/reference/post-accounts) to create a deposit account. An example of a deposit account creation request is provided below. The example request below creates an account by specifying the `customer_id` in the request body.
 
 #### Example request
 

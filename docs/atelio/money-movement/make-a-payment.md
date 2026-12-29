@@ -32,7 +32,7 @@ curl --request POST \
 		}'
 ```
 
-Note that we use **`173121d8-f05e-4bb6-b280-b5b761d2214f`** from the `security_deposit_account_id` as our `origination_account_id` and **`e913d434-bda9-494e-b6df-adf46a52c1cc`** from the`credit_account_id` as our `destination_account_id`. This dictates that the funds should move from `security_deposit_account_id` to the `credit_account_id`.
+Note that we use **`173121d8-f05e-4bb6-b280-b5b761d2214f`** from the `security_deposit_account_id` as our `origination_account_id` and **`e913d434-bda9-494e-b6df-adf46a52c1cc`** from the `credit_account_id` as our `destination_account_id`. This dictates that the funds should move from `security_deposit_account_id` to the `credit_account_id`.
 
 The following is an example of a successful transfer initialization response.
 

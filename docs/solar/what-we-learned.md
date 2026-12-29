@@ -29,7 +29,7 @@ Before installing solar panels, we didn't know much about solar and just had two
 But after installing solar panels and learning more, our desires and goals _changed_:
 
 - It's thrilling to see the huge surplus of energy generated in spring and summer!
-- Instead of reducing our electric bills in half, ours were reduced by 90%--that's so close to being off-grid!
+- Instead of reducing our electric bills by half, ours were reduced by 90%--that's so close to being off-grid!
 - Let's convert all gas appliances to electric to use all of this free excess energy!
 
 And then some truths became apparent:
@@ -47,9 +47,9 @@ The moral: think carefully what you want to achieve because it's near impossible
 Other things to consider:
 
 - Panels last many decades--latest studies state solar panels last at least 40 or 50 years.
-- Panels degrade 0.5% per year, so by year 40, your system will generate 20% less than their first year.
+- Panels degrade 0.5% per year, so by year 40, your system will generate 20% less than in its first year.
 - Electricity rates keep increasing, so it's best to [oversize your solar panel system as much as you can](#install-as-much-as-you-can).
-- Batteries seem expensive but are completely worth it--and are necessary for evenings, cloudy days, and outtages.
+- Batteries seem expensive but are completely worth it--and are necessary for evenings, cloudy days, and outages.
 - 10-year financing is probably the most affordable method (we paid $260/mo) since there's no penalty on extra payments.
 
 
@@ -83,7 +83,7 @@ For example, in our case:
 
 ![4 more panels for 2% more](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/4-more-panels-for-2-percent-more.png)
 
-If you have an EV made in 2024 or newer, your EV has bidirectional charging built-in. That means your home solar system needs only 1 battery because you can use your EV's huge battery to be your home's second (and third and forth) solar battery.
+If you have an EV made in 2024 or newer, your EV has bidirectional charging built-in. That means your home solar system needs only 1 battery because you can use your EV's huge battery to be your home's second (and third and fourth) solar battery.
 
 ## Why more panels
 
@@ -231,7 +231,7 @@ Having only one Powerwall, we had the following SoC values:
 | Sunny winter days      | 20 - 50%    | 3 - 5 pm         | | Setting on app | 9 - 11 pm       |
 | Overcast / rainy days  | 20 - 40%    | 4 - 6 pm         | | Setting on app | 9 - 11 pm       |
 
-The following graph shows the how the SoC fluctuates throughout the day in different conditions:
+The following graph shows how the SoC fluctuates throughout the day in different conditions:
 
 - SoC reaches its peak of 100% charged near midday.
 - SoC reaches its bottom before the sun rises.
@@ -266,7 +266,7 @@ Batteries are mostly weather-proof nowadays, so it's up to you whether you prefe
 
 - Make sure you have enough ventilation to let the heat out.
 - An insulated garage door massively regulates the temperature during hot summers and cold winters.
-- When our garage hit 90 oF, our 92% full battery stopped supplying energy to our home and instead drew from the grid for 30 minutes to let the batteries cool down. (then we got a new garage door to solve the issue)
+- When our garage hit 90 °F, our 92% full battery stopped supplying energy to our home and instead drew from the grid for 30 minutes to let the batteries cool down. (then we got a new garage door to solve the issue)
 
 **If outside:**
 
@@ -288,9 +288,9 @@ It's important to be aware of your monthly kWh generated and notice how each mon
 |----------------------------|---------|
 | ![](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/Monthly-generated-kWh.png) | **Aug 2022** <br/> Expected drop since the Gateway breaker broke <br/> <br/> **Aug 2024** <br/> Expected drop since we re-roofed <br/> <br/> **Sep-Oct 2026** <br/> Abnormal drop due to the inverter overheating |
 
-In Sep 2026, I noticed that we generated slightly fewer kWh than Sep 2025 and that it was less than the average of the past five Augusts' kWh, but I thought it might just be an anomoly.
+In Sep 2026, I noticed that we generated slightly fewer kWh than Sep 2025 and that it was less than the average of the past five Septembers' kWh, but I thought it might just be an anomaly.
 
-Then, we waited and watched as the next month (Oct) also have unusually low generation--and surprizingly much lower than the 5-year October averages.
+Then, we waited and watched as the next month (Oct) also had unusually low generation--and surprisingly much lower than the 5-year October averages.
 
 So, I finally sent a message to our solar installer about our reduced production and was surprised they responded that they see the exact same unusual behavior and have known about it. They went on to say that they know the solution and that it should be fixed urgently. Sadly, their first available day to fix it was three weeks later. And it took them only 1.5 hours to fix it.
 
@@ -300,7 +300,7 @@ So, I finally sent a message to our solar installer about our reduced production
 
 ## Charge EV slowly
 
-Although charging an EV at high kW speeds degrade the batteries only [1-2% over many years](https://www.google.com/search?q=how+much+does+supercharging+degrade+battery&oq=how+much+does+supercharging+de&gs_lcrp=EgZjaHJvbWUqCggAEAAYgAQYtAcyCggAEAAYgAQYtAcyBggBEEUYOTIICAIQABgWGB4yDQgDEAAYhgMYgAQYigUyDQgEEAAYhgMYgAQYigUyDQgFEAAYhgMYgAQYigUyCggGEAAYogQYiQXSAQkxMDE4NmowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8), it's better to charge your EV at as few kW (amperage) as possible for the following benefits:
+Although charging an EV at high kW speeds degrades the batteries only [1-2% over many years](https://www.google.com/search?q=how+much+does+supercharging+degrade+battery&oq=how+much+does+supercharging+de&gs_lcrp=EgZjaHJvbWUqCggAEAAYgAQYtAcyCggAEAAYgAQYtAcyBggBEEUYOTIICAIQABgWGB4yDQgDEAAYhgMYgAQYigUyDQgEEAAYhgMYgAQYigUyDQgFEAAYhgMYgAQYigUyCggGEAAYogQYiQXSAQkxMDE4NmowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8), it's better to charge your EV at as few kW (amperage) as possible for the following benefits:
 
 - While using other appliances, it reduces your overall load and lowers the chance you'll draw from the grid.
 - Your Powerwall2 won't heat up as much and won't use a fan to cool down as much, and thus lasts longer.
@@ -333,7 +333,7 @@ Always try to keep your battery SoC above 30%.
 
 ### Use Self-Powered mode
 
-**Note:**  If you live in an outage-prone area, then this tip won't apply to you since you should use the default Tesla settings that learn your usage patterns and optimize keeping your battery charged as possible for outages.
+**Note:**  If you live in an outage-prone area, then this tip won't apply to you since you should use the default Tesla settings that learn your usage patterns and optimize keeping your battery as charged as possible for outages.
 
 To reduce your use of the Grid, go to your Tesla app _Settings_ and select **Self-Powered**.  This will use your Powerwall2 at all times except:
 
@@ -386,7 +386,7 @@ The below graphs show our utility bills and our journey to $0 utility bills:
 
 | Graphs of bills and usage                                                                      | <div style={{ width: '380px' }}>Remarks</div> |
 |------------------------------------------------------------------------------------------------|-----------------------------------------------|
-| ![Electric bills 2021-2026](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/electric-bills-2021-2026.png) <br/> <br/> <br/> ![kwH used and given 2021-2026](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/kWh-used-given_2021-2026.png) | **2021** <br/> - **Oct:** Solar installed; didn't know not activated <br/> - **Nov:** Laundry at night drained battery <br/> - **Dec:** solar panels activated <br/> <br/> **2022** <br/> - **Jan:** Insulated walls and attic <br/> - **Feb:** Replaced water heater with electric one <br/> - **Feb:** electric water heater [wasn't backed up](./mistakes.md#get-whole-home-backup) <br/> - **Mar:** Fixed string issue (40% increase) <br/> - **Mar:** charged EV [overnight incorrectly](#when-to-charge-evs) <br/> - **Jul:** Faulty gateway breaker; 3.5 weeks offline <br/> <br/> **2023** <br/> - **Jul:** Installed second Powerwall2 <br/> - **Aug:** started charging EV at home <br/> - **Nov:** Installed electric heat pump <br/> <br/> **2024** <br/> - **Aug:** Re-roofed; moved six NW panels to SE <br/> <br/> **2025** <br/> - **Dec:** Lowered thermostat to 67° |
+| ![Electric bills 2021-2026](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/electric-bills-2021-2026.png) <br/> <br/> <br/> ![kWh used and given 2021-2026](https://raw.githubusercontent.com/guyklages/portfolio/master/solar/kWh-used-given_2021-2026.png) | **2021** <br/> - **Oct:** Solar installed; didn't know not activated <br/> - **Nov:** Laundry at night drained battery <br/> - **Dec:** solar panels activated <br/> <br/> **2022** <br/> - **Jan:** Insulated walls and attic <br/> - **Feb:** Replaced water heater with electric one <br/> - **Feb:** electric water heater [wasn't backed up](./mistakes.md#get-whole-home-backup) <br/> - **Mar:** Fixed string issue (40% increase) <br/> - **Mar:** charged EV [overnight incorrectly](#when-to-charge-evs) <br/> - **Jul:** Faulty gateway breaker; 3.5 weeks offline <br/> <br/> **2023** <br/> - **Jul:** Installed second Powerwall2 <br/> - **Aug:** started charging EV at home <br/> - **Nov:** Installed electric heat pump <br/> <br/> **2024** <br/> - **Aug:** Re-roofed; moved six NW panels to SE <br/> <br/> **2025** <br/> - **Dec:** Lowered thermostat to 67° |
 
 ## When to charge EVs
 

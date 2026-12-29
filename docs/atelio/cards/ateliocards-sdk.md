@@ -7,9 +7,9 @@ import TabItem from '@theme/TabItem';
 
 We provide the `AtelioCards` SDK in the [Atelio Web SDK](https://www.npmjs.com/package/bond-sdk-web) to shield you from the burden and compliance requirements needed when handling personal data.
 
-Anyone that wants to store or process card details (that include the PAN, CVV, expiry date, and PINs), you have to comply with [PCI DSS data security](https://www.pcisecuritystandards.org/) requirements. To achieve compliance requires a lot of overhead. To reduce this overhead, we provide our AtelioCard SDK that takes care of vaulting and tokenizing sensitive card information for you. Using our SDK, you can easily allow your customers to retrieve their card details, and set and reset PINs without having to develop code that is compliant from scratch. The SDK takes care of preventing anyone not authorized from seeing your customers' sensitive card details.
+If you want to store or process card details (that include the PAN, CVV, expiry date, and PINs), you must comply with [PCI DSS data security](https://www.pcisecuritystandards.org/) requirements. To achieve compliance requires a lot of overhead. To reduce this overhead, we provide our AtelioCards SDK that takes care of vaulting and tokenizing sensitive card information for you. Using our SDK, you can easily allow your customers to retrieve their card details, and set and reset PINs without having to develop code that is compliant from scratch. The SDK takes care of preventing anyone not authorized from seeing your customers' sensitive card details.
 
-The SDK relies heavily on [Promises](https://developers.google.com/web/fundamentals/getting-started/primers/promises) which makes it easy to handle the asynchronous requests that are made to the API. The SDK provides a `AtelioCards` object containing several methods which map to the calls and parameters that are described in detail in [Atelio Web SDK Documentation](https://docs.atelio.com/embedded/docs/web-sdk-documentation).
+The SDK relies heavily on [Promises](https://developers.google.com/web/fundamentals/getting-started/primers/promises) which makes it easy to handle the asynchronous requests that are made to the API. The SDK provides an `AtelioCards` object containing several methods which map to the calls and parameters that are described in detail in [Atelio Web SDK Documentation](https://docs.atelio.com/embedded/docs/web-sdk-documentation).
 
 To use the SDK, you can either build the repo yourself or install it.
 
@@ -495,7 +495,7 @@ Use the following sample code with the API to get temporary tokens by making a c
 
 > 📘 **Note**
 >
-> For a business resource, use `business_id` in place of the customer\_id\`.
+> For a business resource, use `business_id` in place of the `customer_id`.
 
 #### 3. Initialize the AtelioCards class
 
@@ -572,7 +572,7 @@ You can use `BondCards` from the [Atelio Web SDK](https://www.npmjs.com/package/
 
 ### AtelioCards SDK in script files
 
-Before you can use the `AtelioCards` SDK in you scripts, you need to:
+Before you can use the `AtelioCards` SDK in your scripts, you need to:
 
 1. [Import the SDK](https://docs.atelio.com/embedded/docs/set-a-cards-pin#1-importing-the-sdk)
 2. [Get temporary security tokens](https://docs.atelio.com/embedded/docs/set-a-cards-pin#2-getting-temporary-security-tokens)

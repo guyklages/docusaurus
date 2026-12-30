@@ -77,6 +77,26 @@ In the long run, this is **[the most inexpensive order to electrify everything](
 </details>
 
 <details>
+    <summary> Who did you use to get all that work done? Who installed your electric appliances? </summary>
+
+A local electrician from Facebook or Nextdoor installed our:
+
+- 200 amp main panel
+- Rheem 30-gallon water heater
+- Electric washer and dryer
+- Electric oven with induction stove
+
+[Service Champions](https://www.servicechampions.net/) installed our:
+
+- 1.5 ton heat pump and air handler
+- Newer ductwork and vents
+- Attic platform for the air handler, boarded pathway, and lighting
+- Upgraded the 60 year old wiring in our livingroom and kitchen
+- _(they could've done all the above items our local electrician did)_
+
+</details>
+
+<details>
     <summary> Do you need permits to install solar panels? </summary>
 
 Yes, and good installation companies do it for you.

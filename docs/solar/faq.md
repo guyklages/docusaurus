@@ -22,16 +22,16 @@ Costs range:
 
 - `$ 1,500` &emsp; 200-amp main panel
 - `$24,000` &emsp; New roof of 30-year shingles (light gray to reduce heat and increase solar panel efficiency)
-- `$ &nbsp; 460` &emsp; 30-gallon Rheem 4.5 kW electric water heater
+- `$` &emsp; `460` &emsp; 30-gallon Rheem 4.5 kW electric water heater
 - `$ 1,200` &emsp; LG 4.1 cu.ft. white top load washer and 7.3 cu.ft white electric dryer set
 - `$ 2,000` &emsp; LG 30-inch slide-in smart induction range with 5 elements, 6.3 cu.ft. convection oven
 - `$18,000` &emsp; 1.5 ton heat pump with A/C + air handler + upgraded ductwork and wiring by Service Champions
 - `$ 6,000` &emsp; 8.5 kW Tesla solar panels (20 panels) + gateway + inverter + wiring
 - `$22,000` &emsp; Two Tesla Powerwall2 batteries
 
-&emsp; `=======`
+&emsp;&emsp; `=======`
 
-&emsp; `$75,160`
+&emsp;&emsp; `$75,160`
 </details>
 
 <details>

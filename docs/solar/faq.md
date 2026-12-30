@@ -86,7 +86,7 @@ A local electrician from Facebook or Nextdoor installed our:
 - Electric washer and dryer
 - Electric oven with induction stove
 
-[Service Champions](https://www.servicechampions.net/) installed our:
+**[Service Champions](https://www.servicechampions.net/)** installed our:
 
 - 1.5 ton heat pump and air handler
 - Newer ductwork and vents

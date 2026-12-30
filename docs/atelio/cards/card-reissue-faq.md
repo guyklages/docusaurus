@@ -73,7 +73,7 @@ When a damaged card is reissued, none of the card details change. It should work
 <details>
     <summary>**If the customer wants the CVV and expiration date to change, what reissue type should be used?**</summary>
 
-Use the `same_card_number_updated_expiration` reissue type. This results in a change to the expiration date.
+Use the `same_card_number_updated_expiry` reissue type. This results in a change to the expiration date.
 </details>
 
 ## API fields
@@ -81,7 +81,7 @@ Use the `same_card_number_updated_expiration` reissue type. This results in a ch
 <details>
     <summary>**What does the `same_card_number_updated_expiry` change?**</summary>
 
-The `same_card_number_updated_expiration` type results in the same card number, a new CVV, and a new expiration date.
+The `same_card_number_updated_expiry` type results in the same card number, a new CVV, and a new expiration date.
 </details>
 
 ## When cancelled
@@ -95,4 +95,4 @@ The cardholder can keep using the old card until they receive the new replacemen
 ## Notes
 
 - If a card is lost or stolen, use `new_card_number`. The card number, CVV, and expiration date change.
-- If a card is old or damaged, use `same_card_number_updated_expiration`. Only the CVV and expiration date change, the card number stays the same.
+- If a card is old or damaged, use `same_card_number_updated_expiry`. Only the CVV and expiration date change, the card number stays the same.

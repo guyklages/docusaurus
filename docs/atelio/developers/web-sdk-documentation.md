@@ -119,7 +119,7 @@ Initialize a field in a form to submit for card manipulation.
 
 ### bondCards.submit
 
-`bondCards.submit(cardId, identity, authorization, newPin, confirmPin, callback, callback)` ⇒ Promise Show appropriate card data.
+`bondCards.submit(cardId, identity, authorization, newPin, confirmPin, callback)` ⇒ Promise Show appropriate card data.
 
 **Kind**: instance method of [`BondCards`](#bondcards)
 
@@ -225,7 +225,7 @@ Connect external account.
 
 ### bondExternalAccounts.deleteExternalAccount
 
-`bondExternalAccounts.deleteExternalAccount({ linkedAccountId, identity, authorization })` ⇒ Promise Micro deposit.
+`bondExternalAccounts.deleteExternalAccount({ linkedAccountId, identity, authorization })` ⇒ Promise Delete a linked external account.
 
 **Kind**: instance method of `BondExternalAccounts`
 

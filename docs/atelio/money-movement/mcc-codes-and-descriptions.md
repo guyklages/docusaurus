@@ -138,7 +138,7 @@ The MCC codes that the Atelio platform supports are shown below, with a descript
 | MCC | Description |
 | --- | ----------- |
 | `5611` | Men's & Boys' Clothing & Accessory Stores |
-| `5621` | Women's ready-to-wear Stores |
+| `5621` | Women's Ready-to-Wear Stores |
 | `5631` | Women's Accessory & Specialty Stores |
 | `5641` | Children's & Infants' Clothing Stores |
 | `5651` | Family Clothing Stores |

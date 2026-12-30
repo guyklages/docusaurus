@@ -89,7 +89,7 @@
 | Term  | Description |
 | ----- | ----------- |
 | **IBS** | Integrated Banking Solution is an FIS core banking product that offers a comprehensive banking solution for financial institutions within a single platform. <br/> Learn more: [https://www.fisglobal.com/en/products/fis-ibs](https://www.fisglobal.com/en/products/fis-ibs) |
-| **idempotent** | Also known as "idempotence" and “idempotency” means that if you make the same API call to a server multiple times, the result is always the same and that additional identical calls have no effect. This helps ensure the integrity of data on the server, preventing duplicate transactions and errors. |
+| **idempotent** | Also known as "idempotence" and “idempotency”. It means that if you make the same API call to a server multiple times, the result is always the same and that additional identical calls have no effect. This helps ensure the integrity of data on the server, preventing duplicate transactions and errors. |
 | **IIN** | Issuer Identification Number. See [BIN](#b) |
 | **inquiry** | A single instance of an identity verification check. |
 | **interchange&nbsp;fees** | Fees that merchants must pay when accepting customers’ credit and debit cards for transactions. Credit card companies determine the interchange fee rates for their cards, and merchants pay the fee to the bank that issued the customer’s card. |

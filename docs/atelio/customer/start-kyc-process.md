@@ -11,7 +11,7 @@ Starting the KYC process involves validating your customer's identity and docume
 ## Before you start
 
 - **You need a program ID**: Start by retrieving your program ID from the Atelio Portal under the Developers tab. For more information on what a program ID represents, see Card program ID.
-- **Create a customer or retrieve an existing customer**: Use the Customer API [to retrieve an existing customer](https://docs.atelio.com/embedded/reference/get_customers_id) or [create a new customer](https://docs.atelio.com/embedded/reference/post_customers), then obtain their `customer_id` endpoint to get the `customer_id` using their `brand_person_id`.
+- **Create a customer or retrieve an existing customer**: Use the Customer API [to retrieve an existing customer](https://docs.atelio.com/embedded/reference/get_customers_id) or [create a new customer](https://docs.atelio.com/embedded/reference/post_customers), then obtain their `customer_id`.
 - **Register webhooks**: We use [webhooks](https://docs.atelio.com/embedded/docs/webhook) to signal asynchronously that work has been done in response to certain API requests. These webhooks are for convenience and any information provided asynchronously by the webhooks can also be queried using synchronous API requests. For this guide, we are interested in webhooks, specifically for the KYC process.
 
 
@@ -19,7 +19,7 @@ Starting the KYC process involves validating your customer's identity and docume
 
 1. **Start KYC process**: Initiate the KYC process on a customer by calling the [StartKYC](https://docs.atelio.com/embedded/reference/post_verification_kyc) endpoint. For a [secured charge card program](https://docs.atelio.com/embedded/docs/secured-charge-card-overview), you'll use the [SubmitCreditApplication](https://docs.atelio.com/embedded/reference/credit-applications-submit) API to submit the credit application, which enables Atelio to automatically start the KYC process.
 2. **Get KYC status**: Retrieve the KYC status using the [GetKYCStatus](https://docs.atelio.com/embedded/reference/get_verification_kyc) endpoint.
-3. After a KYC is successfully initialized, it will reach Atelio's automatic evaluation process. If the customer information provided is sufficient to fulfill KYC obligations, and then the customer will be eligible for Atelio's financial products. Learn more about Atelio's evaluation process below.
+3. After a KYC is successfully initialized, it will reach Atelio's automatic evaluation process. If the customer information provided is sufficient to fulfill KYC obligations, then the customer will be eligible for Atelio's financial products. Learn more about Atelio's evaluation process below.
 
 ### Initiate KYC
 

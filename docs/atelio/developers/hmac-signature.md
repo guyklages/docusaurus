@@ -25,7 +25,7 @@ Create the HMAC signature. This signature must be created for every Identity API
 
     Example: `1745601487832GETidentity/v0.1/sample/endpoint?queryParamOne=sample&queryParamTwo=sample`
 
-2. If the request contains a body or payload, concatenate it to the request URI details generated above.
+1. If the request contains a body or payload, concatenate it to the request URI details generated above.
 
 #### Example
 

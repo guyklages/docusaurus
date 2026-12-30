@@ -82,7 +82,7 @@ In the long run, this is **[the most inexpensive order to electrify everything](
 A local electrician from Facebook or Nextdoor installed our:
 
 - 200 amp main panel
-- Rheem 30-gallon water heater
+- Rheem 30-gallon electric water heater (not tankless nor heat pump)
 - Electric washer and dryer
 - Electric oven with induction stove
 

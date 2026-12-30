@@ -35,7 +35,7 @@ Create the HMAC signature. This signature must be created for every Identity API
 }
 ```
 
-1. Create a base64 Hash using the concatenated request URI and body.
+3. Create a base64 Hash using the concatenated request URI and body.
 1. Create the hmacSHA by signing the base64 Hash, using your API Authorization secret retrieved from the portal and using the [HmacSha256](https://datatracker.ietf.org/doc/html/rfc4868) algorithm. The following are common libraries to sign the secret:
     1. `JavaScript` \- crypto-js
     2. `Java` \- [javax.crypto](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/javax/crypto/package-summary.html) base library

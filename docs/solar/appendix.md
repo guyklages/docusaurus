@@ -92,9 +92,9 @@ Over a 30-year period:
 
 | Lifestyle   | Vehicles  | Furnace+AC | Water heater | Powerwalls | 30-year cost <br/> ($1,000) | Remarks        |
 |-------------|:---------:|:----------:|:------------:|:----------:|:---------------------------:|----------------|
-| Traditional | gas       | gas        | gas          | 0          | `$392 - $473`               |                |
-| Hybrid      | gas+elec. | gas+elec.  | electric     | 1          | `$348 - $422`               | ~20% from grid |
-| Green       | electric  | electric   | electric     | 2          | `$254 - $279`               | ~2% from grid  |
+| Traditional | gas       | gas        | gas          | 0          | `$549 - $860`               |                |
+| Hybrid      | gas+elec. | gas+elec.  | electric     | 1          | `$334 - $431`               | ~20% from grid |
+| Green       | electric  | electric   | electric     | 2          | `$222 - $268`               | ~2% from grid  |
 
 This 30-year cost comparison is based on:
 

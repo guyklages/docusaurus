@@ -80,7 +80,7 @@ We bought two Powerwall2s, and it's amazing how the Powerwall3 saves money and g
 
 | Item (with labor)                    | Powerwall2                              | Powerwall3 |
 |--------------------------------------|:---------------------------------------:|------------|
-| Battery <br/> Gateway <br/> Inverter | `$11,000` <br/> `$7,000` <br/> `$2,000` | `$11,000 total <br/> A Powerwall3 combines <br/> battery + gateway + inverter |
+| Battery <br/> Gateway <br/> Inverter | `$11,000` <br/> `$7,000` <br/> `$2,000` | `$11,000` total <br/> A Powerwall3 combines <br/> battery + gateway + inverter |
 | Wires + conduits                     | `$ 1,500`                               | `$ 1,500`  |
 | 24 Panels (9.6 kW)                   | `$ 2,200`                               | `$ 2,200`  |
 |                                      |  =======                                |  =======   |

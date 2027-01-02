@@ -41,7 +41,7 @@ Create a BondCards instance.
 
 Display appropriate card data.
 
-**Kind**: instance method of [`BondCards`](#BondCards)
+**Kind**: instance method of [`BondCards`](#bondcards)
 
 **Returns**: `Promise`—Returns a Promise that, when fulfilled, will either return an iFrame with the appropriate data or an error.
 

@@ -33,7 +33,7 @@ Costs range:
 
 &emsp;&emsp; `$75,160`
 
-**[And that investment will save over $220,000 over 30 years](https://guyklages.com/solar/appendix#lifestyle-comparison)**
+**[And that investment will save more than $220,000 over 30 years](https://guyklages.com/solar/appendix#lifestyle-comparison)**
 </details>
 
 <details>

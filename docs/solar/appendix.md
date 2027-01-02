@@ -137,7 +137,7 @@ And utility companies want to charge a tax on top of that _free_ electricity (mo
 | Lowers/removes electric bills    | Bills will be $0/mo if you buy 2 Powerwall batteries to store excess energy. |
 | Improves home value <sup>1</sup> | A [2026 SolarMelon article](https://www.solarmelon.com/articles/will-solar-panels-impact-property-value/) found that homes with solar panels sold for 4% more than homes without solar panels. |
 | Sells home faster <sup>1</sup>   | Homes with solar panels sell 20% faster. |
-| Blackout protection              | 1 battery lasts 1 rainy non-winter day (lasts all sunny non-winter days); [2 batteries last 3-4 rainy non-winter days](./what-we-learned.md#soc-of-1-vs-2-powerwalls). |
+| Blackout protection              | One battery: lasts 1 rainy non-winter day (lasts all sunny non-winter days); <br/> [Two batteries last 3-4 rainy non-winter days](./what-we-learned.md#soc-of-1-vs-2-powerwalls). |
 | Charge EV during the day         | Solar reduces or eliminates your electric bill, so afternoon charging is free. |
 
 <sup>1</sup> The impact varies by location, system condition, and other factors.

@@ -103,7 +103,7 @@ This 30-year cost comparison is based on:
 - 2,000 sq.ft. home
 - 2 cars per household
 - solar panels and batteries are retail costs; each state has different rebates to lower those costs.
-- 1 Powerwall2 is $10,500; 2 Powerwall2s are $17,000; 3 Powerwall2s are $23,500.
+- One Powerwall2 is $10,500; two Powerwall2s are $17,000; three Powerwall2s are $23,500.
 - [KBB's 5-Year Cost To Own](https://www.kbb.com/new-cars/total-cost-of-ownership/) (x2 for 10yrs, x3 for 15yrs); [Carmax](https://www.carmax.com/cars/tesla) prices; [Depreciation](https://caredge.com/honda/depreciation) values.
 - [2013 Tesla Model S has driven 1,000,000 miles](https://driveteslacanada.ca/model-s/tesla-owner-hits-1-million-miles-1-69-million-km-in-his-2013-model-s/) and recent EVs have _much_ better technology.
 

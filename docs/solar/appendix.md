@@ -78,15 +78,13 @@ After upgrading our main panel and roof shingles, it took **121 days** from our 
 
 We bought two Powerwall2s, and it's amazing how the Powerwall3 saves money and garage space.
 
-| Item (with labor)  | Powerwall2 | Powerwall3       |
-|--------------------|:----------:|------------------|
-| Battery            | `$11,000`  | A Powerwall3 combines        |
-| Gateway            | `$ 7,000`  | battery + gateway + inverter |
-| Inverter           | `$ 2,000`  | for a total of `$11,000`     |
-| Wires + conduits   | `$ 1,500`  | `$ 1,500`  |
-| 24 Panels (9.6 kW) | `$ 2,200`  | `$ 2,200`  |
-|                    |  =======   |  =======   |
-| Total              | `$23,700`  | `$14,700`  |
+| Item (with labor)                    | Powerwall2                              | Powerwall3 |
+|--------------------------------------|:---------------------------------------:|------------|
+| Battery <br/> Gateway <br/> Inverter | `$11,000` <br/> `$7,000` <br/> `$2,000` | `$11,000 total <br/> A Powerwall3 combines <br/> battery + gateway + inverter |
+| Wires + conduits                     | `$ 1,500`                               | `$ 1,500`  |
+| 24 Panels (9.6 kW)                   | `$ 2,200`                               | `$ 2,200`  |
+|                                      |  =======                                |  =======   |
+| Total                                | `$23,700`                               | `$14,700`  |
 
 ## Lifestyle comparison
 
